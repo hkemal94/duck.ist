@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>duck.ist Panosu · Kılavuz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm how-to for one person, Ayşenur, on her phone
+   IDEA a printed shop handbook: each page one habit, with the real screen beside it
+   PICTURE real phone screenshots of the board, one per step
+   COLOUR duck green #1C7E3C band, cream paper, navy ink, amber step numbers
+   TYPE Poppins
+   LAYOUT green band with the routine at a glance; then steps: text left, phone shot right; stack on phone */
+:root{color-scheme:light dark;--g:#1C7E3C;--g2:light-dark(#E6F2EA,#14301f);--bg:light-dark(#FBF8F1,#0d1a14);--card:light-dark(#fff,#13241b);--ink:light-dark(#031C37,#EEF3EF);--mute:light-dark(#5b6670,#9fb0a6);--line:light-dark(#e6e1d6,#24392d);--am:#F7AB25}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-inline:max(5vw,16px)}.wrap{max-width:1100px;margin:0 auto}
+.top{background:var(--g);color:#fff;padding-block:36px 30px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.lead{font-size:17px;max-width:60ch;opacity:.92;margin:12px 0 0}
+.go{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;background:#fff;color:var(--g);font-weight:600;border-radius:12px;padding:10px 18px;text-decoration:none}
+.rt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
+.rt div{background:rgba(255,255,255,.13);border-radius:14px;padding:14px 16px}
+.rt b{display:block;font-size:20px}.rt span{font-size:14px;opacity:.92}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding-block:14px;border-bottom:1px solid var(--line)}
+nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:var(--card)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}
+section.st{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 40px;align-items:start;padding-block:36px;border-bottom:1px solid var(--line);scroll-margin-top:70px}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--am);color:#031C37;font-weight:700;margin-bottom:8px}
+h2{font-size:26px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.when{color:var(--mute);font-size:14px;margin:0 0 12px}
+ol,ul{padding-left:22px;margin:8px 0}li{margin:4px 0}
+.tip{background:var(--g2);border-radius:12px;padding:10px 14px;font-size:15px;margin-top:12px}
+.shot{justify-self:center;width:100%;max-width:340px;border-radius:22px;border:8px solid light-dark(#031C37,#2a4236);background:#031C37;overflow:hidden;box-shadow:0 18px 40px -20px rgba(3,28,55,.45)}
+.shot img{display:block;width:100%;height:auto}
+.cap{font-size:13px;color:var(--mute);text-align:center;margin-top:8px}
+.fig{justify-self:center;width:100%;max-width:340px}
+.foot{color:var(--mute);font-size:14px;padding-block:28px 48px}
+a{color:var(--g)}
+@media(max-width:760px){section.st{grid-template-columns:minmax(0,1fr)}.rt{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header class="top pad"><div class="wrap">
+ <h1>duck.ist panosu: nasıl kullanılır?</h1>
+ <p class="lead">Ayşenur, bu sayfa senin için. Pano işlerimizi, gönderileri, kampanyaları ve stoğu tek yerde topluyor. Her gün birkaç dakika bakman yeterli; geri kalanını Claude toparlıyor.</p>
+ <a class="go" href="https://claude.ai/artifact/YYbGBNHx96xzC5qQkQLMEs">Panoyu aç</a>
+ <div class="rt">
+  <div><b>Her gün · 2 dk</b><span>“Bu hafta” kartına ve yapılacaklara bak, biteni işaretle.</span></div>
+  <div><b>Paylaşınca</b><span>Gönderiyi plana ekle; birkaç gün sonra beğeni ve erişimi yaz.</span></div>
+  <div><b>Haftada bir</b><span>ikas’tan stok Excel’ini indir, panoya bırak.</span></div>
+ </div>
+</div></header>
+<nav class="scroll pad" aria-label="Bölümler"><a href="#baslarken">Başlarken</a><a href="#her-gun">Her gün</a><a href="#icerik">Gönderiler</a><a href="#takvim">Takvim</a><a href="#stok">Stok</a><a href="#notlar">Notlar</a><a href="#ayarlar">Ayarlar</a><a href="#sorun">Bir sorun olursa</a></nav>
+<main class="pad"><div class="wrap">
+
+<section class="st" id="baslarken"><div>
+ <span class="n">1</span><h2>Başlarken (bir kere)</h2><p class="when">5 dakika</p>
+ <ol>
+  <li>Kemal’in gönderdiği bağlantıyı aç.</li>
+  <li>Claude hesabına <b>Google hesabınla</b> giriş yap (hesabın yoksa “Google ile devam et” ile ücretsiz açılır).</li>
+  <li>Kemal seni panoya <b>düzenleyen</b> olarak ekler. Eklenmeden önce kutular gri görünür ve yazamazsın; bu normal.</li>
+  <li>Telefonda kolay açmak için bağlantıyı ana ekrana ekle ya da yer imlerine kaydet.</li>
+ </ol>
+ <p class="tip">En üstteki yeşil bant günün özetidir: açık iş sayısı, süren kampanyalar, bu haftaki gönderiler ve yaklaşan önemli tarih.</p>
+</div><div class="fig"><div class="shot"><img src="img/01-ust.jpg" alt="Panonun üst bandı: dört sayı kutusu ve önümüzdeki 8 haftanın şeridi" width="780" height="1080"></div><p class="cap">Üst bant ve 8 haftalık şerit</p></div></section>
+
+<section class="st" id="her-gun"><div>
+ <span class="n">2</span><h2>Her gün: Bu hafta ve yapılacaklar</h2><p class="when">2 dakika</p>
+ <ul>
+  <li><b>Bu hafta</b> kartını Claude seçtiğimiz günün sabahı yazar: açık işler, bu hafta paylaşılacaklar, yaklaşan tarihler, stok. Veri yoksa “veri yok” yazar, tahmin etmez.</li>
+  <li><b>Yapılacaklar</b>’da biten işin kutusunu işaretle; iş arşive iner.</li>
+  <li>Yeni iş eklemek için yaz, kimin işi olduğunu seç, <b>Ekle</b>’ye bas.</li>
+ </ul>
+ <p class="tip">Claude’a da iş verebilirsin: kişi olarak “Claude”u seç.</p>
+</div><div class="fig"><div class="shot"><img src="img/02-buhafta.jpg" alt="Bu hafta kartı: açık işler, paylaşılacaklar, yaklaşan tarihler, stok" width="704" height="796"></div><p class="cap">Bu hafta kartı (örnek görünüm)</p>
+<div class="shot" style="margin-top:16px"><img src="img/03-yapilacaklar.jpg" alt="Yapılacaklar kartı: işaret kutulu iş listesi ve ekleme alanı" width="704" height="766"></div></div></section>
+
+<section class="st" id="icerik"><div>
+ <span class="n">3</span><h2>Gönderi planla, sonra performansını yaz</h2><p class="when">Gönderi başına 1 dakika</p>
+ <ol>
+  <li><b>İçerik planı</b>’nda tarihi, kanalı (Instagram, TikTok ya da ikisi) ve konuyu yaz, <b>Gönderi ekle</b>’ye bas. Gönderi takvimde ve üst şeritte de görünür.</li>
+  <li>Paylaştıktan 2–3 gün sonra Instagram’da gönderinin <b>İstatistikleri gör</b> ekranına, TikTok’ta <b>Analizler</b>’e bak.</li>
+  <li>Panoda gönderiyi seç, beğeni ve erişimi yaz, <b>Performansı yaz</b>’a bas.</li>
+ </ol>
+ <p class="tip">Fikir mi geldi ama tarih belli değil mi? <b>Fikir listesi</b>’ne yaz, sonra plana taşırsın.</p>
+</div><div class="fig"><div class="shot"><img src="img/04-icerik.jpg" alt="İçerik planı tablosu ve gönderi ile performans ekleme alanları" width="704" height="1058"></div><p class="cap">İçerik planı (örnek gönderilerle)</p></div></section>
+
+<section class="st" id="takvim"><div>
+ <span class="n">4</span><h2>Takvim ve hatırlatmalar</h2><p class="when">Tarih ekledikçe</p>
+ <ul>
+  <li><b>Takvim</b> kartı kampanyaları (sarı), önemli tarihleri (kırmızı) ve gönderileri (yeşil) ay ay gösterir. Ok tuşlarıyla ay değiştir.</li>
+  <li>Önemli bir gün ekle: <b>Kampanya takvimi</b> kartında “Önemli tarih” alanına yaz, tarihi seç, <b>Tarih ekle</b>.</li>
+  <li>Telefonuna hatırlatma için takvimin altındaki <b>Google Takvim’e ekle</b>’ye dokun; açılan ekranda bildirimi seç (ör. 3 gün önce) ve kaydet.</li>
+ </ul>
+ <p class="tip">Bu yüzden Google hesabı gerekiyor: etkinlik senin kendi Google Takvim’ine eklenir, bildirimi telefonun verir.</p>
+</div><div class="fig"><div class="shot"><img src="img/05-takvim.jpg" alt="Aylık takvim ve altında Google Takvim'e ekle bağlantıları" width="704" height="1380"></div><p class="cap">Aylık takvim</p></div></section>
+
+<section class="st" id="stok"><div>
+ <span class="n">5</span><h2>Stok: ikas Excel’ini panoya bırak</h2><p class="when">Haftada bir, 3 dakika · bilgisayardan daha kolay</p>
+ <ol>
+  <li>ikas yönetim panelinde ürün listesini <b>Excel olarak dışa aktar</b> ve bilgisayarına indir.</li>
+  <li>Panoda <b>Ürünler ve stok</b> kartının altındaki kesikli kutuya dosyayı sürükle ya da “dosya seç”e bas.</li>
+  <li>Pano sütunları kendisi bulur: <b>ürün adı</b>, <b>varyant</b> (renk) ve <b>stok adedi</b>. Yanlışsa açılır listeden doğrusunu seç; altta ilk satırları görürsün.</li>
+  <li><b>Stoğu kaydet</b>’e bas. Stoklar ürün tablosuna gelir; az kalanlar kırmızı görünür.</li>
+ </ol>
+ <p class="tip">Panodaki bir ürün ikas listesinde bulunamazsa stok yerine “—” görünür. Pano tahminle eşleştirmez; ikas listesinin tamamı kartın altında açılır.</p>
+</div><div class="fig"><div class="shot"><img src="img/07-stok.jpg" alt="Excel yüklendikten sonra sütun seçimi, ilk satırlar ve Stoğu kaydet düğmesi" width="704" height="972"></div><p class="cap">Dosya yüklenince: sütunları kontrol et, kaydet (örnek dosya)</p></div></section>
+
+<section class="st" id="notlar"><div>
+ <span class="n">6</span><h2>Notlar ve istekler</h2><p class="when">Ne zaman istersen</p>
+ <ul>
+  <li>Kemal’e ya da Claude’a not bırak: yaz, kimden olduğunu seç, <b>Bırak</b>.</li>
+  <li>Claude her sabah notları okur. Panodaki bilgiyle cevaplayabileceği soruya not olarak cevap yazar.</li>
+  <li>Para harcamak, mesaj göndermek gibi işler için Claude “Kemal’in onayı gerekiyor” der, kendi başına yapmaz.</li>
+ </ul>
+</div><div class="fig"><div class="shot"><img src="img/08-notlar.jpg" alt="Notlar kartı: not alanı, kişi seçimi ve Bırak düğmesi" width="704" height="562"></div></div></section>
+
+<section class="st" id="ayarlar"><div>
+ <span class="n">7</span><h2>Ayarlar</h2><p class="when">Gerekirse</p>
+ <ul>
+  <li><b>Haftalık özet günü</b>: “Bu hafta” kartının hangi sabah yenileneceğini buradan seç. Seçtiğin anda herkes için kaydolur.</li>
+  <li><b>Az stok sınırı</b>: stoğu bu sayı ya da altında olan ürünler kırmızı görünür ve özette yer alır.</li>
+ </ul>
+</div><div class="fig"><div class="shot"><img src="img/06-ayarlar.jpg" alt="Ayarlar kartı: haftalık özet günü ve az stok sınırı" width="704" height="486"></div></div></section>
+
+<section class="st" id="sorun"><div>
+ <span class="n">?</span><h2>Bir sorun olursa</h2>
+ <ul>
+  <li><b>“Başka biri aynı anda kaydetti”</b>: ikiniz aynı anda kaydettiniz. Sayfa kendini yeniler; son yaptığın değişikliği bir kez daha yap.</li>
+  <li><b>“Düzenleme yetkin yok”</b> ya da kutular gri: Kemal’den seni düzenleyen olarak eklemesini iste.</li>
+  <li><b>Excel okunmadı</b>: dosyanın .xlsx ya da .csv olduğundan emin ol. Olmazsa Notlar’a yaz, Claude baksın.</li>
+ </ul>
+ <p class="tip">Instagram rakamlarının kendiliğinden gelmesi için bir bağlantı kuracağız. Bunu Kemal’le birlikte bir kere yapacaksınız; o güne kadar rakamları elle yazmak yeterli.</p>
+</div><div></div></section>
+
+</div></main>
+<p class="foot pad"><span class="wrap" style="display:block">Ekran görüntüleri panonun telefondaki hâlidir. “Bu hafta”, içerik planı ve stok görüntülerindeki içerik örnektir.</span></p>
+</body></html>
