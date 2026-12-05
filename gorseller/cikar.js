@@ -1,8 +1,8 @@
-// html/ içindeki çerçeveleri tam ölçüde PNG'ye çevirir: node cikar.js
+// html/ içindeki çerçeveleri tam ölçüde PNG'ye çevirir: node cikar.js [html/liste2.json]
 const {chromium} = require('playwright');
 const fs = require('fs'), path = require('path');
 (async () => {
-  const L = JSON.parse(fs.readFileSync(path.join(__dirname, 'html', 'liste.json'), 'utf8'));
+  const L = JSON.parse(fs.readFileSync(path.join(__dirname, process.argv[2] || 'html/liste.json'), 'utf8'));
   fs.mkdirSync(path.join(__dirname, 'png'), {recursive: true});
   const b = await chromium.launch();
   for (const f of L) {
