@@ -3,6 +3,12 @@
 Kaynak: Kemal'in soru turu cevapları (5 Aralık 2026). Ajan Kolu taşıdı.
 Bu iş Kems Company, Düzada, KKM ve Kems Ajans'tan ayrıdır.
 
+## Pano
+- **Bağlantı:** https://claude.ai/artifact/YYbGBNHx96xzC5qQkQLMEs (ilk görsel sürüm, Ajan Kolu yaptı).
+- Panonun verisi sayfanın içinde JSON olarak tutuluyor. Yazma yetkisi olan herkes ekleyip kaydedebiliyor.
+- Bölümler: yapılacaklar (arşivli), kampanya takvimi (önemli tarihler ve geçmiş kampanyalar), 8 haftalık şerit, içerik planı (tarih, kanal, konu, beğeni, erişim), fikir listesi, marka kimliği, ilham (Strippe, Studio Diores), sorunlar, ürünler (sitedeki 5 Aralık fiyatları, stok boş), notlar.
+- 5 Aralık itibarıyla sayfa yalnız sahibine açık. Ayşenur'un görmesi için Kemal'in paylaşım ayarından açması gerek.
+
 ## Marka
 - Site: https://duck.ist (altyapı: **ikas**). İstanbul'dan ilham alan çanta tasarımları.
 - Sosyal: Instagram @duck.ist (işletme hesabı), TikTok @duck.ist. İkisini de Ayşenur yönetiyor.
