@@ -32,6 +32,7 @@ main{padding-block:24px 48px}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;scroll-margin-top:16px}
 .card.w2{grid-column:span 2}.card.w3{grid-column:1/-1}
+.doc{grid-column:1/-1;min-width:0}.doc .top{position:static;margin-top:0}
 .card h3{font-size:18px;margin:0 0 2px;font-weight:600;letter-spacing:-.01em}
 .card .sub{color:var(--mute);font-size:13px;margin:0 0 10px}
 .card.wk{background:var(--g2);border-color:transparent}
@@ -116,7 +117,450 @@ ul.fl{margin:4px 0 0;padding-left:18px;font-size:14px}
 @media(prefers-reduced-motion:no-preference){.card{transition:box-shadow .2s}.card:target{box-shadow:0 0 0 3px var(--am)}}
 </style>
 <div id="root"></div>
-<script type="application/json" id="state">{"rev":5,"cfg":{"sumDay":1,"low":3},"week":null,"weekArch":[],"stock":null,"tasks":[{"id":"t1","t":"ikas'tan stok Excel'ini indirip panoya yükle","who":"Ayşenur","done":false},{"id":"t2","t":"Instagram gönderi performansını haftada bir gir","who":"Ayşenur","done":false},{"id":"t3","t":"İlham listesine yeni markalar ekle","who":"Kemal","done":false},{"id":"t4","t":"Sitedeki 4 yüksek önemli düzeltmeyi ikas'ta yap (rehber linki Notlar'da)","who":"Ayşenur","done":false},{"id":"t5","t":"Orta önemli site düzeltmeleri (rehberde 5–11). Sözleşme ve iade maddelerini önce avukata göster","who":"Ayşenur","done":false}],"campaigns":[{"id":"c1","n":"Merhaba Aralık","d1":"2026-12-01","d2":"2026-12-31","note":"Sitede açık; Canvie çantalarda %18–27 indirim"},{"id":"c2","n":"Yeni üyelere ilk siparişe %10","d1":"","d2":"","note":"Sitede sürekli duyuru"}],"dates":[{"n":"Yılbaşı","d":"2026-12-31"},{"n":"Sevgililer Günü","d":"2027-02-14"},{"n":"Dünya Kadınlar Günü","d":"2027-03-08"},{"n":"Ramazan Bayramı (9–11 Mart)","d":"2027-03-09"},{"n":"Anneler Günü","d":"2027-05-09"},{"n":"Kurban Bayramı (16–19 Mayıs)","d":"2027-05-16"},{"n":"Plan: yaz ve plaj sezonu gönderileri başlasın (Sunkissed Ducky)","d":"2027-06-01"},{"n":"Babalar Günü","d":"2027-06-20"},{"n":"Plan: okula dönüş gönderileri başlasın (Backpack)","d":"2027-08-23"},{"n":"11.11 indirim günü","d":"2027-11-11"},{"n":"Black Friday / Efsane Cuma","d":"2027-11-26"}],"posts":[],"ideas":[{"id":"g1","t":"Öneri · 8 Ara · Instagram Reels: Canvie Huge renkleri tek tek (Shadow, Midnight, Rust, Sand) — “Hangisi senin İstanbul’un?”","who":"Claude","c":"Shadow, Midnight, Rust, Sand… Canvie Huge’un dört rengi, İstanbul’un dört hâli. 🌫️🌙🍂🏖️\nHangisi senin İstanbul’un? Yorumlara yaz 👇\n\nMumlu kanvas Canvie Huge, Merhaba Aralık’ta indirimde. duck.ist\n\n#duckist #canviehuge #kanvasçanta #istanbul #çanta"},{"id":"g2","t":"Öneri · 10 Ara · TikTok: Freebag’i farklı takma şekilleri, kısa video","who":"Claude","c":"Freebag’i nasıl takıyorsun? 👀 Su itici, eller serbest.\n(Videoda gösterdiğin takma şekillerini buraya yaz.)\n\n#duckist #freebag #belçantası #çanta #istanbul"},{"id":"g3","t":"Öneri · 13 Ara · Instagram karusel: Merhaba Aralık — Canvie’de indirimli ve eski fiyatlar yan yana","who":"Claude","c":"Merhaba Aralık 🎄 Canvie çantalarda %18–27 indirim, 31 Aralık’a kadar.\nKaydır, eski ve yeni fiyatları yan yana gör 👉\n\nCanvie Huge ₺2.200 → ₺1.799\nCanvie duck.ist ₺2.299 → ₺1.799\nCanvie Pixie ₺1.499 → ₺1.099\n\nduck.ist\n#duckist #merhabaaralık #canvie #kanvasçanta #indirim"},{"id":"g4","t":"Öneri · 16 Ara · Instagram + TikTok: bütçeye göre yılbaşı hediye rehberi (₺399 askı, ₺699 Shopper Bag, ₺1.099 Canvie Pixie, ₺1.799 Canvie Huge)","who":"Claude","c":"Yılbaşı hediyesi mi arıyorsun? Bütçene göre seçtik 🎁\n\n₺399 · Çanta askısı\n₺699 · Shopper Bag\n₺1.099 · Canvie Pixie\n₺1.799 · Canvie Huge\n\nKaydet, sonra lazım olur 📌 duck.ist\n#duckist #yılbaşıhediyesi #hediyerehberi #çanta #istanbul"},{"id":"g5","t":"Öneri · 19 Ara · TikTok: “Çantamda ne var?” Canvie Pixie ile","who":"Claude","c":"Bugün çantamda ne var: Canvie Pixie 👜\nSen çantanda neyi hiç eksik etmezsin? 👇\n\n#çantamdanevar #whatsinmybag #duckist #canviepixie #kanvasçanta"},{"id":"g6","t":"Öneri · 23 Ara · Instagram hikâye: yılbaşına yetişmesi için son sipariş günü (tarihi Ayşenur kargoya göre belirler)","who":"Claude","c":"Yılbaşına yetişsin istiyorsan son sipariş günü: [TARİH] 🎁\nSonrası yeni yıla kalır. duck.ist\n(Tarih, Sorular sekmesindeki cevaba göre yazılacak.)"},{"id":"g7","t":"Öneri · 28 Ara · Instagram: Merhaba Aralık 31 Aralık’ta bitiyor, son günler hatırlatması","who":"Claude","c":"Merhaba Aralık bitiyor ⏳\nCanvie çantalardaki %18–27 indirim 31 Aralık’ta sona eriyor. Son günler, duck.ist’te.\n\n#duckist #merhabaaralık #canvie #sonfırsat"},{"id":"g8","t":"Öneri · 2 Oca · Instagram + TikTok: yeni yıl, yeni üyelere ilk siparişte %10 hatırlatması","who":"Claude","c":"Yeni yıl, yeni çanta ✨\nduck.ist’e üye ol, ilk siparişinde %10 indirim seninle.\n\nduck.ist\n#duckist #yeniyıl #çanta #istanbul"}],"issues":[{"id":"i1","t":"Footer'daki Instagram ikonu genel instagram.com'a gidiyor, @duck.ist'e yönlenmeli; Facebook sayfası olmadığı için Facebook ikonu kaldırılmalı","done":false,"p":"yüksek","u":"https://duck.ist"},{"id":"s1","t":"Gizlilik politikasında başka bir firmaya ait e-posta adresi (eticaret@stlteknoloji.com) duruyor; hello@duck.ist olmalı","p":"yüksek","u":"https://duck.ist/pages/gizlilik-politikasi","done":false},{"id":"s2","t":"Sipariş sorgulama sayfasında telefon ve adres yerine *, **, *** yer tutucuları kalmış","p":"yüksek","u":"https://duck.ist/pages/order-tracking","done":false},{"id":"s3","t":"Kargo bilgisi çelişiyor: üst bantta “Ücretsiz Kargo”, ürün sayfasında “999 TL üzeri ücretsiz”, iade şartları ve sözleşmede “kargo alıcıya ait”","p":"yüksek","u":"https://duck.ist/pages/iptal-iade-sartlari","done":false},{"id":"s4","t":"İade süresi yazımı tutarsız: ana sayfada “14 iş günü”, ürün sayfasında ve sözleşmelerde “14 gün”","p":"orta","u":"https://duck.ist","done":false},{"id":"s5","t":"Olası: iade şartlarında para iadesi için 10 gün ve ürünü geri alma için 20 gün yazıyor; güncel mevzuata uygunluğunu bir avukata sor","p":"orta","u":"https://duck.ist/pages/iptal-iade-sartlari","done":false},{"id":"s6","t":"Mesafeli satış sözleşmesinde eski bilgiler var (2014 hakem heyeti sınırları, eski bakanlık adı) ve sözleşmeye “ticari amaçlarla” yazılmış; güncellenmeli","p":"orta","u":"https://duck.ist/pages/mesafeli-satis-sozlesmesi","done":false},{"id":"s7","t":"İletişim sayfasında yalnız form var; adres, telefon ve e-posta yok. Satıcı unvanı metinler arasında aynı değil, MERSİS/VKN görünmüyor","p":"orta","u":"https://duck.ist/pages/iletisim","done":false},{"id":"s8","t":"Çoğu ürünün açıklaması boş (Canvie Huge/Pixie, Freebag, Sunkissed Ducky, Shopper Bag, askı). Hazır metinler site düzeltme rehberinde, madde 11","p":"orta","u":"https://duck.ist/freebag---su-itici-bel-cantasi","done":false},{"id":"s9","t":"Gabardin Midi açıklamasında askı ölçüleri boş bırakılmış (“… cm'dir”)","p":"orta","u":"https://duck.ist/gabardin-midi-duck-ist","done":false},{"id":"s10","t":"Arama motoru: ürün ve kategori sayfalarının açıklaması boş; iletişim, hakkımızda, KVKK gibi sayfalar ana sayfayla aynı başlığı kullanıyor","p":"orta","u":"https://duck.ist/pages/hakkimizda","done":false},{"id":"s11","t":"Kontrol et: Sunkissed Ducky ve Freebag Kadife'de renge göre fiyat farklı (bilerek mi?)","p":"düşük","u":"https://duck.ist/sunkissed-ducky-plaj-cantasi","done":false},{"id":"s12","t":"Boş ya da şablondan kalma sayfalar: /blog, /pages/brands boş; SSS giyim şablonundan; /laptop-kilifi, /duck-ist-1, /ente, /soleil-bag kategorileri ürünsüz","p":"düşük","u":"https://duck.ist/pages/sss","done":false},{"id":"s13","t":"Yazım: “şikayetiniz paylaşmak” → şikayetinizi, “klavuzu” → kılavuzu, “Ünvanı” → Unvanı, “oluşubilecek”, “yürürlülükte”","p":"düşük","u":"https://duck.ist/pages/kvkk","done":false},{"id":"s14","t":"Footer'da ©2023 eski kalmış; ana sayfa görsellerinin alt metni genel (“Image”, “Brand”)","p":"düşük","u":"https://duck.ist","done":false},{"id":"s15","t":"Olası: ana sayfadaki Instagram akışı ayarında erişim anahtarı yok, akış çalışmıyor olabilir","p":"düşük","u":"https://duck.ist","done":false},{"id":"s16","t":"Olası: aralıkta ana sayfanın en üstünde plaj çantası öne çıkıyor; kış/yılbaşı vitrini düşünülebilir","p":"düşük","u":"https://duck.ist","done":false}],"notes":[{"id":"n1","t":"Claude: Siteyi taradım, 17 düzeltme Sorunlar sekmesinde (yüksek/orta/düşük). İlham markalarının incelemesi Marka sekmesinde. Aralık–Ocak için 8 gönderi önerisi İçerik › Fikirler'de; 2027 önemli tarihleri Tarihler sekmesinde. Bayram tarihleri Diyanet takvimine dayanan haberlerden.","who":"Claude","d":"2026-12-05"},{"id":"r2r14p7","t":"Deneme","who":"Ayşenur","d":"2026-12-05"},{"id":"n3","t":"Claude: Site düzeltme rehberi hazır: https://claude.ai/artifact/5t3oVjzw9YvvKmqUDPdYhY. Her düzeltmede eski ve yeni metin var, kopyala düğmesiyle. Sipariş sorgulama sayfasındaki telefon boşluğunu sen dolduracaksın. Kargo sorusu ve telefon numarası Sorular sekmesinde; cevabını orada yaz.","who":"Claude","d":"2026-12-05"}],"insp":[{"n":"Strippe","u":"https://strippe.co","d":"Çizgili desenli naylon ve pamuk çantalar, aksesuar. 299–4.950 TL. Geri dönüştürülmüş malzeme vurgusu; İstanbul ve İzmir'de satış noktaları.","f":["Her modele büyük harfli kısa bir isim (VYRA, ZYRA); renkler aynı modelin varyantı","Ürün sayfasında ölçü, malzeme ve tek cümlelik köken hikâyesi","Hakkımızda sayfasında kurucu hikâyesi","Bir vakıfla ortak üretim seri (Hayat Yeniden Vakfı)"]},{"n":"Studio Diores","u":"https://diores.com.tr","d":"İstanbul'da tasarlanan çanta ve tokalar. Çantalar 1.990–2.490 TL, tokalar 525 TL. Yiyecek ve renk temalı ürün adları.","f":["Çanta ve aksesuarda aynı renk adı, set satışı","“2. ürüne %15” ve “3 al 2 öde” gibi paket teklifleri","Açıklamada duygulu bir açılış + somut kullanım ipucu (“MacBook sığar”)"]}],"products":[{"n":"Canvie Huge · mumlu kanvas","p":1799,"o":2200},{"n":"Canvie duck.ist · mumlu kanvas","p":1799,"o":2299},{"n":"Canvie Pixie · mumlu kanvas","p":1099,"o":1499},{"n":"Gabardin Midi","p":1299,"o":1699},{"n":"Freebag · su itici bel çantası","p":1199,"o":1499},{"n":"Sunkissed Ducky 2.0 · plaj çantası","p":1120,"o":1400},{"n":"Backpack · sırt çantası","p":750,"o":1199},{"n":"Shopper Bag · pembe","p":699,"o":1200},{"n":"Çanta askısı","p":399,"o":599},{"n":"Kems Company · İyot ve Kolpos serisi","p":400,"o":500}],"qs":[{"id":"q1","t":"Kargo her siparişte mi ücretsiz, yoksa 999 TL ve üzeri siparişte mi? (Site düzeltme rehberindeki 4. madde buna göre uygulanacak)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q2","t":"Sipariş sorgulama sayfasına yazılacak, müşterilerin arayabileceği telefon numarası hangisi? (Sözleşmede ve KVKK sayfasında “Müşteri Hizmetleri” olarak 0546 ile başlayan bir numara yazıyor; o mu olsun?)","from":"Kemal","to":"Ayşenur","d":"2026-12-05"},{"id":"q3","t":"İade süresi hangisi: 14 gün mü, 14 iş günü mü? (Ana sayfada “14 iş günü”, ürün sayfası ve sözleşmelerde “14 gün” yazıyor)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q4","t":"Gabardin Midi'nin askı uzunluğu kaç cm? (Ürün açıklamasında ölçü boş kalmış)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q5","t":"Sunkissed Ducky ve Freebag Kadife'de renge göre fiyat farklı. Bilerek mi, yoksa düzeltilmeli mi?","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q6","t":"Yılbaşına yetişmesi için son sipariş günü hangi tarih olsun? (23 Aralık hikâye önerisi için)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q7","t":"Instagram verilerini panoya bağlamak için Kemal'le birlikte ne zaman 15 dakika ayırabilirsin?","from":"Kemal","to":"Ayşenur","d":"2026-12-05"},{"id":"q8","t":"Hangi markaları takip ediyorsun, ilham alıyorsun? Site ya da Instagram linkleriyle yazar mısın? (Marka sekmesindeki ilham panosuna eklenecek)","from":"Kemal","to":"Ayşenur","d":"2026-12-05"},{"id":"q9","t":"Freebag'in ölçüsü (genişlik × yükseklik × derinlik), askı uzunluğu, kumaşı ve bakım/yıkama bilgisi nedir? (Ürün açıklaması için)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q10","t":"Sunkissed Ducky 2.0'ın ölçüsü, kumaşı ve bakım/yıkama bilgisi nedir?","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q11","t":"Shopper Bag'in ölçüsü, sap uzunluğu, kumaşı ve bakım bilgisi nedir?","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q12","t":"Ayrı satılan çanta askısının uzunluğu ve malzemesi nedir? Canvie ile gelen 110 cm'lik askıyla aynı mı?","from":"Claude","to":"Ayşenur","d":"2026-12-05"}]}</script>
+<script type="application/json" id="state">{"rev":5,"cfg":{"sumDay":1,"low":3},"week":null,"weekArch":[],"stock":null,"tasks":[{"id":"t1","t":"ikas'tan stok Excel'ini indirip panoya yükle","who":"Ayşenur","done":false},{"id":"t2","t":"Instagram gönderi performansını haftada bir gir","who":"Ayşenur","done":false},{"id":"t3","t":"İlham listesine yeni markalar ekle","who":"Kemal","done":false},{"id":"t4","t":"Sitedeki 4 yüksek önemli düzeltmeyi ikas'ta yap (Site düzeltme sekmesi)","who":"Ayşenur","done":false},{"id":"t5","t":"Orta önemli site düzeltmeleri (Site düzeltme sekmesinde 5–11). Sözleşme ve iade maddelerini önce avukata göster","who":"Ayşenur","done":false}],"campaigns":[{"id":"c1","n":"Merhaba Aralık","d1":"2026-12-01","d2":"2026-12-31","note":"Sitede açık; Canvie çantalarda %18–27 indirim"},{"id":"c2","n":"Yeni üyelere ilk siparişe %10","d1":"","d2":"","note":"Sitede sürekli duyuru"}],"dates":[{"n":"Yılbaşı","d":"2026-12-31"},{"n":"Sevgililer Günü","d":"2027-02-14"},{"n":"Dünya Kadınlar Günü","d":"2027-03-08"},{"n":"Ramazan Bayramı (9–11 Mart)","d":"2027-03-09"},{"n":"Anneler Günü","d":"2027-05-09"},{"n":"Kurban Bayramı (16–19 Mayıs)","d":"2027-05-16"},{"n":"Plan: yaz ve plaj sezonu gönderileri başlasın (Sunkissed Ducky)","d":"2027-06-01"},{"n":"Babalar Günü","d":"2027-06-20"},{"n":"Plan: okula dönüş gönderileri başlasın (Backpack)","d":"2027-08-23"},{"n":"11.11 indirim günü","d":"2027-11-11"},{"n":"Black Friday / Efsane Cuma","d":"2027-11-26"}],"posts":[],"ideas":[{"id":"g1","t":"Öneri · 8 Ara · Instagram Reels: Canvie Huge renkleri tek tek (Shadow, Midnight, Rust, Sand) — “Hangisi senin İstanbul’un?”","who":"Claude","c":"Shadow, Midnight, Rust, Sand… Canvie Huge’un dört rengi, İstanbul’un dört hâli. 🌫️🌙🍂🏖️\nHangisi senin İstanbul’un? Yorumlara yaz 👇\n\nMumlu kanvas Canvie Huge, Merhaba Aralık’ta indirimde. duck.ist\n\n#duckist #canviehuge #kanvasçanta #istanbul #çanta"},{"id":"g2","t":"Öneri · 10 Ara · TikTok: Freebag’i farklı takma şekilleri, kısa video","who":"Claude","c":"Freebag’i nasıl takıyorsun? 👀 Su itici, eller serbest.\n(Videoda gösterdiğin takma şekillerini buraya yaz.)\n\n#duckist #freebag #belçantası #çanta #istanbul"},{"id":"g3","t":"Öneri · 13 Ara · Instagram karusel: Merhaba Aralık — Canvie’de indirimli ve eski fiyatlar yan yana","who":"Claude","c":"Merhaba Aralık 🎄 Canvie çantalarda %18–27 indirim, 31 Aralık’a kadar.\nKaydır, eski ve yeni fiyatları yan yana gör 👉\n\nCanvie Huge ₺2.200 → ₺1.799\nCanvie duck.ist ₺2.299 → ₺1.799\nCanvie Pixie ₺1.499 → ₺1.099\n\nduck.ist\n#duckist #merhabaaralık #canvie #kanvasçanta #indirim"},{"id":"g4","t":"Öneri · 16 Ara · Instagram + TikTok: bütçeye göre yılbaşı hediye rehberi (₺399 askı, ₺699 Shopper Bag, ₺1.099 Canvie Pixie, ₺1.799 Canvie Huge)","who":"Claude","c":"Yılbaşı hediyesi mi arıyorsun? Bütçene göre seçtik 🎁\n\n₺399 · Çanta askısı\n₺699 · Shopper Bag\n₺1.099 · Canvie Pixie\n₺1.799 · Canvie Huge\n\nKaydet, sonra lazım olur 📌 duck.ist\n#duckist #yılbaşıhediyesi #hediyerehberi #çanta #istanbul"},{"id":"g5","t":"Öneri · 19 Ara · TikTok: “Çantamda ne var?” Canvie Pixie ile","who":"Claude","c":"Bugün çantamda ne var: Canvie Pixie 👜\nSen çantanda neyi hiç eksik etmezsin? 👇\n\n#çantamdanevar #whatsinmybag #duckist #canviepixie #kanvasçanta"},{"id":"g6","t":"Öneri · 23 Ara · Instagram hikâye: yılbaşına yetişmesi için son sipariş günü (tarihi Ayşenur kargoya göre belirler)","who":"Claude","c":"Yılbaşına yetişsin istiyorsan son sipariş günü: [TARİH] 🎁\nSonrası yeni yıla kalır. duck.ist\n(Tarih, Sorular sekmesindeki cevaba göre yazılacak.)"},{"id":"g7","t":"Öneri · 28 Ara · Instagram: Merhaba Aralık 31 Aralık’ta bitiyor, son günler hatırlatması","who":"Claude","c":"Merhaba Aralık bitiyor ⏳\nCanvie çantalardaki %18–27 indirim 31 Aralık’ta sona eriyor. Son günler, duck.ist’te.\n\n#duckist #merhabaaralık #canvie #sonfırsat"},{"id":"g8","t":"Öneri · 2 Oca · Instagram + TikTok: yeni yıl, yeni üyelere ilk siparişte %10 hatırlatması","who":"Claude","c":"Yeni yıl, yeni çanta ✨\nduck.ist’e üye ol, ilk siparişinde %10 indirim seninle.\n\nduck.ist\n#duckist #yeniyıl #çanta #istanbul"}],"issues":[{"id":"i1","t":"Footer'daki Instagram ikonu genel instagram.com'a gidiyor, @duck.ist'e yönlenmeli; Facebook sayfası olmadığı için Facebook ikonu kaldırılmalı","done":false,"p":"yüksek","u":"https://duck.ist"},{"id":"s1","t":"Gizlilik politikasında başka bir firmaya ait e-posta adresi (eticaret@stlteknoloji.com) duruyor; hello@duck.ist olmalı","p":"yüksek","u":"https://duck.ist/pages/gizlilik-politikasi","done":false},{"id":"s2","t":"Sipariş sorgulama sayfasında telefon ve adres yerine *, **, *** yer tutucuları kalmış","p":"yüksek","u":"https://duck.ist/pages/order-tracking","done":false},{"id":"s3","t":"Kargo bilgisi çelişiyor: üst bantta “Ücretsiz Kargo”, ürün sayfasında “999 TL üzeri ücretsiz”, iade şartları ve sözleşmede “kargo alıcıya ait”","p":"yüksek","u":"https://duck.ist/pages/iptal-iade-sartlari","done":false},{"id":"s4","t":"İade süresi yazımı tutarsız: ana sayfada “14 iş günü”, ürün sayfasında ve sözleşmelerde “14 gün”","p":"orta","u":"https://duck.ist","done":false},{"id":"s5","t":"Olası: iade şartlarında para iadesi için 10 gün ve ürünü geri alma için 20 gün yazıyor; güncel mevzuata uygunluğunu bir avukata sor","p":"orta","u":"https://duck.ist/pages/iptal-iade-sartlari","done":false},{"id":"s6","t":"Mesafeli satış sözleşmesinde eski bilgiler var (2014 hakem heyeti sınırları, eski bakanlık adı) ve sözleşmeye “ticari amaçlarla” yazılmış; güncellenmeli","p":"orta","u":"https://duck.ist/pages/mesafeli-satis-sozlesmesi","done":false},{"id":"s7","t":"İletişim sayfasında yalnız form var; adres, telefon ve e-posta yok. Satıcı unvanı metinler arasında aynı değil, MERSİS/VKN görünmüyor","p":"orta","u":"https://duck.ist/pages/iletisim","done":false},{"id":"s8","t":"Çoğu ürünün açıklaması boş (Canvie Huge/Pixie, Freebag, Sunkissed Ducky, Shopper Bag, askı). Hazır metinler site düzeltme rehberinde, madde 11","p":"orta","u":"https://duck.ist/freebag---su-itici-bel-cantasi","done":false},{"id":"s9","t":"Gabardin Midi açıklamasında askı ölçüleri boş bırakılmış (“… cm'dir”)","p":"orta","u":"https://duck.ist/gabardin-midi-duck-ist","done":false},{"id":"s10","t":"Arama motoru: ürün ve kategori sayfalarının açıklaması boş; iletişim, hakkımızda, KVKK gibi sayfalar ana sayfayla aynı başlığı kullanıyor","p":"orta","u":"https://duck.ist/pages/hakkimizda","done":false},{"id":"s11","t":"Kontrol et: Sunkissed Ducky ve Freebag Kadife'de renge göre fiyat farklı (bilerek mi?)","p":"düşük","u":"https://duck.ist/sunkissed-ducky-plaj-cantasi","done":false},{"id":"s12","t":"Boş ya da şablondan kalma sayfalar: /blog, /pages/brands boş; SSS giyim şablonundan; /laptop-kilifi, /duck-ist-1, /ente, /soleil-bag kategorileri ürünsüz","p":"düşük","u":"https://duck.ist/pages/sss","done":false},{"id":"s13","t":"Yazım: “şikayetiniz paylaşmak” → şikayetinizi, “klavuzu” → kılavuzu, “Ünvanı” → Unvanı, “oluşubilecek”, “yürürlülükte”","p":"düşük","u":"https://duck.ist/pages/kvkk","done":false},{"id":"s14","t":"Footer'da ©2023 eski kalmış; ana sayfa görsellerinin alt metni genel (“Image”, “Brand”)","p":"düşük","u":"https://duck.ist","done":false},{"id":"s15","t":"Olası: ana sayfadaki Instagram akışı ayarında erişim anahtarı yok, akış çalışmıyor olabilir","p":"düşük","u":"https://duck.ist","done":false},{"id":"s16","t":"Olası: aralıkta ana sayfanın en üstünde plaj çantası öne çıkıyor; kış/yılbaşı vitrini düşünülebilir","p":"düşük","u":"https://duck.ist","done":false}],"notes":[{"id":"n1","t":"Claude: Siteyi taradım, 17 düzeltme Sorunlar sekmesinde (yüksek/orta/düşük). İlham markalarının incelemesi Marka sekmesinde. Aralık–Ocak için 8 gönderi önerisi İçerik › Fikirler'de; 2027 önemli tarihleri Tarihler sekmesinde. Bayram tarihleri Diyanet takvimine dayanan haberlerden.","who":"Claude","d":"2026-12-05"},{"id":"r2r14p7","t":"Deneme","who":"Ayşenur","d":"2026-12-05"},{"id":"n3","t":"Claude: Site düzeltme rehberi panoda “Site düzeltme” sekmesinde. Her düzeltmede eski ve yeni metin var, kopyala düğmesiyle. Aralık–Ocak görselleri “Görseller”, kullanım rehberi “Kılavuz” sekmesinde. Sipariş sorgulama sayfasındaki telefon boşluğunu sen dolduracaksın; kargo sorusu ve telefon numarası Sorular sekmesinde.","who":"Claude","d":"2026-12-05"}],"insp":[{"n":"Strippe","u":"https://strippe.co","d":"Çizgili desenli naylon ve pamuk çantalar, aksesuar. 299–4.950 TL. Geri dönüştürülmüş malzeme vurgusu; İstanbul ve İzmir'de satış noktaları.","f":["Her modele büyük harfli kısa bir isim (VYRA, ZYRA); renkler aynı modelin varyantı","Ürün sayfasında ölçü, malzeme ve tek cümlelik köken hikâyesi","Hakkımızda sayfasında kurucu hikâyesi","Bir vakıfla ortak üretim seri (Hayat Yeniden Vakfı)"]},{"n":"Studio Diores","u":"https://diores.com.tr","d":"İstanbul'da tasarlanan çanta ve tokalar. Çantalar 1.990–2.490 TL, tokalar 525 TL. Yiyecek ve renk temalı ürün adları.","f":["Çanta ve aksesuarda aynı renk adı, set satışı","“2. ürüne %15” ve “3 al 2 öde” gibi paket teklifleri","Açıklamada duygulu bir açılış + somut kullanım ipucu (“MacBook sığar”)"]}],"products":[{"n":"Canvie Huge · mumlu kanvas","p":1799,"o":2200},{"n":"Canvie duck.ist · mumlu kanvas","p":1799,"o":2299},{"n":"Canvie Pixie · mumlu kanvas","p":1099,"o":1499},{"n":"Gabardin Midi","p":1299,"o":1699},{"n":"Freebag · su itici bel çantası","p":1199,"o":1499},{"n":"Sunkissed Ducky 2.0 · plaj çantası","p":1120,"o":1400},{"n":"Backpack · sırt çantası","p":750,"o":1199},{"n":"Shopper Bag · pembe","p":699,"o":1200},{"n":"Çanta askısı","p":399,"o":599},{"n":"Kems Company · İyot ve Kolpos serisi","p":400,"o":500}],"qs":[{"id":"q1","t":"Kargo her siparişte mi ücretsiz, yoksa 999 TL ve üzeri siparişte mi? (Site düzeltme rehberindeki 4. madde buna göre uygulanacak)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q2","t":"Sipariş sorgulama sayfasına yazılacak, müşterilerin arayabileceği telefon numarası hangisi? (Sözleşmede ve KVKK sayfasında “Müşteri Hizmetleri” olarak 0546 ile başlayan bir numara yazıyor; o mu olsun?)","from":"Kemal","to":"Ayşenur","d":"2026-12-05"},{"id":"q3","t":"İade süresi hangisi: 14 gün mü, 14 iş günü mü? (Ana sayfada “14 iş günü”, ürün sayfası ve sözleşmelerde “14 gün” yazıyor)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q4","t":"Gabardin Midi'nin askı uzunluğu kaç cm? (Ürün açıklamasında ölçü boş kalmış)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q5","t":"Sunkissed Ducky ve Freebag Kadife'de renge göre fiyat farklı. Bilerek mi, yoksa düzeltilmeli mi?","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q6","t":"Yılbaşına yetişmesi için son sipariş günü hangi tarih olsun? (23 Aralık hikâye önerisi için)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q7","t":"Instagram verilerini panoya bağlamak için Kemal'le birlikte ne zaman 15 dakika ayırabilirsin?","from":"Kemal","to":"Ayşenur","d":"2026-12-05"},{"id":"q8","t":"Hangi markaları takip ediyorsun, ilham alıyorsun? Site ya da Instagram linkleriyle yazar mısın? (Marka sekmesindeki ilham panosuna eklenecek)","from":"Kemal","to":"Ayşenur","d":"2026-12-05"},{"id":"q9","t":"Freebag'in ölçüsü (genişlik × yükseklik × derinlik), askı uzunluğu, kumaşı ve bakım/yıkama bilgisi nedir? (Ürün açıklaması için)","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q10","t":"Sunkissed Ducky 2.0'ın ölçüsü, kumaşı ve bakım/yıkama bilgisi nedir?","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q11","t":"Shopper Bag'in ölçüsü, sap uzunluğu, kumaşı ve bakım bilgisi nedir?","from":"Claude","to":"Ayşenur","d":"2026-12-05"},{"id":"q12","t":"Ayrı satılan çanta askısının uzunluğu ve malzemesi nedir? Canvie ile gelen 110 cm'lik askıyla aynı mı?","from":"Claude","to":"Ayşenur","d":"2026-12-05"}]}</script>
+<template id="docs"><div id="d-r"><style>.doc-r{color-scheme:light dark;--g:#1C7E3C;--g2:light-dark(#E6F2EA,#14301f);--bg:light-dark(#FBF8F1,#0d1a14);--card:light-dark(#fff,#13241b);--ink:light-dark(#031C37,#EEF3EF);--mute:light-dark(#5b6670,#9fb0a6);--line:light-dark(#e6e1d6,#24392d);--am:#F7AB25;--red:#D9362B;--r2:light-dark(#fdecea,#3a1714)}.doc-r *{box-sizing:border-box;min-width:0}.doc-r{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}.doc-r .pad{padding-inline:max(5vw,16px)}.doc-r .wrap{max-width:980px;margin:0 auto}.doc-r .top{background:var(--g);color:#fff;padding-block:34px 28px}.doc-r h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}.doc-r .lead{max-width:62ch;opacity:.92;margin:12px 0 0}.doc-r .ix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}.doc-r .ix a{background:rgba(255,255,255,.13);border-radius:12px;padding:12px 14px;color:#fff;text-decoration:none;font-size:14px}.doc-r .ix b{display:block;font-size:22px}.doc-r section{padding-block:30px;border-bottom:1px solid var(--line);scroll-margin-top:12px}.doc-r .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--am);color:#031C37;font-weight:700;margin-bottom:6px}.doc-r h2{font-size:24px;line-height:1.2;margin:0 0 4px}.doc-r .where{color:var(--mute);font-size:14px;margin:0 0 10px}.doc-r ol{padding-left:22px}.doc-r li{margin:4px 0}.doc-r .pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:12px 0}.doc-r .box{border-radius:12px;padding:10px 12px;font-size:15px;position:relative;border:1px solid var(--line);background:var(--card)}.doc-r .box small{display:block;font-size:12px;font-weight:600;margin-bottom:4px}.doc-r .box.f small{color:var(--red)}.doc-r .box.f{background:var(--r2);border-color:transparent}.doc-r .box.y small{color:var(--g)}.doc-r .box.y{background:var(--g2);border-color:transparent}.doc-r .box p{margin:0;overflow-wrap:anywhere}.doc-r .cp{margin-top:8px;font:inherit;font-size:13px;font-weight:600;border:0;border-radius:8px;min-height:36px;padding:6px 12px;background:var(--g);color:#fff;cursor:pointer}.doc-r .cp:focus-visible{outline:3px solid var(--am);outline-offset:2px}.doc-r .tip{background:var(--g2);border-radius:12px;padding:10px 14px;font-size:15px;margin-top:10px}.doc-r .warn{background:color-mix(in srgb,var(--am) 25%,transparent);border-radius:12px;padding:10px 14px;font-size:15px;margin-top:10px}.doc-r .opt{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:12px;background:var(--card)}.doc-r .opt h3{font-size:17px;margin:0 0 4px}.doc-r mark{background:color-mix(in srgb,var(--am) 45%,transparent);color:inherit;border-radius:4px;padding:0 3px}.doc-r .foot{color:var(--mute);font-size:14px;padding-block:24px 48px}.doc-r a{color:var(--g)}@media(max-width:700px){.doc-r .pair{grid-template-columns:minmax(0,1fr)}.doc-r .ix{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.doc-r .pad{padding-inline:0}.doc-r .wrap{max-width:none}
+.doc-r .top{border-radius:14px;padding:22px 20px 20px;margin:-2px 0 8px}
+.doc-r nav.scroll{position:static!important}
+.doc-r section{scroll-margin-top:90px}
+</style>
+<header class="top pad"><div class="wrap">
+ <h1>Site düzeltmeleri</h1>
+ <p class="lead">Ayşenur, ilk 4 madde sitede müşterinin ilk göreceği hatalar; 5–11 sonra yapılabilir. Her adımda neyi bulup neyle değiştireceğin yazıyor; metni kopyala düğmesiyle alıp ikas’ta yapıştırman yeterli. Bitirince panoda Sorunlar sekmesinde ilgili kutuyu işaretle.</p>
+ <div class="ix"><a href="#r-instagram" data-jump="r-instagram"><b>1</b>Instagram ve Facebook ikonları</a><a href="#r-eposta" data-jump="r-eposta"><b>2</b>Gizlilikteki yanlış e-posta</a><a href="#r-telefon" data-jump="r-telefon"><b>3</b>Sipariş sorgulamadaki ***</a><a href="#r-kargo" data-jump="r-kargo"><b>4</b>Kargo bilgisi</a></div>
+ <p class="lead" style="margin-top:18px;font-weight:600">Sonra: orta önemli</p>
+ <div class="ix"><a href="#r-iade" data-jump="r-iade"><b>5</b>İade süresi yazımı</a><a href="#r-iade-gun" data-jump="r-iade-gun"><b>6</b>İade şartlarındaki günler</a><a href="#r-sozlesme" data-jump="r-sozlesme"><b>7</b>Sözleşmedeki eski bilgiler</a><a href="#r-iletisim" data-jump="r-iletisim"><b>8</b>İletişim ve satıcı bilgisi</a><a href="#r-gabardin" data-jump="r-gabardin"><b>9</b>Gabardin Midi askı ölçüsü</a><a href="#r-seo" data-jump="r-seo"><b>10</b>Arama motoru başlıkları</a><a href="#r-aciklama" data-jump="r-aciklama"><b>11</b>Ürün açıklamaları (hazır metin)</a></div>
+</div></header>
+<main class="pad"><div class="wrap">
+
+<section id="r-instagram"><span class="n">1</span><h2>Instagram ikonu ve Facebook ikonu</h2>
+ <p class="where">Nerede: sitenin en altındaki (footer) sosyal medya ikonları, bütün sayfalarda.</p>
+ <ol>
+  <li>ikas panelinde temayı düzenleme (özelleştir) ekranını aç ve sayfanın en altındaki footer bölümünü seç.</li>
+  <li>Instagram bağlantısını değiştir:</li>
+ </ol>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>https://www.instagram.com/</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t1">https://www.instagram.com/duck.ist/</p><button class="cp" data-c="r-t1">Kopyala</button></div></div>
+ <ol start="3"><li><b>Facebook</b> ikonunu kaldır ya da bağlantısını boş bırak. Kemal’in kararı: duck.ist’in Facebook sayfası yok.</li><li>Kaydet, siteyi aç, en alttaki Instagram ikonuna dokunup @duck.ist’e gittiğini kontrol et.</li></ol>
+ <p class="tip">TikTok (@duck.ist) ve Pinterest bağlantıları doğru, onlara dokunma.</p>
+</section>
+
+<section id="r-eposta"><span class="n">2</span><h2>Gizlilik politikasındaki yanlış e-posta</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/pages/gizlilik-politikasi">duck.ist/pages/gizlilik-politikasi</a> · ikas’ta Sayfalar altında “Gizlilik Politikası”</p>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>Gizlilik politikamız ile ilgili her türlü soru ve önerileriniz için <mark>eticaret@stlteknoloji.com</mark> adresine email gönderebilirsiniz.</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t2">Gizlilik politikamız ile ilgili her türlü soru ve önerileriniz için hello@duck.ist adresine e-posta gönderebilirsiniz.</p><button class="cp" data-c="r-t2">Kopyala</button></div></div>
+ <p class="tip">Bu adres başka bir firmaya ait, şablondan kalmış. Aynı sayfanın altında hello@duck.ist zaten yazıyor.</p>
+</section>
+
+<section id="r-telefon"><span class="n">3</span><h2>Sipariş sorgulamadaki *, **, ***</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/pages/order-tracking">duck.ist/pages/order-tracking</a> · ikas’ta Sayfalar altında sipariş sorgulama sayfası</p>
+ <p>Sayfada iki cümlede telefon yerine yıldız var. İkisini de aşağıdakiyle değiştir; <mark>altı çizili boşluğa</mark> müşterilerin arayabileceği telefon numarasını yaz.</p>
+ <div class="pair"><div class="box f"><small>Şu an (iki yerde: * ve ***)</small><p>Siparişlerinizle ilgili tüm sorularınız ve ürünlerle ilgili bilgi almak için Türkiye'nin her yerinden <mark>*</mark> numaralı telefonumuzdan bize ulaşabilir veya iletişim formumuzu doldurarak destek talebinde bulunabilirsiniz.</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t3">Siparişlerinizle ilgili tüm sorularınız ve ürünlerle ilgili bilgi almak için Türkiye'nin her yerinden ____________ numaralı telefonumuzdan, hello@duck.ist adresinden ya da iletişim formumuzu doldurarak bize ulaşabilirsiniz.</p><button class="cp" data-c="r-t3">Kopyala</button></div></div>
+ <p>Sayfada tek başına duran <mark>*</mark> ve <mark>**</mark> satırları da var; bunları sil.</p>
+ <p class="warn">Telefon boşluğunu doldurmadan kaydetme; yoksa sitede alt çizgi görünür.</p>
+</section>
+
+<section id="r-kargo"><span class="n">4</span><h2>Kargo bilgisi</h2>
+ <p class="where">Nerede: sitenin üst bandı (“Ücretsiz Kargo”), ürün sayfaları (“999 TL üzeri ücretsiz kargo”), <a href="https://duck.ist/pages/iptal-iade-sartlari">iptal-iade şartları</a> ve <a href="https://duck.ist/pages/mesafeli-satis-sozlesmesi">mesafeli satış sözleşmesi</a> (“kargo ücreti alıcıya ait”)</p>
+ <ol><li>Önce gerçeği bul: ikas panelinde kargo ayarlarına bak. Ücretsiz kargo için bir alt sınır (ör. 999 TL) var mı?</li><li>Hangisi doğruysa aşağıdaki seçeneklerden yalnız onu uygula.</li></ol>
+ <div class="opt"><h3>A · Her siparişte kargo ücretsizse</h3>
+  <p>Ürün sayfasındaki “999 TL üzeri ücretsiz kargo” yazısını “Ücretsiz kargo” yap. Üst bant doğru, kalsın.</p>
+  <div class="pair"><div class="box f"><small>Şu an (sözleşmede)</small><p>Ürün sevkiyat masrafı olan kargo ücreti ALICI tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t4">Ürün sevkiyat masrafı olan kargo ücreti SATICI tarafından karşılanır.</p><button class="cp" data-c="r-t4">Kopyala</button></div></div>
+  <div class="pair"><div class="box f"><small>Şu an (iade şartlarında)</small><p>Ürün sevkiyat masrafı olan kargo ücretleri alıcılar tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t5">Ürün sevkiyat masrafı olan kargo ücretleri satıcı tarafından karşılanır.</p><button class="cp" data-c="r-t5">Kopyala</button></div></div>
+ </div>
+ <div class="opt"><h3>B · 999 TL ve üzeri siparişte ücretsizse</h3>
+  <div class="pair"><div class="box f"><small>Şu an (üst bant)</small><p>Ücretsiz Kargo</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t6">999 TL üzeri ücretsiz kargo</p><button class="cp" data-c="r-t6">Kopyala</button></div></div>
+  <div class="pair"><div class="box f"><small>Şu an (sözleşmede)</small><p>Ürün sevkiyat masrafı olan kargo ücreti ALICI tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t7">999 TL ve üzeri siparişlerde kargo ücreti SATICI tarafından karşılanır; bu tutarın altındaki siparişlerde kargo ücreti ALICI tarafından ödenir.</p><button class="cp" data-c="r-t7">Kopyala</button></div></div>
+  <div class="pair"><div class="box f"><small>Şu an (iade şartlarında)</small><p>Ürün sevkiyat masrafı olan kargo ücretleri alıcılar tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t8">999 TL ve üzeri siparişlerde kargo ücreti satıcı tarafından karşılanır; bu tutarın altındaki siparişlerde kargo ücreti alıcı tarafından ödenir.</p><button class="cp" data-c="r-t8">Kopyala</button></div></div>
+ </div>
+ <p class="warn">Sözleşme ve iade şartları hukuki metin. Bu cümleler yalnız siteyle tutarlı olsun diye; metnin geri kalanını (iade süreleri, eski maddeler) bir avukata göstermek iyi olur. Panoda Sorunlar sekmesinde bunlar ayrıca yazıyor.</p>
+</section>
+
+<section id="r-iade"><span class="n">5</span><h2>İade süresi yazımı</h2>
+ <p class="where">Nerede: ana sayfadaki avantaj şeridi · ikas’ta tema düzenleme, ana sayfa</p>
+ <p>Ana sayfada “14 iş günü”, ürün sayfasında ve sözleşmelerde “14 gün” yazıyor. Panodaki Sorular sekmesinde bu soru sana soruldu. Sözleşmeler “14 gün” dediği için önerim ana sayfayı ona uydurmak:</p>
+ <div class="pair"><div class="box f"><small>Şu an (ana sayfa)</small><p>14 İş Günü İçerisinde İade</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t9">14 Gün İçinde İade</p><button class="cp" data-c="r-t9">Kopyala</button></div></div>
+ <p class="tip">“14 iş günü” kalsın istersen sözleşme ve iade şartları da değişmeli; o zaman Kemal’e söyle.</p>
+</section>
+
+<section id="r-iade-gun"><span class="n">6</span><h2>İade şartlarındaki 10 ve 20 gün</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/pages/iptal-iade-sartlari">iptal-iade şartları</a>, “İADE KOŞULLARI” paragrafı</p>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>SATICI, cayma bildiriminin kendisine ulaşmasından itibaren en geç 10 günlük süre içerisinde toplam bedeli ve ALICI’yı borç altına sokan belgeleri ALICI’ ya iade etmek ve 20 günlük süre içerisinde malı iade almakla yükümlüdür.</p></div><div class="box y"><small>Önerilen (avukata göster)</small><p id="r-t10">SATICI, cayma bildiriminin kendisine ulaştığı tarihten itibaren en geç 14 gün içinde, tahsil edilen tüm ödemeleri ALICI’ya iade etmekle yükümlüdür. ALICI, cayma bildirimini yönelttiği tarihten itibaren 10 gün içinde malı SATICI’ya geri gönderir.</p><button class="cp" data-c="r-t10">Kopyala</button></div></div>
+ <p class="warn">Bu süreler 2014 tarihli Mesafeli Sözleşmeler Yönetmeliği’ne göre yazıldı. Hukuki metin olduğu için uygulamadan önce bir avukata ya da muhasebecine göster.</p>
+</section>
+
+<section id="r-sozlesme"><span class="n">7</span><h2>Mesafeli satış sözleşmesindeki eski bilgiler</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/pages/mesafeli-satis-sozlesmesi">mesafeli satış sözleşmesi</a></p>
+ <p><b>a)</b> Bakanlığın adı değişti:</p>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>BAKANLIK : Gümrük ve Ticaret Bakanlığı’nı,</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t11">BAKANLIK : Ticaret Bakanlığı’nı,</p><button class="cp" data-c="r-t11">Kopyala</button></div></div>
+ <p><b>b)</b> Hakem heyeti sınırları 2014 rakamlarıyla yazılmış; bu sınırlar her yıl değişiyor. “28/05/2014 tarihinden itibaren geçerli olmak üzere” ile başlayan rakamlı bölümü (2.000 TL, 3.000 TL satırları) sil ve üstteki cümleyi şununla değiştir:</p>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>…aşağıdaki kanunda belirtilen parasal sınırlar dâhilinde tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici sorunları hakem heyetine veya tüketici mahkemesine yapılacaktır. Parasal sınıra ilişkin bilgiler aşağıdadır:</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t12">Şikâyet ve itirazlar, Ticaret Bakanlığı tarafından her yıl ilan edilen parasal sınırlar dâhilinde, tüketicinin yerleşim yerinin bulunduğu veya tüketici işleminin yapıldığı yerdeki tüketici hakem heyetine veya tüketici mahkemesine yapılır.</p><button class="cp" data-c="r-t12">Kopyala</button></div></div>
+ <p><b>c)</b> Sözleşmenin sonunda “İşbu Sözleşme ticari amaçlarla yapılmaktadır.” cümlesi var. Bu bir tüketici sözleşmesi; cümle yanlış anlaşılabilir. Avukata sorup silmeni öneririm.</p>
+</section>
+
+<section id="r-iletisim"><span class="n">8</span><h2>İletişim sayfası ve satıcı bilgisi</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/pages/iletisim">iletişim</a> · ikas’ta Sayfalar altında “İletişim”</p>
+ <p>Sayfada yalnız form var. Satıcı bilgisi sözleşmenin 4. maddesinde yazıyor; aynısını iletişim sayfasına da koy. Ayrıca formun üstündeki cümlede yazım hatası var:</p>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>Görüş, öneri ya da şikayetiniz paylaşmak isterseniz, "İletişim Formu"nu doldurarak bize ulaştırabilirsiniz.</p></div><div class="box y"><small>Bununla değiştir</small><p id="r-t13">Görüş, öneri ya da şikâyetinizi paylaşmak isterseniz iletişim formunu doldurabilir ya da hello@duck.ist adresine yazabilirsiniz.</p><button class="cp" data-c="r-t13">Kopyala</button></div></div>
+ <p>Formun üstüne ya da altına şu bilgileri ekle; köşeli parantezleri sözleşmenin 4. maddesinden ve vergi levhandan doldur:</p>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Eklenecek</small><p id="r-t14">Satıcı: [vergi levhasındaki ad] / duck.ist<br>Adres: [sözleşmedeki adres]<br>Telefon: [telefon numarası]<br>E-posta: hello@duck.ist<br>Vergi dairesi ve numarası: [vergi levhasından]</p><button class="cp" data-c="r-t14">Kopyala</button></div></div>
+ <p class="tip">Satıcı adı sayfalarda üç farklı biçimde yazıyor (“… Adınır/duck.ist”, “… Adınır”, “… Gündoğdu/duck.ist”). Vergi levhasındaki adı seç, KVKK, gizlilik, iade şartları ve sözleşmede hep aynısını kullan.</p>
+</section>
+
+<section id="r-gabardin"><span class="n">9</span><h2>Gabardin Midi askı ölçüsü</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/gabardin-midi-duck-ist">Gabardin Midi</a> ürün açıklaması, “Özellikler”</p>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>Çift omuz askı cm'dir.</p></div><div class="box y"><small>Bununla değiştir (ölçüyü yaz)</small><p id="r-t15">Çift omuz askısının uzunluğu ___ cm’dir.</p><button class="cp" data-c="r-t15">Kopyala</button></div></div>
+ <p class="tip">Ölçü sorusu panoda Sorular sekmesinde de var.</p>
+</section>
+
+<section id="r-seo"><span class="n">10</span><h2>Arama motoru başlıkları</h2>
+ <p class="where">Nerede: ikas’ta her sayfanın ayarlarındaki arama motoru (SEO) alanı · menü adı farklı olabilir</p>
+ <p>İletişim, Hakkımızda, KVKK gibi sayfaların hepsi Google’da ana sayfanın başlığıyla görünüyor. Her sayfaya kendi başlığını ve kısa açıklamasını yaz. Ana sayfa kalsın.</p>
+ <div class="opt"><h3>Hakkımızda <span style="font-weight:400;font-size:13px">· /pages/hakkimizda</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s0a">Hakkımızda | duck.ist</p><button class="cp" data-c="r-s0a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s0b">duck.ist’in hikâyesi: İstanbul’un ruhundan ilham alan özenli çanta tasarımları ve kurucumuzdan bir not.</p><button class="cp" data-c="r-s0b">Kopyala</button></div></div></div><div class="opt"><h3>İletişim <span style="font-weight:400;font-size:13px">· /pages/iletisim</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s1a">İletişim | duck.ist</p><button class="cp" data-c="r-s1a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s1b">Sipariş, iade ya da ürünlerimizle ilgili sorularınız için bize hello@duck.ist adresinden ya da iletişim formundan ulaşın.</p><button class="cp" data-c="r-s1b">Kopyala</button></div></div></div><div class="opt"><h3>Sıkça Sorulan Sorular <span style="font-weight:400;font-size:13px">· /pages/sss</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s2a">Sıkça Sorulan Sorular | duck.ist</p><button class="cp" data-c="r-s2a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s2b">Sipariş, kargo, iade ve ödeme hakkında merak ettikleriniz.</p><button class="cp" data-c="r-s2b">Kopyala</button></div></div></div><div class="opt"><h3>Sipariş sorgulama <span style="font-weight:400;font-size:13px">· /pages/order-tracking</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s3a">Sipariş Sorgulama | duck.ist</p><button class="cp" data-c="r-s3a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s3b">Siparişinizin durumunu öğrenin ya da bize ulaşın.</p><button class="cp" data-c="r-s3b">Kopyala</button></div></div></div><div class="opt"><h3>İptal ve iade şartları <span style="font-weight:400;font-size:13px">· /pages/iptal-iade-sartlari</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s4a">İptal ve İade Şartları | duck.ist</p><button class="cp" data-c="r-s4a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s4b">duck.ist’te sipariş iptali, cayma hakkı ve iade adımları.</p><button class="cp" data-c="r-s4b">Kopyala</button></div></div></div><div class="opt"><h3>Mesafeli satış sözleşmesi <span style="font-weight:400;font-size:13px">· /pages/mesafeli-satis-sozlesmesi</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s5a">Mesafeli Satış Sözleşmesi | duck.ist</p><button class="cp" data-c="r-s5a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s5b">duck.ist mesafeli satış sözleşmesi.</p><button class="cp" data-c="r-s5b">Kopyala</button></div></div></div><div class="opt"><h3>Gizlilik politikası <span style="font-weight:400;font-size:13px">· /pages/gizlilik-politikasi</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s6a">Gizlilik Politikası | duck.ist</p><button class="cp" data-c="r-s6a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s6b">duck.ist gizlilik politikası: kişisel bilgilerinizi nasıl koruduğumuz.</p><button class="cp" data-c="r-s6b">Kopyala</button></div></div></div><div class="opt"><h3>KVKK <span style="font-weight:400;font-size:13px">· /pages/kvkk</span></h3><div class="pair"><div class="box f"><small>Başlık (title)</small><p>duck.ist | İstanbul’dan İlham Alan Çanta Tasarımları</p></div><div class="box y"><small>Yeni başlık</small><p id="r-s7a">KVKK Aydınlatma Metni | duck.ist</p><button class="cp" data-c="r-s7a">Kopyala</button></div></div><div class="pair"><div class="box f"><small>Açıklama (description)</small><p>Ana sayfanınkiyle aynı</p></div><div class="box y"><small>Yeni açıklama</small><p id="r-s7b">duck.ist kişisel verilerin korunması aydınlatma metni.</p><button class="cp" data-c="r-s7b">Kopyala</button></div></div></div>
+</section>
+
+<section id="r-aciklama"><span class="n">11</span><h2>Boş ürün açıklamaları</h2>
+ <p class="where">Nerede: ikas’ta Ürünler, ürünün “Açıklama” alanı; SEO metni aynı ürünün arama motoru ayarında</p>
+ <p>Canvie Huge ve Pixie’nin ölçüleri sitedeki ölçü görsellerinden, kumaş ve bakım bilgisi Canvie duck.ist’in açıklamasından alındı. Ölçü görselleri “detaylı bilgi açıklamada” diyor ama açıklama boş; bu yüzden önce bu ikisini ekle. Diğerlerinde bilinmeyen yerler <mark>___</mark> ile boş bırakıldı; doldurmadan yayınlama.</p>
+ <div class="opt"><h3>Canvie Huge <span style="font-weight:400;font-size:13px">· <a href="https://duck.ist/canvie-huge---mumlu-kanvas-canta">sayfa</a></span></h3>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Ürün açıklaması</small><p id="r-u0a" style="white-space:pre-line">Gün boyu yanında taşıdığın her şeye yer açan büyük Canvie. Mumlu kanvası sayesinde İstanbul’un ani yağmurlarına da hazır. ☔
+
+Mumlu kanvas: %100 pamuk ipliklerle dokunan bu kumaş, çift taraflı parafin mum kaplaması sayesinde suya ve lekelere karşı dirençlidir. Yoğun dokusu çantanın uzun ömürlü ve sağlam olmasını sağlar.
+
+Özellikler
+• 33 cm genişlik, 28 cm yükseklik, 13 cm derinlik
+• Omuz askısı 60 cm
+• 110 cm ayarlanabilir çapraz askı hediye. İstediğin askı rengini sipariş notuna yaz: Forest, Midnight, Amber, Mink, Hazel, Ivory, Espresso, Merlot. Seçim yapılmazsa askı rengini stok durumuna göre biz belirleriz. (Görseldeki askı siparişe dahil değildir.)
+• %100 pamuklu mumlu kanvas
+• Renkler: Shadow, Midnight, Rust, Sand
+
+Bakım
+• Kuru temizleme, çamaşır ve kurutma makinesi kullanmayın.
+• Sıcak suyla temizlemeyin; ılık, nemli bir bezle silin.
+• Doğrudan güneş ışığında bırakmamaya özen gösterin.
+• Katlamadan, buruşturmadan; asarak ya da düz yatırarak saklayın.</p><button class="cp" data-c="r-u0a">Kopyala</button></div></div>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Arama motoru açıklaması (SEO)</small><p id="r-u0b">Canvie Huge: %100 pamuklu mumlu kanvastan, suya ve lekeye dirençli büyük boy çanta. 33×28×13 cm, 110 cm hediye çapraz askıyla.</p><button class="cp" data-c="r-u0b">Kopyala</button></div></div>
+ </div><div class="opt"><h3>Canvie Pixie <span style="font-weight:400;font-size:13px">· <a href="https://duck.ist/canvie-pixie---mumlu-kanvas-canta">sayfa</a></span></h3>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Ürün açıklaması</small><p id="r-u1a" style="white-space:pre-line">Küçük, derli toplu ve her kombine yakışan Canvie Pixie. Elde taşı ya da hediye askısıyla çapraz tak.
+
+Mumlu kanvas: %100 pamuk ipliklerle dokunan bu kumaş, çift taraflı parafin mum kaplaması sayesinde suya ve lekelere karşı dirençlidir. Yoğun dokusu çantanın uzun ömürlü ve sağlam olmasını sağlar.
+
+Özellikler
+• 18 cm genişlik, 16 cm yükseklik, 9 cm derinlik
+• El askısı 24 cm
+• 110 cm ayarlanabilir çapraz askı hediye. İstediğin askı rengini sipariş notuna yaz: Forest, Midnight, Amber, Mink, Hazel, Ivory, Espresso, Merlot. Seçim yapılmazsa askı rengini stok durumuna göre biz belirleriz. (Görseldeki askı siparişe dahil değildir.)
+• %100 pamuklu mumlu kanvas
+• Renkler: Midnight, Shadow, Rust, Army, Sand
+
+Bakım
+• Kuru temizleme, çamaşır ve kurutma makinesi kullanmayın.
+• Sıcak suyla temizlemeyin; ılık, nemli bir bezle silin.
+• Doğrudan güneş ışığında bırakmamaya özen gösterin.
+• Katlamadan, buruşturmadan; asarak ya da düz yatırarak saklayın.</p><button class="cp" data-c="r-u1a">Kopyala</button></div></div>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Arama motoru açıklaması (SEO)</small><p id="r-u1b">Canvie Pixie: mumlu kanvastan küçük boy çanta. 18×16×9 cm, 110 cm hediye çapraz askıyla. Beş renk seçeneği duck.ist’te.</p><button class="cp" data-c="r-u1b">Kopyala</button></div></div>
+ </div><div class="opt"><h3>Freebag <span style="font-weight:400;font-size:13px">· <a href="https://duck.ist/freebag---su-itici-bel-cantasi">sayfa</a></span></h3>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Ürün açıklaması</small><p id="r-u2a" style="white-space:pre-line">Eller serbest, gün senin. Freebag, su itici kumaşıyla şehirde de yolda da yanında olan bel çantası.
+
+Özellikler
+• Su itici kumaş
+• Fermuarlı ana bölme
+• Ayarlanabilir askı
+• Ölçü: ___ cm genişlik, ___ cm yükseklik, ___ cm derinlik
+• Askı uzunluğu: ___ cm
+• Malzeme: ___
+• Renkler: Ekru, Kahverengi, Lacivert, Yeşil
+
+Bakım
+• ___</p><button class="cp" data-c="r-u2a">Kopyala</button></div></div>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Arama motoru açıklaması (SEO)</small><p id="r-u2b">Freebag: su itici kumaştan bel çantası. Ekru, kahverengi, lacivert ve yeşil renk seçenekleriyle duck.ist’te.</p><button class="cp" data-c="r-u2b">Kopyala</button></div></div>
+ <p class="warn">Ölçü, askı uzunluğu, malzeme ve bakım bilgisi sitede yok: boşlukları doldur. Panodaki Sorular sekmesinde de soruldu.</p></div><div class="opt"><h3>Sunkissed Ducky 2.0 <span style="font-weight:400;font-size:13px">· <a href="https://duck.ist/sunkissed-ducky-plaj-cantasi">sayfa</a></span></h3>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Ürün açıklaması</small><p id="r-u3a" style="white-space:pre-line">Güneşi, denizi ve rengi sevenler için. Sunkissed Ducky 2.0, havlundan kitabına kadar plaj gününün her şeyini taşıyan desenli çanta. ☀️
+
+Özellikler
+• Desenli kumaş, astarlı iç
+• Dış cepler
+• Kumaş saplar
+• Ölçü: ___ cm genişlik, ___ cm yükseklik, ___ cm derinlik
+• Malzeme: ___
+• Desenler: Olive, World, Sorbet, Confetti, Carefree, Amalfi
+
+Bakım
+• ___</p><button class="cp" data-c="r-u3a">Kopyala</button></div></div>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Arama motoru açıklaması (SEO)</small><p id="r-u3b">Sunkissed Ducky 2.0: renkli desenli plaj çantası. Altı desen seçeneğiyle duck.ist’te.</p><button class="cp" data-c="r-u3b">Kopyala</button></div></div>
+ <p class="warn">Ölçü, malzeme ve bakım bilgisi sitede yok. Desenlere göre fiyat farkı varsa açıklamada belirtmek iyi olur. Panodaki Sorular sekmesinde de soruldu.</p></div><div class="opt"><h3>Shopper Bag <span style="font-weight:400;font-size:13px">· <a href="https://duck.ist/shopper-bag">sayfa</a></span></h3>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Ürün açıklaması</small><p id="r-u4a" style="white-space:pre-line">Pazara da işe de. Ekru gövdesi ve pembe saplarıyla Shopper Bag, günlük alışverişin en tatlı hali.
+
+Özellikler
+• Ekru gövde, pembe saplar
+• Ölçü: ___ cm genişlik, ___ cm yükseklik
+• Sap uzunluğu: ___ cm
+• Malzeme: ___
+
+Bakım
+• ___</p><button class="cp" data-c="r-u4a">Kopyala</button></div></div>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Arama motoru açıklaması (SEO)</small><p id="r-u4b">Shopper Bag: ekru gövdesi ve pembe saplarıyla günlük alışveriş çantası. duck.ist’te.</p><button class="cp" data-c="r-u4b">Kopyala</button></div></div>
+ <p class="warn">Ölçü, sap uzunluğu, malzeme ve bakım bilgisi sitede yok. Panodaki Sorular sekmesinde de soruldu.</p></div><div class="opt"><h3>Çanta askısı <span style="font-weight:400;font-size:13px">· <a href="https://duck.ist/canta-askisi">sayfa</a></span></h3>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Ürün açıklaması</small><p id="r-u5a" style="white-space:pre-line">Çantanı bir askıyla yenile. Canvie çantalarına uygun, renk renk askılar.
+
+Özellikler
+• Metal kancalı, ayarlanabilir
+• Uzunluk: ___ cm
+• Malzeme: ___
+• 12 renk seçeneği</p><button class="cp" data-c="r-u5a">Kopyala</button></div></div>
+ <div class="pair"><div class="box y" style="grid-column:1/-1"><small>Arama motoru açıklaması (SEO)</small><p id="r-u5b">Çanta askısı: Canvie çantalarına uygun, 12 renk seçenekli ayarlanabilir askı. duck.ist’te.</p><button class="cp" data-c="r-u5b">Kopyala</button></div></div>
+ <p class="warn">Uzunluk ve malzeme sitede yok. Canvie ile gelen çapraz askı 110 cm; aynı askıysa onu yaz. Panodaki Sorular sekmesinde de soruldu.</p></div>
+ <p class="tip">Canvie duck.ist’in açıklamasında hem “suya dirençli” hem “Su geçirmez” yazıyor. Kumaş suya dirençli olduğu için “Su geçirmez” satırını “Suya dayanıklı” yapmanı öneririm.</p>
+ <p class="tip">Gabardin Midi ve Backpack’in açıklaması zaten var; Gabardin’de yalnız askı ölçüsü eksik (madde 9).</p>
+</section>
+
+</div></main>
+<p class="foot pad"><span class="wrap" style="display:block">Metinler 5 Aralık 2026’da siteden alındı. Hukuki öneriler avukat görüşü değildir. ikas’taki menü adları burada yazandan biraz farklı olabilir; takılırsan panodaki Notlar’a yaz. </span></p>
+
+</div><div id="d-g"><style>.doc-g{color-scheme:light dark;--g:#1C7E3C;--g2:light-dark(#E6F2EA,#14301f);--bg:light-dark(#FBF8F1,#0d1a14);--card:light-dark(#fff,#13241b);--ink:light-dark(#031C37,#EEF3EF);--mute:light-dark(#5b6670,#9fb0a6);--line:light-dark(#e6e1d6,#24392d);--am:#F7AB25}.doc-g *{box-sizing:border-box;min-width:0}.doc-g{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}.doc-g .pad{padding-inline:max(5vw,16px)}.doc-g .wrap{max-width:1100px;margin:0 auto}.doc-g .top{background:var(--g);color:#fff;padding-block:34px 28px}.doc-g h1{font-size:clamp(28px,5vw,44px);line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}.doc-g .lead{max-width:64ch;opacity:.92;margin:12px 0 0}.doc-g .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding-block:28px}.doc-g .it{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.doc-g .im{display:grid;place-items:center;background:#e9e6de;height:300px}.doc-g .im img{max-width:100%;max-height:300px;display:block}.doc-g .tx{padding:12px 14px 14px}.doc-g h3{margin:0;font-size:17px}.doc-g .sz{margin:2px 0 10px;color:var(--mute);font-size:13px}.doc-g .bt{display:flex;gap:8px;flex-wrap:wrap}.doc-g button{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:10px;min-height:40px;padding:6px 14px;background:var(--g);color:#fff;cursor:pointer}.doc-g button.ghost{background:transparent;color:var(--g);border:1px solid var(--line)}.doc-g button:focus-visible{outline:3px solid var(--am);outline-offset:2px}.doc-g details{margin-top:10px}.doc-g summary{cursor:pointer;color:var(--g);font-weight:600;font-size:14px}.doc-g .cap{white-space:pre-wrap;font-size:14px;background:var(--g2);border-radius:10px;padding:8px 10px;margin:6px 0 0}.doc-g .note{background:var(--g2);border-radius:12px;padding:12px 16px;font-size:15px}.doc-g .foot{color:var(--mute);font-size:14px;padding-block:8px 48px}
+.doc-g .pad{padding-inline:0}.doc-g .wrap{max-width:none}
+.doc-g .top{border-radius:14px;padding:22px 20px 20px;margin:-2px 0 8px}
+.doc-g nav.scroll{position:static!important}
+.doc-g section{scroll-margin-top:90px}
+</style>
+<header class="top pad"><div class="wrap"><h1>Aralık–Ocak görselleri</h1>
+<p class="lead">Ayşenur, site banner’ı ve takvimdeki 8 gönderinin görselleri burada. Her görselin yanında açıklama metni var. “İndir” ile kaydet; olmazsa görsele dokun, açılan görsele uzun basıp kaydet.</p></div></header>
+<main class="pad"><div class="wrap">
+<p class="note" style="margin-top:24px">Fotoğraflar duck.ist sitesindeki ürün fotoğrafları; renk adları ve fiyatlar 5 Aralık’ta siteden alındı. Fiyat değişirse görseli yeniden hazırlarım. Değişiklik istersen Genel sekmesindeki Notlar’a yaz.</p>
+<div class="grid"><article class="it"><a class="im" href="/_blob/b2f960d4042c7751dc3f741eec0f1410" target="_blank" rel="noopener"><img src="/_blob/b2f960d4042c7751dc3f741eec0f1410" alt="Site banner · bilgisayar" loading="lazy"></a>
+<div class="tx"><h3>Site banner · bilgisayar</h3><p class="sz">2500×1000 · ikas’ta ana sayfa slider’ına, bilgisayar görseli olarak. Bağlantı: Canvie ürünleri ya da indirimli ürünler.</p>
+<div class="bt"><button class="dl" data-f="01-banner-bilgisayar.jpg" data-u="/_blob/b2f960d4042c7751dc3f741eec0f1410">İndir</button></div>
+</div></article><article class="it"><a class="im" href="/_blob/8d9ea917dffdde7eccfe417afa8989bd" target="_blank" rel="noopener"><img src="/_blob/8d9ea917dffdde7eccfe417afa8989bd" alt="Site banner · telefon" loading="lazy"></a>
+<div class="tx"><h3>Site banner · telefon</h3><p class="sz">1080×1512 · Aynı slider’ın telefon görseli.</p>
+<div class="bt"><button class="dl" data-f="02-banner-telefon.jpg" data-u="/_blob/8d9ea917dffdde7eccfe417afa8989bd">İndir</button></div>
+</div></article><article class="it"><a class="im" href="/_blob/a6dba87b5c73ac15174ffc0e57127852" target="_blank" rel="noopener"><img src="/_blob/a6dba87b5c73ac15174ffc0e57127852" alt="8 Ara · Reels kapağı" loading="lazy"></a>
+<div class="tx"><h3>8 Ara · Reels kapağı</h3><p class="sz">1080×1920 · Canvie Huge’un dört rengini gösterdiğin Reels’in kapağı.</p>
+<div class="bt"><button class="dl" data-f="03-g1-reels-kapak.jpg" data-u="/_blob/a6dba87b5c73ac15174ffc0e57127852">İndir</button><button class="ghost cpb" data-c="g-c03-g1-reels-kapak">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c03-g1-reels-kapak">Shadow, Midnight, Rust, Sand… Canvie Huge’un dört rengi, İstanbul’un dört hâli. 🌫️🌙🍂🏖️
+Hangisi senin İstanbul’un? Yorumlara yaz 👇
+
+Mumlu kanvas Canvie Huge, Merhaba Aralık’ta indirimde. duck.ist
+
+#duckist #canviehuge #kanvasçanta #istanbul #çanta</p></details></div></article><article class="it"><a class="im" href="/_blob/aee596e2abde35fd30ac977c3c91fab0" target="_blank" rel="noopener"><img src="/_blob/aee596e2abde35fd30ac977c3c91fab0" alt="10 Ara · TikTok kapağı" loading="lazy"></a>
+<div class="tx"><h3>10 Ara · TikTok kapağı</h3><p class="sz">1080×1920 · Freebag takma şekilleri videosunun kapağı.</p>
+<div class="bt"><button class="dl" data-f="04-g2-tiktok-kapak.jpg" data-u="/_blob/aee596e2abde35fd30ac977c3c91fab0">İndir</button><button class="ghost cpb" data-c="g-c04-g2-tiktok-kapak">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c04-g2-tiktok-kapak">Freebag’i nasıl takıyorsun? 👀 Su itici, eller serbest.
+(Videoda gösterdiğin takma şekillerini buraya yaz.)
+
+#duckist #freebag #belçantası #çanta #istanbul</p></details></div></article><article class="it"><a class="im" href="/_blob/51906504257ae6e31111e1bfc62e2bb2" target="_blank" rel="noopener"><img src="/_blob/51906504257ae6e31111e1bfc62e2bb2" alt="13 Ara · Karusel 1/4" loading="lazy"></a>
+<div class="tx"><h3>13 Ara · Karusel 1/4</h3><p class="sz">1080×1350 · Merhaba Aralık karuselinin ilk sayfası.</p>
+<div class="bt"><button class="dl" data-f="05-g3-karusel-1.jpg" data-u="/_blob/51906504257ae6e31111e1bfc62e2bb2">İndir</button><button class="ghost cpb" data-c="g-c05-g3-karusel-1">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c05-g3-karusel-1">Merhaba Aralık 🎄 Canvie çantalarda %18–27 indirim, 31 Aralık’a kadar.
+Kaydır, eski ve yeni fiyatları yan yana gör 👉
+
+Canvie Huge ₺2.200 → ₺1.799
+Canvie duck.ist ₺2.299 → ₺1.799
+Canvie Pixie ₺1.499 → ₺1.099
+
+duck.ist
+#duckist #merhabaaralık #canvie #kanvasçanta #indirim</p></details></div></article><article class="it"><a class="im" href="/_blob/23d045b69a0f196e595f2e0e418e1489" target="_blank" rel="noopener"><img src="/_blob/23d045b69a0f196e595f2e0e418e1489" alt="13 Ara · Karusel 2/4" loading="lazy"></a>
+<div class="tx"><h3>13 Ara · Karusel 2/4</h3><p class="sz">1080×1350 · Canvie Huge fiyatı.</p>
+<div class="bt"><button class="dl" data-f="06-g3-karusel-2.jpg" data-u="/_blob/23d045b69a0f196e595f2e0e418e1489">İndir</button><button class="ghost cpb" data-c="g-c06-g3-karusel-2">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c06-g3-karusel-2">Merhaba Aralık 🎄 Canvie çantalarda %18–27 indirim, 31 Aralık’a kadar.
+Kaydır, eski ve yeni fiyatları yan yana gör 👉
+
+Canvie Huge ₺2.200 → ₺1.799
+Canvie duck.ist ₺2.299 → ₺1.799
+Canvie Pixie ₺1.499 → ₺1.099
+
+duck.ist
+#duckist #merhabaaralık #canvie #kanvasçanta #indirim</p></details></div></article><article class="it"><a class="im" href="/_blob/8fc1728dd50ef812c39b6bd570ada719" target="_blank" rel="noopener"><img src="/_blob/8fc1728dd50ef812c39b6bd570ada719" alt="13 Ara · Karusel 3/4" loading="lazy"></a>
+<div class="tx"><h3>13 Ara · Karusel 3/4</h3><p class="sz">1080×1350 · Canvie duck.ist fiyatı.</p>
+<div class="bt"><button class="dl" data-f="07-g3-karusel-3.jpg" data-u="/_blob/8fc1728dd50ef812c39b6bd570ada719">İndir</button><button class="ghost cpb" data-c="g-c07-g3-karusel-3">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c07-g3-karusel-3">Merhaba Aralık 🎄 Canvie çantalarda %18–27 indirim, 31 Aralık’a kadar.
+Kaydır, eski ve yeni fiyatları yan yana gör 👉
+
+Canvie Huge ₺2.200 → ₺1.799
+Canvie duck.ist ₺2.299 → ₺1.799
+Canvie Pixie ₺1.499 → ₺1.099
+
+duck.ist
+#duckist #merhabaaralık #canvie #kanvasçanta #indirim</p></details></div></article><article class="it"><a class="im" href="/_blob/845afaa50ce7064fb6fd92237c51dbca" target="_blank" rel="noopener"><img src="/_blob/845afaa50ce7064fb6fd92237c51dbca" alt="13 Ara · Karusel 4/4" loading="lazy"></a>
+<div class="tx"><h3>13 Ara · Karusel 4/4</h3><p class="sz">1080×1350 · Canvie Pixie fiyatı.</p>
+<div class="bt"><button class="dl" data-f="08-g3-karusel-4.jpg" data-u="/_blob/845afaa50ce7064fb6fd92237c51dbca">İndir</button><button class="ghost cpb" data-c="g-c08-g3-karusel-4">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c08-g3-karusel-4">Merhaba Aralık 🎄 Canvie çantalarda %18–27 indirim, 31 Aralık’a kadar.
+Kaydır, eski ve yeni fiyatları yan yana gör 👉
+
+Canvie Huge ₺2.200 → ₺1.799
+Canvie duck.ist ₺2.299 → ₺1.799
+Canvie Pixie ₺1.499 → ₺1.099
+
+duck.ist
+#duckist #merhabaaralık #canvie #kanvasçanta #indirim</p></details></div></article><article class="it"><a class="im" href="/_blob/df192ae248fb555677b934e93c461670" target="_blank" rel="noopener"><img src="/_blob/df192ae248fb555677b934e93c461670" alt="16 Ara · Hediye rehberi 1/2" loading="lazy"></a>
+<div class="tx"><h3>16 Ara · Hediye rehberi 1/2</h3><p class="sz">1080×1350 · Karusel kapağı.</p>
+<div class="bt"><button class="dl" data-f="09-g4-hediye-1.jpg" data-u="/_blob/df192ae248fb555677b934e93c461670">İndir</button><button class="ghost cpb" data-c="g-c09-g4-hediye-1">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c09-g4-hediye-1">Yılbaşı hediyesi mi arıyorsun? Bütçene göre seçtik 🎁
+
+₺399 · Çanta askısı
+₺699 · Shopper Bag
+₺1.099 · Canvie Pixie
+₺1.799 · Canvie Huge
+
+Kaydet, sonra lazım olur 📌 duck.ist
+#duckist #yılbaşıhediyesi #hediyerehberi #çanta #istanbul</p></details></div></article><article class="it"><a class="im" href="/_blob/1f684fe2b40ec87917d8052f11ab5715" target="_blank" rel="noopener"><img src="/_blob/1f684fe2b40ec87917d8052f11ab5715" alt="16 Ara · Hediye rehberi 2/2" loading="lazy"></a>
+<div class="tx"><h3>16 Ara · Hediye rehberi 2/2</h3><p class="sz">1080×1350 · Bütçeye göre 4 ürün.</p>
+<div class="bt"><button class="dl" data-f="10-g4-hediye-2.jpg" data-u="/_blob/1f684fe2b40ec87917d8052f11ab5715">İndir</button><button class="ghost cpb" data-c="g-c10-g4-hediye-2">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c10-g4-hediye-2">Yılbaşı hediyesi mi arıyorsun? Bütçene göre seçtik 🎁
+
+₺399 · Çanta askısı
+₺699 · Shopper Bag
+₺1.099 · Canvie Pixie
+₺1.799 · Canvie Huge
+
+Kaydet, sonra lazım olur 📌 duck.ist
+#duckist #yılbaşıhediyesi #hediyerehberi #çanta #istanbul</p></details></div></article><article class="it"><a class="im" href="/_blob/cec70a01e748b7ba4badc72ddfb03ee8" target="_blank" rel="noopener"><img src="/_blob/cec70a01e748b7ba4badc72ddfb03ee8" alt="19 Ara · TikTok kapağı" loading="lazy"></a>
+<div class="tx"><h3>19 Ara · TikTok kapağı</h3><p class="sz">1080×1920 · “Çantamda ne var?” videosunun kapağı.</p>
+<div class="bt"><button class="dl" data-f="11-g5-tiktok-kapak.jpg" data-u="/_blob/cec70a01e748b7ba4badc72ddfb03ee8">İndir</button><button class="ghost cpb" data-c="g-c11-g5-tiktok-kapak">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c11-g5-tiktok-kapak">Bugün çantamda ne var: Canvie Pixie 👜
+Sen çantanda neyi hiç eksik etmezsin? 👇
+
+#çantamdanevar #whatsinmybag #duckist #canviepixie #kanvasçanta</p></details></div></article><article class="it"><a class="im" href="/_blob/716c2dc123d3f61c92edfc2414d525a7" target="_blank" rel="noopener"><img src="/_blob/716c2dc123d3f61c92edfc2414d525a7" alt="23 Ara · Hikâye" loading="lazy"></a>
+<div class="tx"><h3>23 Ara · Hikâye</h3><p class="sz">1080×1920 · Tarih boş: “__ Aralık” yerine son sipariş gününü Instagram’da yazı olarak ekle. Alttaki boşluğa geri sayım çıkartması koyabilirsin.</p>
+<div class="bt"><button class="dl" data-f="12-g6-hikaye-son-siparis.jpg" data-u="/_blob/716c2dc123d3f61c92edfc2414d525a7">İndir</button><button class="ghost cpb" data-c="g-c12-g6-hikaye-son-siparis">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c12-g6-hikaye-son-siparis">Yılbaşına yetişsin istiyorsan son sipariş günü: [TARİH] 🎁
+Sonrası yeni yıla kalır. duck.ist
+(Tarih, Sorular sekmesindeki cevaba göre yazılacak.)</p></details></div></article><article class="it"><a class="im" href="/_blob/eb31809fe8427ff3e1067c77c062efef" target="_blank" rel="noopener"><img src="/_blob/eb31809fe8427ff3e1067c77c062efef" alt="28 Ara · Gönderi" loading="lazy"></a>
+<div class="tx"><h3>28 Ara · Gönderi</h3><p class="sz">1080×1350 · Merhaba Aralık son günler hatırlatması.</p>
+<div class="bt"><button class="dl" data-f="13-g7-son-gunler.jpg" data-u="/_blob/eb31809fe8427ff3e1067c77c062efef">İndir</button><button class="ghost cpb" data-c="g-c13-g7-son-gunler">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c13-g7-son-gunler">Merhaba Aralık bitiyor ⏳
+Canvie çantalardaki %18–27 indirim 31 Aralık’ta sona eriyor. Son günler, duck.ist’te.
+
+#duckist #merhabaaralık #canvie #sonfırsat</p></details></div></article><article class="it"><a class="im" href="/_blob/2ef8c96bcbd5d92badfb06d5f6e2a394" target="_blank" rel="noopener"><img src="/_blob/2ef8c96bcbd5d92badfb06d5f6e2a394" alt="2 Oca · Gönderi" loading="lazy"></a>
+<div class="tx"><h3>2 Oca · Gönderi</h3><p class="sz">1080×1350 · Yeni üyelere ilk siparişte %10.</p>
+<div class="bt"><button class="dl" data-f="14-g8-yeni-yil.jpg" data-u="/_blob/2ef8c96bcbd5d92badfb06d5f6e2a394">İndir</button><button class="ghost cpb" data-c="g-c14-g8-yeni-yil">Metni kopyala</button></div>
+<details><summary>Açıklama metni</summary><p class="cap" id="g-c14-g8-yeni-yil">Yeni yıl, yeni çanta ✨
+duck.ist’e üye ol, ilk siparişinde %10 indirim seninle.
+
+duck.ist
+#duckist #yeniyıl #çanta #istanbul</p></details></div></article></div>
+<p class="foot">Kaynak dosyalar: github.com/hkemal94/duck.ist · gorseller/</p></div></main>
+</div><div id="d-k"><style>.doc-k{color-scheme:light dark;--g:#1C7E3C;--g2:light-dark(#E6F2EA,#14301f);--bg:light-dark(#FBF8F1,#0d1a14);--card:light-dark(#fff,#13241b);--ink:light-dark(#031C37,#EEF3EF);--mute:light-dark(#5b6670,#9fb0a6);--line:light-dark(#e6e1d6,#24392d);--am:#F7AB25}.doc-k *{box-sizing:border-box;min-width:0}.doc-k{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}.doc-k .pad{padding-inline:max(5vw,16px)}.doc-k .wrap{max-width:1100px;margin:0 auto}.doc-k .top{background:var(--g);color:#fff;padding-block:36px 30px}.doc-k h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}.doc-k .lead{font-size:17px;max-width:60ch;opacity:.92;margin:12px 0 0}.doc-k .go{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;background:#fff;color:var(--g);font-weight:600;border-radius:12px;padding:10px 18px;text-decoration:none}.doc-k .rt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}.doc-k .rt div{background:rgba(255,255,255,.13);border-radius:14px;padding:14px 16px}.doc-k .rt b{display:block;font-size:20px}.doc-k .rt span{font-size:14px;opacity:.92}.doc-k nav.scroll{display:flex;gap:8px;overflow-x:auto;padding-block:14px;border-bottom:1px solid var(--line)}.doc-k nav.scroll a{flex:none;color:var(--ink);text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:99px;padding:6px 12px;background:var(--card)}@media(min-width:900px){.doc-k nav.scroll{position:sticky;top:0;background:var(--bg);z-index:2}}.doc-k section.st{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px 40px;align-items:start;padding-block:36px;border-bottom:1px solid var(--line);scroll-margin-top:70px}.doc-k .n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--am);color:#031C37;font-weight:700;margin-bottom:8px}.doc-k h2{font-size:26px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}.doc-k .when{color:var(--mute);font-size:14px;margin:0 0 12px}.doc-k ol,.doc-k ul{padding-left:22px;margin:8px 0}.doc-k li{margin:4px 0}.doc-k .tip{background:var(--g2);border-radius:12px;padding:10px 14px;font-size:15px;margin-top:12px}.doc-k .shot{justify-self:center;width:100%;max-width:340px;border-radius:22px;border:8px solid light-dark(#031C37,#2a4236);background:#031C37;overflow:hidden;box-shadow:0 18px 40px -20px rgba(3,28,55,.45)}.doc-k .shot img{display:block;width:100%;height:auto}.doc-k .cap{font-size:13px;color:var(--mute);text-align:center;margin-top:8px}.doc-k .fig{justify-self:center;width:100%;max-width:340px}.doc-k .foot{color:var(--mute);font-size:14px;padding-block:28px 48px}.doc-k a{color:var(--g)}@media(max-width:760px){.doc-k section.st{grid-template-columns:minmax(0,1fr)}.doc-k .rt{grid-template-columns:minmax(0,1fr)}}
+.doc-k .pad{padding-inline:0}.doc-k .wrap{max-width:none}
+.doc-k .top{border-radius:14px;padding:22px 20px 20px;margin:-2px 0 8px}
+.doc-k nav.scroll{position:static!important}
+.doc-k section{scroll-margin-top:90px}
+</style>
+<header class="top pad"><div class="wrap">
+ <h1>duck.ist panosu: nasıl kullanılır?</h1>
+ <p class="lead">Ayşenur, bu sayfa senin için. Pano işlerimizi, gönderileri, kampanyaları ve stoğu tek yerde topluyor. Her gün birkaç dakika bakman yeterli.</p>
+ 
+ <div class="rt">
+  <div><b>Her gün · 2 dk</b><span>Genel sekmesine bak: Bu hafta, yapılacaklar, notlar.</span></div>
+  <div><b>Paylaşınca</b><span>Gönderiyi plana ekle; birkaç gün sonra beğeni ve erişimi yaz.</span></div>
+  <div><b>Haftada bir</b><span>ikas’tan stok Excel’ini indir, panoya bırak.</span></div>
+ </div>
+</div></header>
+<nav class="scroll pad" aria-label="Bölümler"><a href="#k-baslarken" data-jump="k-baslarken">Başlarken</a><a href="#k-her-gun" data-jump="k-her-gun">Genel</a><a href="#k-icerik" data-jump="k-icerik">İçerik</a><a href="#k-takvim" data-jump="k-takvim">Takvim ve Tarihler</a><a href="#k-stok" data-jump="k-stok">Ürünler</a><a href="#k-sorunlar" data-jump="k-sorunlar">Sorunlar</a><a href="#k-sorular" data-jump="k-sorular">Sorular</a><a href="#k-marka" data-jump="k-marka">İlham ve Marka</a><a href="#k-sorun" data-jump="k-sorun">Bir sorun olursa</a></nav>
+<main class="pad"><div class="wrap">
+
+<section class="st" id="k-baslarken"><div>
+ <span class="n">1</span><h2>Başlarken (bir kere)</h2><p class="when">5 dakika</p>
+ <ol>
+  <li>Kemal’in gönderdiği bağlantıyı aç.</li>
+  <li>Claude hesabına <b>Google hesabınla</b> giriş yap (hesabın yoksa “Google ile devam et” ile ücretsiz açılır).</li>
+  <li>Kemal seni panoya <b>düzenleyen</b> olarak ekler. Eklenmeden önce kutular gri görünür ve yazamazsın; bu normal.</li>
+  <li>Telefonda kolay açmak için bağlantıyı ana ekrana ekle ya da yer imlerine kaydet.</li>
+ </ol>
+ <p class="tip">Bir kaydı silmek için yanındaki <b>Sil</b>’e dokun; düğme “Emin misin?” olur, bir kez daha dokununca silinir. Silinen geri gelmez.</p>
+ <p class="tip">Pano sayfa sayfa çalışır: yeşil bandın altındaki <b>sekmelere</b> dokunarak geçersin. Telefonda sekmeleri sola kaydırınca hepsi görünür. Sekmedeki sarı sayı, o sayfada bekleyen iş ya da sorun sayısıdır.</p>
+</div><div class="fig"><div class="shot"><img src="/_blob/1d2d20fe4625a57e6f39d41e27af6695" alt="Panonun üst bandı, 8 haftalık şerit ve altında sekmeler" width="780" height="1200"></div><p class="cap">Üst bant ve sekmeler</p></div></section>
+
+<section class="st" id="k-her-gun"><div>
+ <span class="n">2</span><h2>Genel: her gün buraya bak</h2><p class="when">2 dakika</p>
+ <ul>
+  <li><b>Bu hafta</b>: panodaki bilgiden kendiliğinden hazırlanır, her açışında günceldir. Son 7 günde bitenler, açık işler, önümüzdeki 7 günün gönderileri, 14 gün içindeki tarihler, stok, gönderi performansı ve açık sorunlar. Veri yoksa “veri yok” yazar, tahmin etmez.</li>
+  <li><b>Yapılacaklar</b>: biten işin kutusuna dokun, “Bitti mi? Bir daha dokun” çıkınca bir kez daha dokun; iş arşive iner. Yanlışlıkla bittiyse arşivde <b>Geri aç</b>’a dokun. Yeni iş eklerken kimin işi olduğunu seç; Claude’a da iş verebilirsin.</li>
+  <li><b>Yaklaşanlar</b>: önümüzdeki 30 günün kampanyaları, tarihleri ve gönderileri.</li>
+  <li><b>Notlar</b>: Kemal’e ya da Claude’a not bırak. Claude’a yazdıklarını Kemal Claude’la konuşurken Claude okur ve cevabı nota yazar. Para harcamak, mesaj göndermek gibi işler Kemal’in onayıyla yapılır.</li>
+ </ul>
+</div><div class="fig"><div class="shot"><img src="/_blob/87e55f56546a408e794702f6eeb9093c" alt="Bu hafta kartı" width="704" height="1224"></div><p class="cap">Bu hafta (örnek gönderilerle)</p>
+<div class="shot" style="margin-top:16px"><img src="/_blob/041c4016079e779662ca2acb0591ddd3" alt="Yapılacaklar kartı" width="704" height="766"></div></div></section>
+
+<section class="st" id="k-icerik"><div>
+ <span class="n">3</span><h2>İçerik: gönderi planla, performansı yaz</h2><p class="when">Gönderi başına 1 dakika</p>
+ <ol>
+  <li><b>Fikirler</b>’de Claude’un önerileri ve sizin fikirleriniz durur. Beğendiğinde <b>Plana al</b>’a dokun: konu gönderi formuna geçer.</li>
+  <li>Claude’un önerilerinin altında <b>Metin</b> var: dokununca hazır açıklama ve etiketler açılır. <b>Kopyala</b> ile alıp Instagram ya da TikTok’a yapıştır; köşeli parantezli yerleri kendin doldur.</li>
+  <li><b>İçerik planı</b>’nda tarihi ve kanalı seç, <b>Gönderi ekle</b>’ye bas. Gönderi takvimde ve üst şeritte de görünür.</li>
+  <li>Paylaştıktan 2–3 gün sonra Instagram’da gönderinin <b>İstatistikleri gör</b> ekranına, TikTok’ta <b>Analizler</b>’e bak.</li>
+  <li>Gönderiyi seç, beğeni ve erişimi yaz, <b>Performansı yaz</b>’a bas.</li>
+ </ol>
+</div><div class="fig"><div class="shot"><img src="/_blob/af9a80c7517e8af2cfdef1d4cea76253" alt="Fikirler listesi ve Plana al düğmeleri" width="702" height="1240"></div><p class="cap">Fikirler, hazır metin ve “Plana al”</p>
+<div class="shot" style="margin-top:16px"><img src="/_blob/a67972dad13657d2eb062090045c1064" alt="İçerik planı tablosu ve formlar" width="704" height="1056"></div><p class="cap">İçerik planı (örnek gönderilerle)</p></div></section>
+
+<section class="st" id="k-takvim"><div>
+ <span class="n">4</span><h2>Takvim ve Tarihler</h2><p class="when">Tarih ekledikçe</p>
+ <ul>
+  <li><b>Takvim</b> sekmesi ayı gösterir: kampanyalar sarı, önemli tarihler kırmızı, gönderiler yeşil. Oklarla ay değiştir. Birkaç gün süren indirimleri buradaki <b>Kampanyalar</b>’a ekle.</li>
+  <li><b>Tarihler</b> sekmesinde bayramlar, özel günler ve plan tarihlerimiz kaç gün kaldığıyla durur. Yeni tarih için <b>Tarih ekle</b> kutusuna ne olduğunu yaz, günü seç, kaydet.</li>
+  <li>Hatırlatma için tarihin yanındaki <b>Google Takvim’e ekle</b>’ye dokun; açılan ekranda bildirimi seç (ör. 3 gün önce) ve kaydet.</li>
+ </ul>
+ <p class="tip">Bu yüzden Google hesabı gerekiyor: etkinlik senin kendi Google Takvim’ine eklenir, bildirimi telefonun verir.</p>
+</div><div class="fig"><div class="shot"><img src="/_blob/61563913fe230daf1f587a4fe2d0c526" alt="Önemli tarihler listesi, kalan gün ve Google Takvim'e ekle bağlantıları" width="704" height="1100"></div><p class="cap">Tarihler sekmesi</p>
+<div class="shot" style="margin-top:16px"><img src="/_blob/cbd611e3ba9591e007c2e46e8a08c786" alt="Tarih ekle kutusu" width="704" height="506"></div>
+<div class="shot" style="margin-top:16px"><img src="/_blob/daa02dbae83a347fb8eb42d3b05392ce" alt="Aylık takvim" width="704" height="1380"></div><p class="cap">Takvim sekmesi</p></div></section>
+
+<section class="st" id="k-stok"><div>
+ <span class="n">5</span><h2>Ürünler: ikas Excel’ini bırak</h2><p class="when">Haftada bir, 3 dakika · bilgisayardan daha kolay</p>
+ <ol>
+  <li>ikas yönetim panelinde ürün listesini <b>Excel olarak dışa aktar</b> ve indir.</li>
+  <li><b>Ürünler</b> sekmesinin altındaki kesikli kutuya dosyayı sürükle ya da “dosya seç”e bas.</li>
+  <li>Pano <b>ürün adı</b>, <b>varyant</b> ve <b>stok adedi</b> sütunlarını kendisi bulur. Yanlışsa açılır listeden düzelt; altta ilk satırları görürsün.</li>
+  <li><b>Stoğu kaydet</b>’e bas. Az kalanlar kırmızı görünür.</li>
+ </ol>
+ <p class="tip">Panodaki bir ürün ikas listesinde bulunamazsa stok yerine “—” görünür; pano tahminle eşleştirmez.</p>
+</div><div class="fig"><div class="shot"><img src="/_blob/a4a60f97a85ffe133c4fd0cf3e3ca540" alt="Excel yüklendikten sonra sütun seçimi ve Stoğu kaydet düğmesi" width="704" height="980"></div><p class="cap">Dosya yüklenince (örnek dosya)</p></div></section>
+
+<section class="st" id="k-sorunlar"><div>
+ <span class="n">6</span><h2>Sorunlar: sitede düzeltilecekler</h2><p class="when">Fırsat buldukça</p>
+ <ul>
+  <li>Claude siteyi taradı ve bulduklarını önem sırasıyla yazdı: <b>yüksek</b>, <b>orta</b>, <b>düşük</b>.</li>
+  <li><b>sayfa</b> bağlantısı sorunun olduğu sayfayı açar.</li>
+  <li>ikas’ta düzelttiğinde kutuyu işaretle; madde “Düzelenler”e iner. Yeni bir sorun görürsen aşağıdan ekle.</li>
+ </ul>
+ <p class="tip">“Olası” yazanlar kesin değildir; önce kontrol et. Sözleşme maddeleri için bir avukata danışmak iyi olur.</p>
+</div><div class="fig"><div class="shot"><img src="/_blob/18f4053665cb32ef559e54f0536e0ca2" alt="Sorunlar listesi, önem etiketleri ve sayfa bağlantıları" width="702" height="934"></div></div></section>
+
+<section class="st" id="k-marka"><div>
+ <span class="n">7</span><h2>Sorular: Kemal’in ve Claude’un sorduklarını cevapla</h2><p class="when">Sekmede sayı görünce</p>
+ <ul>
+  <li><b>Sorular</b> sekmesindeki sayı, cevap bekleyen soru sayısıdır.</li>
+  <li>Cevabını kutuya yaz, <b>Cevapla</b>’ya dokun. Soru “Cevaplananlar”a iner.</li>
+  <li>Emin değilsen <b>Kemal’e sor</b>’a dokun: soru Kemal’in listesine geçer. Kutuya yazdığın not da onunla gider. Kemal cevaplar ya da notuyla sana geri gönderir.</li>
+  <li>Yanlış cevap verdiysen “Cevaplananlar”da <b>Geri aç</b>’a dokun; cevabın kutuya geri gelir.</li>
+  <li>Sen de soru sorabilirsin: en alttaki <b>Soru ekle</b>’den kime soracağını seç.</li>
+ </ul>
+ <p class="tip">Cevaplarını Kemal sohbet açınca Claude da okur; siteyle ilgili düzeltmeler buna göre hazırlanır.</p>
+</div><div class="fig"><div class="shot"><img src="/_blob/7c81b3fe31923e751035c1f1f44f86c3" alt="Ayşenur’a sorular: cevap kutusu, Cevapla ve Kemal’e sor düğmeleri" width="704" height="1300"></div><p class="cap">Cevapla ya da Kemal’e sor</p></div></section>
+
+<section class="st" id="k-marka"><div>
+ <span class="n">8</span><h2>İlham panosu, Marka ve Ayarlar</h2><p class="when">Beğendiğin bir şey gördükçe</p>
+ <ul>
+  <li><b>Marka</b> sekmesinin üstünde <b>İlham panosu</b> var. Her markanın kartında site ve Instagram linki, onlardan çıkan fikirler ve görseller durur.</li>
+  <li>Görsel eklemek için: beğendiğin paylaşımın ekran görüntüsünü al, markanın kartında <b>dosya seç</b>, “neyini beğendik” listesinden birini seç (Renk, Fotoğraf, Ürün adı…), kısa not yaz, <b>Görsel ekle</b>’ye dokun.</li>
+  <li><b>Konuya göre</b> ile yalnız bir konudaki görselleri görürsün; örneğin bütün markalardan “Renk”.</li>
+  <li>Yeni marka için en alttaki forma adını, site ve Instagram linkini yaz.</li>
+  <li><b>Ayarlar</b>’da az stok sınırını seçersin: stoğu bu sayı ya da altında olan ürünler kırmızı görünür ve özette yer alır. Değiştirdiğin anda herkes için kaydolur.</li>
+ </ul>
+</div><div class="fig"><div class="shot"><img src="/_blob/ab99769e630464ed7d470aedda455429" alt="İlham panosunda bir marka kartı: görseller, konu etiketi ve Görsel ekle formu" width="636" height="1324"></div><p class="cap">İlham kartı (görseller örnek)</p>
+<div class="shot" style="margin-top:16px"><img src="/_blob/cc64236ccdf11da58a2afe6d19e820ae" alt="Ayarlar: az stok sınırı" width="704" height="384"></div></div></section>
+
+<section class="st" id="k-sorun"><div>
+ <span class="n">?</span><h2>Bir sorun olursa</h2>
+ <ul>
+  <li><b>“Başka biri aynı anda kaydetti”</b>: ikiniz aynı anda kaydettiniz. Sayfa kendini yeniler; son değişikliğini bir kez daha yap.</li>
+  <li><b>“Düzenleme yetkin yok”</b> ya da kutular gri: Kemal’den seni düzenleyen olarak eklemesini iste.</li>
+  <li><b>Görsel yüklenmedi</b>: görsel 20 MB’tan küçük olmalı. Düğme görünmüyorsa düzenleme yetkin yoktur; Kemal’e söyle.</li>
+  <li><b>Excel okunmadı</b>: dosyanın .xlsx ya da .csv olduğundan emin ol. Olmazsa Notlar’a yaz, Claude baksın.</li>
+ </ul>
+ <p class="tip">Instagram rakamlarının kendiliğinden gelmesi için bir bağlantı kuracağız; bunu Kemal’le birlikte bir kere yapacaksınız. O güne kadar rakamları elle yazmak yeterli.</p>
+</div><div></div></section>
+
+</div></main>
+<p class="foot pad"><span class="wrap" style="display:block">Ekran görüntüleri panonun telefondaki hâlidir. “Bu hafta”, içerik planı, takvimdeki gönderiler ve stok görüntülerindeki içerik örnektir.</span></p>
+</div></template>
 <script id="app">
 {
 const S=JSON.parse(document.getElementById('state').textContent);
@@ -137,7 +581,8 @@ const norm=s=>String(s??'').toLocaleLowerCase('tr-TR').replace(/[·\-_.,/()]/g,'
 let api=null,busy=false,calM=null,up=null,ast=null,igF='';const QD={};
 const ITAGS=['Renk','Fotoğraf','Ürün','Ürün adı','Paket / teklif','Ambalaj','Yazı dili','Diğer'];
 const okU=u=>/^https:\/\//.test(u||'');
-const TABIDS=['genel','sorular','icerik','takvim','tarihler','urunler','marka','sorunlar','ayarlar'];
+const TABIDS=['genel','sorular','icerik','takvim','tarihler','urunler','marka','sorunlar','rehber','gorseller','kilavuz','ayarlar'];
+const DOC=id=>{const t=document.getElementById('docs');const d=t&&t.content.getElementById(id);return d?d.innerHTML:''};
 let tab=TABIDS.includes(location.hash.slice(1))?location.hash.slice(1):'genel';
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(TABIDS.includes(h)&&h!==tab){tab=h;render();scrollTo(0,0)}});
 const msg=t=>{const b=document.getElementById('bar');if(b){b.textContent=t;b.hidden=!t}};
@@ -149,7 +594,7 @@ async function save(){
  const st=document.getElementById('st').textContent;
  const app=document.getElementById('app').textContent;
  const head='<title>duck.ist Panosu</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">\n';
- const html='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>'+head+'<style id="st">'+st+'</style>\n<div id="root"></div>\n<script type="application/json" id="state">'+json+'<\/script>\n<script id="app">'+app+'<\/script></body></html>';
+ const html='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>'+head+'<style id="st">'+st+'</style>\n<div id="root"></div>\n'+(document.getElementById('docs')?document.getElementById('docs').outerHTML+'\n':'')+'<script type="application/json" id="state">'+json+'<\/script>\n<script id="app">'+app+'<\/script></body></html>';
  try{await api.publish(html);busy=false;msg('Kaydedildi.');render();setTimeout(()=>msg(''),2500)}catch(e){busy=false;const c=e&&e.code;msg(c==='conflict'?'Başka biri aynı anda kaydetti; sayfa yenileniyor, değişikliğini tekrar yap.':(c==='not_granted'||c==='not_writer')?'Düzenleme yetkin yok; yalnız görüntüleyebilirsin. Kemal’den düzenleme izni iste.':'Kaydedilemedi, tekrar dene.');render()}
 }
 /* stock matching: panel product name (before ·) inside ikas product name */
@@ -300,12 +745,15 @@ function render(){
   <form class="add" id="fQ"><input id="qT" placeholder="Yeni soru" required${dis}><select id="qTo" aria-label="Kime"${dis}><option value="Ayşenur">Ayşenur’a</option><option value="Kemal">Kemal’e</option></select><select id="qF" aria-label="Soran"${dis}><option value="Kemal">Soran: Kemal</option><option value="Ayşenur">Soran: Ayşenur</option><option value="Claude">Soran: Claude</option></select><button${dis}>Sor</button></form>
   ${S.qs.filter(q=>q.a).length?`<details><summary>Cevaplananlar (${S.qs.filter(q=>q.a).length})</summary><ul class="list">${S.qs.filter(q=>q.a).slice().reverse().map(x=>`<li><span><b>${esc(x.t)}</b><br>${esc(x.a)}<br><span class="sub">${esc(x.by||'')} cevapladı${x.ad?' · '+esc(fmt(x.ad)):''}</span></span><span class="who"><button class="x" type="button" data-qreopen="${esc(x.id)}"${dis}>Geri aç</button> ${del('qs',x)}</span></li>`).join('')}</ul></details>`:''}
  </section>`,
+ rehber:`<section class="doc doc-r">${DOC('d-r')}</section>`,
+ gorseller:`<section class="doc doc-g">${DOC('d-g')}</section>`,
+ kilavuz:`<section class="doc doc-k">${DOC('d-k')}</section>`,
  ayar:`<section class="card w2"><h3>Ayarlar</h3><p class="sub">Herkes için geçerli.</p>
   <div class="cfg"><label for="sLow">Az stok sınırı</label><input id="sLow" type="number" min="0" value="${esc(S.cfg.low)}"${dis}></div>
   <p class="sub" style="margin-top:10px">“Bu hafta” özeti panodaki bilgiden kendiliğinden hazırlanır; ayar gerekmez.</p>
  </section>`
  };
- const TABS=[['genel','Genel',['buhafta','yap','yakin','notlar']],['sorular','Sorular',['soruA','soruK','soruE']],['icerik','İçerik',['icerik','fikir']],['takvim','Takvim',['takvim','kamp']],['tarihler','Tarihler',['tarih','tarihEkle']],['urunler','Ürünler',['urun']],['marka','Marka',['ilham','marka']],['sorunlar','Sorunlar',['sorun']],['ayarlar','Ayarlar',['ayar']]];
+ const TABS=[['genel','Genel',['buhafta','yap','yakin','notlar']],['sorular','Sorular',['soruA','soruK','soruE']],['icerik','İçerik',['icerik','fikir']],['takvim','Takvim',['takvim','kamp']],['tarihler','Tarihler',['tarih','tarihEkle']],['urunler','Ürünler',['urun']],['marka','Marka',['ilham','marka']],['sorunlar','Sorunlar',['sorun']],['rehber','Site düzeltme',['rehber']],['gorseller','Görseller',['gorseller']],['kilavuz','Kılavuz',['kilavuz']],['ayarlar','Ayarlar',['ayar']]];
  const cur=TABS.find(t=>t[0]===tab)||TABS[0];
  const badge={sorunlar:S.issues.filter(x=>!x.done).length,genel:open,sorular:S.qs.filter(q=>!q.a).length};
  R.innerHTML=`
@@ -326,6 +774,7 @@ function render(){
 </main>
 <div class="bar" id="bar" hidden></div>`;
  draw();
+ {const tr=R.querySelector('.tabrow'),on=tr&&tr.querySelector('.tab.on');if(on&&(on.offsetLeft+on.offsetWidth>tr.scrollLeft+tr.clientWidth||on.offsetLeft<tr.scrollLeft))tr.scrollLeft=on.offsetLeft-16}
  const on=(id,fn)=>{const f=document.getElementById(id);if(f)f.addEventListener('submit',e=>{e.preventDefault();if(ro||busy)return;if(fn()!==false)save()})};
  const v=id=>document.getElementById(id).value.trim();
  on('fT',()=>{S.tasks.push({id:uid(),t:v('tT'),who:v('tW'),done:false})});
@@ -409,6 +858,16 @@ function draw(){
  if(!ro2){ro2=new ResizeObserver(()=>draw())}if(ro2.el!==s){ro2.disconnect();ro2.observe(s);ro2.el=s}
 }
 render();
-if(window.claude&&window.claude.use){window.claude.use('artifact').then(a=>{api=a;render()}).catch(()=>{});window.claude.use('assets').then(a=>{if(a){ast=a;render()}}).catch(()=>{})}
+
+/* gömülü sayfalar: kopyala, indir, bölüme git */
+let dlx=null;
+document.addEventListener('click',async e=>{
+ const j=e.target.closest('.doc [data-jump]');if(j){e.preventDefault();const t=document.getElementById(j.dataset.jump);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});return}
+ const c=e.target.closest('.doc .cp,.doc .cpb');
+ if(c){const el=document.getElementById(c.dataset.c);if(!el)return;const lb=c.textContent;try{await navigator.clipboard.writeText(el.textContent);c.textContent='Kopyalandı'}catch(_){const d=el.closest('details');if(d)d.open=true;const r=document.createRange();r.selectNodeContents(el);const g=getSelection();g.removeAllRanges();g.addRange(r);c.textContent='Seçildi, kopyala'}setTimeout(()=>{if(c.isConnected)c.textContent=lb},2000);return}
+ const b=e.target.closest('.doc .dl');
+ if(b){const u=b.dataset.u;if(!u)return;if(dlx){try{const r=await fetch(u);const data=await r.blob();await dlx.save({filename:'duckist-'+b.dataset.f,data});b.textContent='İndirildi';setTimeout(()=>{if(b.isConnected)b.textContent='İndir'},2000);return}catch(_){}}window.open(u,'_blank','noopener')}
+});
+if(window.claude&&window.claude.use){window.claude.use('downloads').then(d=>{dlx=d}).catch(()=>{});window.claude.use('artifact').then(a=>{api=a;render()}).catch(()=>{});window.claude.use('assets').then(a=>{if(a){ast=a;render()}}).catch(()=>{})}
 }
 </script></body></html>
