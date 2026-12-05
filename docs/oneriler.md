@@ -76,8 +76,9 @@ Tahmini süre: haftada 5–10 dakika.
 ## Kararlar (5 Aralık 2026)
 - Pano "bağlantıya sahip herkes" ile paylaşıldı. Ayşenur Claude'a Google hesabıyla girecek, Kemal onu düzenleyen olarak ekleyecek.
 - Stok: Excel doğrudan panoya yükleniyor (`pano/index.html`, "Ürünler ve stok" kartı). Sütunlar otomatik bulunuyor, gerekirse elle seçiliyor. Gerçek ikas dosyasıyla henüz denenmedi; Ayşenur'dan örnek bekleniyor.
-- Haftalık özet: panonun "Bu hafta" kartına yazılıyor. Gün, panodaki Ayarlar kartından seçiliyor (varsayılan Pazartesi).
-- Bunu her sabah 07:40'ta (İstanbul) Claude'daki "duck.ist sabah turu" görevi yapıyor; panodaki notları da okuyor.
+- Haftalık özet: panonun "Bu hafta" kartı, panodaki veriden kendiliğinden hazırlanıyor (her açılışta güncel).
+- "duck.ist sabah turu" zamanlanmış görevi kapatıldı: görevlere Claude Artifacts bağlantısı eklenemiyor. Görev silinmedi, yalnız kapalı.
+- Claude'a bırakılan notları Kemal sohbet açınca Claude okur.
 - Takvim: uygulama içinde aylık takvim. Her etkinliğin yanında "Google Takvim'e ekle" bağlantısı var; hatırlatmayı herkes kendi Google Takvim'inde kuruyor.
 - Instagram: API kurulacak (Kemal ve Ayşenur birlikte, bir kerelik). O güne kadar rakamlar panoya elle giriliyor.
 - Kullanım kılavuzu: `kilavuz/` (Claude sayfası olarak da yayında).
