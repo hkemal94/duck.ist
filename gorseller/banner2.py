@@ -1,6 +1,7 @@
 """Site banner'ı, 2. sürüm: Ayşenur'un örneğine göre (koyu yeşil eğik panel, serif başlık, yıldızlar, sarı düğme).
 Fotoğraf sitedeki ürün fotoğrafı (Pixie Army); sıcak renk, ışık ve gölge eklenir.
-Çalıştır: python3 banner2.py && node cikar.js html/liste2.json"""
+Çalıştır: python3 banner2.py && node cikar.js html/liste2.json
+Not: jpg/ içindeki yeni banner’lar artık panodaki banner yapıcıyla (pano/banner.js) üretiliyor; bu dosya ilk taslak."""
 import os, json
 
 HERE = os.path.dirname(os.path.abspath(__file__))
