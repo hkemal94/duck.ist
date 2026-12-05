@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>duck.ist · Site düzeltme rehberi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE practical checklist for Ayşenur, done in ikas with the panel open beside it
+   IDEA a repair ticket: each fix has where, find, replace
+   PICTURE the before/after text blocks themselves, side by side, with copy buttons
+   COLOUR duck green band, cream paper, red for "bul", green for "yaz"
+   TYPE Poppins
+   LAYOUT green band with 4 numbered fixes; each fix a section with steps and before/after pairs; stacks on phone */
+:root{color-scheme:light dark;--g:#1C7E3C;--g2:light-dark(#E6F2EA,#14301f);--bg:light-dark(#FBF8F1,#0d1a14);--card:light-dark(#fff,#13241b);--ink:light-dark(#031C37,#EEF3EF);--mute:light-dark(#5b6670,#9fb0a6);--line:light-dark(#e6e1d6,#24392d);--am:#F7AB25;--red:#D9362B;--r2:light-dark(#fdecea,#3a1714)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-inline:max(5vw,16px)}.wrap{max-width:980px;margin:0 auto}
+.top{background:var(--g);color:#fff;padding-block:34px 28px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:0;letter-spacing:-.02em;text-wrap:balance}
+.lead{max-width:62ch;opacity:.92;margin:12px 0 0}
+.ix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.ix a{background:rgba(255,255,255,.13);border-radius:12px;padding:12px 14px;color:#fff;text-decoration:none;font-size:14px}
+.ix b{display:block;font-size:22px}
+section{padding-block:30px;border-bottom:1px solid var(--line);scroll-margin-top:12px}
+.n{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--am);color:#031C37;font-weight:700;margin-bottom:6px}
+h2{font-size:24px;line-height:1.2;margin:0 0 4px}
+.where{color:var(--mute);font-size:14px;margin:0 0 10px}
+ol{padding-left:22px}li{margin:4px 0}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:12px 0}
+.box{border-radius:12px;padding:10px 12px;font-size:15px;position:relative;border:1px solid var(--line);background:var(--card)}
+.box small{display:block;font-size:12px;font-weight:600;margin-bottom:4px}
+.box.f small{color:var(--red)}.box.f{background:var(--r2);border-color:transparent}
+.box.y small{color:var(--g)}.box.y{background:var(--g2);border-color:transparent}
+.box p{margin:0;overflow-wrap:anywhere}
+.cp{margin-top:8px;font:inherit;font-size:13px;font-weight:600;border:0;border-radius:8px;min-height:36px;padding:6px 12px;background:var(--g);color:#fff;cursor:pointer}
+.cp:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.tip{background:var(--g2);border-radius:12px;padding:10px 14px;font-size:15px;margin-top:10px}
+.warn{background:color-mix(in srgb,var(--am) 25%,transparent);border-radius:12px;padding:10px 14px;font-size:15px;margin-top:10px}
+.opt{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:12px;background:var(--card)}
+.opt h3{font-size:17px;margin:0 0 4px}
+mark{background:color-mix(in srgb,var(--am) 45%,transparent);color:inherit;border-radius:4px;padding:0 3px}
+.foot{color:var(--mute);font-size:14px;padding-block:24px 48px}
+a{color:var(--g)}
+@media(max-width:700px){.pair{grid-template-columns:minmax(0,1fr)}.ix{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<header class="top pad"><div class="wrap">
+ <h1>Sitede 4 düzeltme</h1>
+ <p class="lead">Ayşenur, bunlar sitede müşterinin ilk göreceği hatalar. Her adımda neyi bulup neyle değiştireceğin yazıyor; metni kopyala düğmesiyle alıp ikas’ta yapıştırman yeterli. Bitirince panoda Sorunlar sekmesinde ilgili kutuyu işaretle.</p>
+ <div class="ix"><a href="#instagram"><b>1</b>Instagram ve Facebook ikonları</a><a href="#eposta"><b>2</b>Gizlilikteki yanlış e-posta</a><a href="#telefon"><b>3</b>Sipariş sorgulamadaki ***</a><a href="#kargo"><b>4</b>Kargo bilgisi</a></div>
+</div></header>
+<main class="pad"><div class="wrap">
+
+<section id="instagram"><span class="n">1</span><h2>Instagram ikonu ve Facebook ikonu</h2>
+ <p class="where">Nerede: sitenin en altındaki (footer) sosyal medya ikonları, bütün sayfalarda.</p>
+ <ol>
+  <li>ikas panelinde temayı düzenleme (özelleştir) ekranını aç ve sayfanın en altındaki footer bölümünü seç.</li>
+  <li>Instagram bağlantısını değiştir:</li>
+ </ol>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>https://www.instagram.com/</p></div><div class="box y"><small>Bununla değiştir</small><p id="t1">https://www.instagram.com/duck.ist/</p><button class="cp" data-c="t1">Kopyala</button></div></div>
+ <ol start="3"><li><b>Facebook</b> ikonunu kaldır ya da bağlantısını boş bırak. Kemal’in kararı: duck.ist’in Facebook sayfası yok.</li><li>Kaydet, siteyi aç, en alttaki Instagram ikonuna dokunup @duck.ist’e gittiğini kontrol et.</li></ol>
+ <p class="tip">TikTok (@duck.ist) ve Pinterest bağlantıları doğru, onlara dokunma.</p>
+</section>
+
+<section id="eposta"><span class="n">2</span><h2>Gizlilik politikasındaki yanlış e-posta</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/pages/gizlilik-politikasi">duck.ist/pages/gizlilik-politikasi</a> · ikas’ta Sayfalar altında “Gizlilik Politikası”</p>
+ <div class="pair"><div class="box f"><small>Şu an</small><p>Gizlilik politikamız ile ilgili her türlü soru ve önerileriniz için <mark>eticaret@stlteknoloji.com</mark> adresine email gönderebilirsiniz.</p></div><div class="box y"><small>Bununla değiştir</small><p id="t2">Gizlilik politikamız ile ilgili her türlü soru ve önerileriniz için hello@duck.ist adresine e-posta gönderebilirsiniz.</p><button class="cp" data-c="t2">Kopyala</button></div></div>
+ <p class="tip">Bu adres başka bir firmaya ait, şablondan kalmış. Aynı sayfanın altında hello@duck.ist zaten yazıyor.</p>
+</section>
+
+<section id="telefon"><span class="n">3</span><h2>Sipariş sorgulamadaki *, **, ***</h2>
+ <p class="where">Nerede: <a href="https://duck.ist/pages/order-tracking">duck.ist/pages/order-tracking</a> · ikas’ta Sayfalar altında sipariş sorgulama sayfası</p>
+ <p>Sayfada iki cümlede telefon yerine yıldız var. İkisini de aşağıdakiyle değiştir; <mark>altı çizili boşluğa</mark> müşterilerin arayabileceği telefon numarasını yaz.</p>
+ <div class="pair"><div class="box f"><small>Şu an (iki yerde: * ve ***)</small><p>Siparişlerinizle ilgili tüm sorularınız ve ürünlerle ilgili bilgi almak için Türkiye'nin her yerinden <mark>*</mark> numaralı telefonumuzdan bize ulaşabilir veya iletişim formumuzu doldurarak destek talebinde bulunabilirsiniz.</p></div><div class="box y"><small>Bununla değiştir</small><p id="t3">Siparişlerinizle ilgili tüm sorularınız ve ürünlerle ilgili bilgi almak için Türkiye'nin her yerinden ____________ numaralı telefonumuzdan, hello@duck.ist adresinden ya da iletişim formumuzu doldurarak bize ulaşabilirsiniz.</p><button class="cp" data-c="t3">Kopyala</button></div></div>
+ <p>Sayfada tek başına duran <mark>*</mark> ve <mark>**</mark> satırları da var; bunları sil.</p>
+ <p class="warn">Telefon boşluğunu doldurmadan kaydetme; yoksa sitede alt çizgi görünür.</p>
+</section>
+
+<section id="kargo"><span class="n">4</span><h2>Kargo bilgisi</h2>
+ <p class="where">Nerede: sitenin üst bandı (“Ücretsiz Kargo”), ürün sayfaları (“999 TL üzeri ücretsiz kargo”), <a href="https://duck.ist/pages/iptal-iade-sartlari">iptal-iade şartları</a> ve <a href="https://duck.ist/pages/mesafeli-satis-sozlesmesi">mesafeli satış sözleşmesi</a> (“kargo ücreti alıcıya ait”)</p>
+ <ol><li>Önce gerçeği bul: ikas panelinde kargo ayarlarına bak. Ücretsiz kargo için bir alt sınır (ör. 999 TL) var mı?</li><li>Hangisi doğruysa aşağıdaki seçeneklerden yalnız onu uygula.</li></ol>
+ <div class="opt"><h3>A · Her siparişte kargo ücretsizse</h3>
+  <p>Ürün sayfasındaki “999 TL üzeri ücretsiz kargo” yazısını “Ücretsiz kargo” yap. Üst bant doğru, kalsın.</p>
+  <div class="pair"><div class="box f"><small>Şu an (sözleşmede)</small><p>Ürün sevkiyat masrafı olan kargo ücreti ALICI tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="t4">Ürün sevkiyat masrafı olan kargo ücreti SATICI tarafından karşılanır.</p><button class="cp" data-c="t4">Kopyala</button></div></div>
+  <div class="pair"><div class="box f"><small>Şu an (iade şartlarında)</small><p>Ürün sevkiyat masrafı olan kargo ücretleri alıcılar tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="t5">Ürün sevkiyat masrafı olan kargo ücretleri satıcı tarafından karşılanır.</p><button class="cp" data-c="t5">Kopyala</button></div></div>
+ </div>
+ <div class="opt"><h3>B · 999 TL ve üzeri siparişte ücretsizse</h3>
+  <div class="pair"><div class="box f"><small>Şu an (üst bant)</small><p>Ücretsiz Kargo</p></div><div class="box y"><small>Bununla değiştir</small><p id="t6">999 TL üzeri ücretsiz kargo</p><button class="cp" data-c="t6">Kopyala</button></div></div>
+  <div class="pair"><div class="box f"><small>Şu an (sözleşmede)</small><p>Ürün sevkiyat masrafı olan kargo ücreti ALICI tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="t7">999 TL ve üzeri siparişlerde kargo ücreti SATICI tarafından karşılanır; bu tutarın altındaki siparişlerde kargo ücreti ALICI tarafından ödenir.</p><button class="cp" data-c="t7">Kopyala</button></div></div>
+  <div class="pair"><div class="box f"><small>Şu an (iade şartlarında)</small><p>Ürün sevkiyat masrafı olan kargo ücretleri alıcılar tarafından ödenecektir.</p></div><div class="box y"><small>Bununla değiştir</small><p id="t8">999 TL ve üzeri siparişlerde kargo ücreti satıcı tarafından karşılanır; bu tutarın altındaki siparişlerde kargo ücreti alıcı tarafından ödenir.</p><button class="cp" data-c="t8">Kopyala</button></div></div>
+ </div>
+ <p class="warn">Sözleşme ve iade şartları hukuki metin. Bu cümleler yalnız siteyle tutarlı olsun diye; metnin geri kalanını (iade süreleri, eski maddeler) bir avukata göstermek iyi olur. Panoda Sorunlar sekmesinde bunlar ayrıca yazıyor.</p>
+</section>
+
+</div></main>
+<p class="foot pad"><span class="wrap" style="display:block">Metinler 5 Aralık 2026’da siteden alındı. ikas’taki menü adları burada yazandan biraz farklı olabilir; takılırsan panodaki Notlar’a yaz. Pano: <a href="https://claude.ai/artifact/YYbGBNHx96xzC5qQkQLMEs">duck.ist panosu</a></span></p>
+<script>
+{
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{const t=document.getElementById(b.dataset.c).textContent;try{await navigator.clipboard.writeText(t);b.textContent='Kopyalandı'}catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.c));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Seçildi, kopyala'}setTimeout(()=>b.textContent='Kopyala',2000)}));
+}
+</script>
+</body></html>
