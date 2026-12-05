@@ -39,10 +39,13 @@ main{padding-block:24px 48px}
 .wkg h4{font-size:14px;margin:6px 0 2px;font-weight:600}
 .wkg ul{margin:0;padding-left:18px;font-size:14px}
 ul.list{list-style:none;margin:0;padding:0}
-ul.list li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+ul.list li{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+ul.list li>span:not(.who):not(.tag){flex:1 1 160px;overflow-wrap:anywhere}
 ul.list li:first-child{border-top:0}
-.who{margin-left:auto;font-size:12px;color:var(--mute);white-space:nowrap}
-.tag{font-size:12px;border-radius:99px;padding:1px 9px;background:var(--g2);color:var(--ink);white-space:nowrap}
+.who{margin-left:auto;font-size:12px;color:var(--mute);white-space:nowrap;min-width:max-content;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center;justify-content:flex-end}
+.who br{display:none}
+.who button{margin-top:0}
+.tag{flex:none;min-width:max-content;font-size:12px;border-radius:99px;padding:1px 9px;background:var(--g2);color:var(--ink);white-space:nowrap}
 .tag.am{background:color-mix(in srgb,var(--am) 30%,transparent)}
 .tag.red{background:color-mix(in srgb,var(--red) 22%,transparent)}
 .done{text-decoration:line-through;color:var(--mute)}
