@@ -83,12 +83,20 @@ s{color:var(--mute)}
 .bar{position:sticky;bottom:0;background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:center}
 details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:8px}
 .foot{color:var(--mute);font-size:13px;margin-top:22px}
+.tabs{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabrow{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.tab{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 14px;border-radius:99px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;border:1px solid var(--line);background:var(--card)}
+.tab.on{background:var(--g);color:#fff;border-color:var(--g)}
+.bd{font-size:12px;background:var(--am);color:#031C37;border-radius:99px;padding:0 7px;font-weight:600}
+form.add.col{flex-direction:column}form.add.col>*{flex:none;width:100%}
+button.sm{min-height:32px;padding:4px 10px;font-size:12px;margin-top:4px}
+ul.fl{margin:4px 0 0;padding-left:18px;font-size:14px}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}.card.w2{grid-column:auto}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi b{font-size:26px}.cal .d{min-height:46px}.ev{font-size:0;height:6px;line-height:6px;padding:0}}
 @media(prefers-reduced-motion:no-preference){.card{transition:box-shadow .2s}.card:target{box-shadow:0 0 0 3px var(--am)}}
 </style>
 <div id="root"></div>
-<script type="application/json" id="state">{"rev":1,"cfg":{"sumDay":1,"low":3},"week":null,"weekArch":[],"stock":null,"tasks":[{"id":"t1","t":"ikas'tan stok Excel'ini indirip panoya yükle","who":"Ayşenur","done":false},{"id":"t2","t":"Instagram gönderi performansını haftada bir gir","who":"Ayşenur","done":false},{"id":"t3","t":"İlham listesine yeni markalar ekle","who":"Kemal","done":false}],"campaigns":[{"id":"c1","n":"Merhaba Aralık","d1":"2026-12-01","d2":"2026-12-31","note":"Sitede açık; Canvie çantalarda %18–27 indirim"},{"id":"c2","n":"Yeni üyelere ilk siparişe %10","d1":"","d2":"","note":"Sitede sürekli duyuru"}],"dates":[{"n":"Yılbaşı","d":"2026-12-31"},{"n":"Sevgililer Günü","d":"2027-02-14"}],"posts":[],"ideas":[],"issues":[{"id":"i1","t":"Sitedeki Instagram bağlantısı genel instagram.com'a gidiyor; @duck.ist'e düzeltilmeli","done":false}],"notes":[],"insp":[{"n":"Strippe"},{"n":"Studio Diores"}],"products":[{"n":"Canvie Huge · mumlu kanvas","p":1799,"o":2200},{"n":"Canvie duck.ist · mumlu kanvas","p":1799,"o":2299},{"n":"Canvie Pixie · mumlu kanvas","p":1099,"o":1499},{"n":"Gabardin Midi","p":1299,"o":1699},{"n":"Freebag · su itici bel çantası","p":1199,"o":1499},{"n":"Sunkissed Ducky 2.0 · plaj çantası","p":1120,"o":1400},{"n":"Backpack · sırt çantası","p":750,"o":1199},{"n":"Shopper Bag · pembe","p":699,"o":1200},{"n":"Çanta askısı","p":399,"o":599},{"n":"Kems Company · İyot ve Kolpos serisi","p":400,"o":500}]}</script>
+<script type="application/json" id="state">{"rev":2,"cfg":{"sumDay":1,"low":3},"week":null,"weekArch":[],"stock":null,"tasks":[{"id":"t1","t":"ikas'tan stok Excel'ini indirip panoya yükle","who":"Ayşenur","done":false},{"id":"t2","t":"Instagram gönderi performansını haftada bir gir","who":"Ayşenur","done":false},{"id":"t3","t":"İlham listesine yeni markalar ekle","who":"Kemal","done":false}],"campaigns":[{"id":"c1","n":"Merhaba Aralık","d1":"2026-12-01","d2":"2026-12-31","note":"Sitede açık; Canvie çantalarda %18–27 indirim"},{"id":"c2","n":"Yeni üyelere ilk siparişe %10","d1":"","d2":"","note":"Sitede sürekli duyuru"}],"dates":[{"n":"Yılbaşı","d":"2026-12-31"},{"n":"Sevgililer Günü","d":"2027-02-14"},{"n":"Dünya Kadınlar Günü","d":"2027-03-08"},{"n":"Ramazan Bayramı (9–11 Mart)","d":"2027-03-09"},{"n":"Anneler Günü","d":"2027-05-09"},{"n":"Kurban Bayramı (16–19 Mayıs)","d":"2027-05-16"},{"n":"Plan: yaz ve plaj sezonu gönderileri başlasın (Sunkissed Ducky)","d":"2027-06-01"},{"n":"Babalar Günü","d":"2027-06-20"},{"n":"Plan: okula dönüş gönderileri başlasın (Backpack)","d":"2027-08-23"},{"n":"11.11 indirim günü","d":"2027-11-11"},{"n":"Black Friday / Efsane Cuma","d":"2027-11-26"}],"posts":[],"ideas":[{"id":"g1","t":"Öneri · 8 Ara · Instagram Reels: Canvie Huge renkleri tek tek (Shadow, Storm, Midnight) — “Hangisi senin İstanbul’un?”","who":"Claude"},{"id":"g2","t":"Öneri · 10 Ara · TikTok: Freebag’i farklı takma şekilleri, kısa video","who":"Claude"},{"id":"g3","t":"Öneri · 13 Ara · Instagram karusel: Merhaba Aralık — Canvie’de indirimli ve eski fiyatlar yan yana","who":"Claude"},{"id":"g4","t":"Öneri · 16 Ara · Instagram + TikTok: bütçeye göre yılbaşı hediye rehberi (₺399 askı, ₺699 Shopper Bag, ₺1.099 Canvie Pixie, ₺1.799 Canvie Huge)","who":"Claude"},{"id":"g5","t":"Öneri · 19 Ara · TikTok: “Çantamda ne var?” Canvie Pixie ile","who":"Claude"},{"id":"g6","t":"Öneri · 23 Ara · Instagram hikâye: yılbaşına yetişmesi için son sipariş günü (tarihi Ayşenur kargoya göre belirler)","who":"Claude"},{"id":"g7","t":"Öneri · 28 Ara · Instagram: Merhaba Aralık 31 Aralık’ta bitiyor, son günler hatırlatması","who":"Claude"},{"id":"g8","t":"Öneri · 2 Oca · Instagram + TikTok: yeni yıl, yeni üyelere ilk siparişte %10 hatırlatması","who":"Claude"}],"issues":[{"id":"i1","t":"Footer'daki Instagram ve Facebook ikonları genel instagram.com / facebook.com'a gidiyor; @duck.ist hesaplarına yönlenmeli","done":false,"p":"yüksek","u":"https://duck.ist"},{"id":"s1","t":"Gizlilik politikasında başka bir firmaya ait e-posta adresi (eticaret@stlteknoloji.com) duruyor; hello@duck.ist olmalı","p":"yüksek","u":"https://duck.ist/pages/gizlilik-politikasi","done":false},{"id":"s2","t":"Sipariş sorgulama sayfasında telefon ve adres yerine *, **, *** yer tutucuları kalmış","p":"yüksek","u":"https://duck.ist/pages/order-tracking","done":false},{"id":"s3","t":"Kargo bilgisi çelişiyor: üst bantta “Ücretsiz Kargo”, ürün sayfasında “999 TL üzeri ücretsiz”, iade şartları ve sözleşmede “kargo alıcıya ait”","p":"yüksek","u":"https://duck.ist/pages/iptal-iade-sartlari","done":false},{"id":"s4","t":"İade süresi yazımı tutarsız: ana sayfada “14 iş günü”, ürün sayfasında ve sözleşmelerde “14 gün”","p":"orta","u":"https://duck.ist","done":false},{"id":"s5","t":"Olası: iade şartlarında para iadesi için 10 gün ve ürünü geri alma için 20 gün yazıyor; güncel mevzuata uygunluğunu bir avukata sor","p":"orta","u":"https://duck.ist/pages/iptal-iade-sartlari","done":false},{"id":"s6","t":"Mesafeli satış sözleşmesinde eski bilgiler var (2014 hakem heyeti sınırları, eski bakanlık adı) ve sözleşmeye “ticari amaçlarla” yazılmış; güncellenmeli","p":"orta","u":"https://duck.ist/pages/mesafeli-satis-sozlesmesi","done":false},{"id":"s7","t":"İletişim sayfasında yalnız form var; adres, telefon ve e-posta yok. Satıcı unvanı metinler arasında aynı değil, MERSİS/VKN görünmüyor","p":"orta","u":"https://duck.ist/pages/iletisim","done":false},{"id":"s8","t":"Çoğu ürünün açıklaması boş, ölçü ve malzeme yok (Canvie Huge/Pixie/duck.ist, Freebag, Backpack, Sunkissed Ducky, Shopper Bag, askı, laptop kılıfı)","p":"orta","u":"https://duck.ist/freebag---su-itici-bel-cantasi","done":false},{"id":"s9","t":"Gabardin Midi açıklamasında askı ölçüleri boş bırakılmış (“… cm'dir”)","p":"orta","u":"https://duck.ist/gabardin-midi-duck-ist","done":false},{"id":"s10","t":"Arama motoru: ürün ve kategori sayfalarının açıklaması boş; iletişim, hakkımızda, KVKK gibi sayfalar ana sayfayla aynı başlığı kullanıyor","p":"orta","u":"https://duck.ist/pages/hakkimizda","done":false},{"id":"s11","t":"Kontrol et: Sunkissed Ducky ve Freebag Kadife'de renge göre fiyat farklı (bilerek mi?)","p":"düşük","u":"https://duck.ist/sunkissed-ducky-plaj-cantasi","done":false},{"id":"s12","t":"Boş ya da şablondan kalma sayfalar: /blog, /pages/brands boş; SSS giyim şablonundan; /laptop-kilifi, /duck-ist-1, /ente, /soleil-bag kategorileri ürünsüz","p":"düşük","u":"https://duck.ist/pages/sss","done":false},{"id":"s13","t":"Yazım: “şikayetiniz paylaşmak” → şikayetinizi, “klavuzu” → kılavuzu, “Ünvanı” → Unvanı, “oluşubilecek”, “yürürlülükte”","p":"düşük","u":"https://duck.ist/pages/kvkk","done":false},{"id":"s14","t":"Footer'da ©2023 eski kalmış; ana sayfa görsellerinin alt metni genel (“Image”, “Brand”)","p":"düşük","u":"https://duck.ist","done":false},{"id":"s15","t":"Olası: ana sayfadaki Instagram akışı ayarında erişim anahtarı yok, akış çalışmıyor olabilir","p":"düşük","u":"https://duck.ist","done":false},{"id":"s16","t":"Olası: aralıkta ana sayfanın en üstünde plaj çantası öne çıkıyor; kış/yılbaşı vitrini düşünülebilir","p":"düşük","u":"https://duck.ist","done":false}],"notes":[{"id":"n1","t":"Claude: Siteyi taradım, 17 düzeltme Sorunlar sekmesinde (yüksek/orta/düşük). İlham markalarının incelemesi Marka sekmesinde. Aralık–Ocak için 8 gönderi önerisi İçerik › Fikirler'de; 2027 önemli tarihleri Tarihler sekmesinde. Bayram tarihleri Diyanet takvimine dayanan haberlerden.","who":"Claude","d":"2026-12-05"}],"insp":[{"n":"Strippe","u":"https://strippe.co","d":"Çizgili desenli naylon ve pamuk çantalar, aksesuar. 299–4.950 TL. Geri dönüştürülmüş malzeme vurgusu; İstanbul ve İzmir'de satış noktaları.","f":["Her modele büyük harfli kısa bir isim (VYRA, ZYRA); renkler aynı modelin varyantı","Ürün sayfasında ölçü, malzeme ve tek cümlelik köken hikâyesi","Hakkımızda sayfasında kurucu hikâyesi","Bir vakıfla ortak üretim seri (Hayat Yeniden Vakfı)"]},{"n":"Studio Diores","u":"https://diores.com.tr","d":"İstanbul'da tasarlanan çanta ve tokalar. Çantalar 1.990–2.490 TL, tokalar 525 TL. Yiyecek ve renk temalı ürün adları.","f":["Çanta ve aksesuarda aynı renk adı, set satışı","“2. ürüne %15” ve “3 al 2 öde” gibi paket teklifleri","Açıklamada duygulu bir açılış + somut kullanım ipucu (“MacBook sığar”)"]}],"products":[{"n":"Canvie Huge · mumlu kanvas","p":1799,"o":2200},{"n":"Canvie duck.ist · mumlu kanvas","p":1799,"o":2299},{"n":"Canvie Pixie · mumlu kanvas","p":1099,"o":1499},{"n":"Gabardin Midi","p":1299,"o":1699},{"n":"Freebag · su itici bel çantası","p":1199,"o":1499},{"n":"Sunkissed Ducky 2.0 · plaj çantası","p":1120,"o":1400},{"n":"Backpack · sırt çantası","p":750,"o":1199},{"n":"Shopper Bag · pembe","p":699,"o":1200},{"n":"Çanta askısı","p":399,"o":599},{"n":"Kems Company · İyot ve Kolpos serisi","p":400,"o":500}]}</script>
 <script id="app">
 {
 const S=JSON.parse(document.getElementById('state').textContent);
@@ -106,6 +114,9 @@ const tl=n=>(+n).toLocaleString('tr-TR');
 const uid=()=>Math.random().toString(36).slice(2,9);
 const norm=s=>String(s??'').toLocaleLowerCase('tr-TR').replace(/[·\-_.,/()]/g,' ').replace(/\s+/g,' ').trim();
 let api=null,busy=false,calM=null,up=null;
+const TABIDS=['genel','icerik','takvim','tarihler','urunler','marka','sorunlar','ayarlar'];
+let tab=TABIDS.includes(location.hash.slice(1))?location.hash.slice(1):'genel';
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(TABIDS.includes(h)&&h!==tab){tab=h;render();scrollTo(0,0)}});
 const msg=t=>{const b=document.getElementById('bar');if(b){b.textContent=t;b.hidden=!t}};
 async function save(){
  if(!api){msg('Bu görünümde kaydedilemiyor; değişiklik yalnız sende görünür.');render();return}
@@ -156,7 +167,7 @@ function calHTML(){
 }
 function weekHTML(){
  const w=S.week,nd=gunU[S.cfg.sumDay];
- if(!w)return `<div class="empty">İlk haftalık özet ${esc(nd)} sabahı buraya gelecek. Günü aşağıdaki Ayarlar kartından değiştirebilirsin.</div>`;
+ if(!w)return `<div class="empty">İlk haftalık özet ${esc(nd)} sabahı buraya gelecek. Günü Ayarlar sekmesinden değiştirebilirsin.</div>`;
  return `<p class="sub">${esc(fmt(w.d))} · Claude hazırladı. Veri olmayan yerde “veri yok” yazar.</p><div class="wkg">${(w.items||[]).map(b=>`<div><h4>${esc(b.h)}</h4><ul>${(b.t||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>
  ${S.weekArch.length?`<details><summary>Önceki özetler (${S.weekArch.length})</summary>${S.weekArch.slice().reverse().map(a=>`<div style="margin-top:8px"><b>${esc(fmt(a.d))}</b><div class="wkg">${(a.items||[]).map(b=>`<div><h4>${esc(b.h)}</h4><ul>${(b.t||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div></div>`).join('')}</details>`:''}`;
 }
@@ -181,6 +192,67 @@ function render(){
  const sg=stockGroups(),low=sg.filter(g=>g.s<=S.cfg.low);
  const noPerf=S.posts.filter(p=>p.d&&p.d<=T&&(p.l===''||p.l==null));
  const R=document.getElementById('root');
+ const futD=S.dates.filter(d=>d.d>=T).sort((a,b)=>a.d<b.d?-1:1),pastD=S.dates.filter(d=>d.d<T).sort((a,b)=>a.d>b.d?-1:1);
+ const sec={
+ buhafta:`<section class="card w3 wk" id="bu-hafta"><h3>Bu hafta</h3>${weekHTML()}</section>`,
+ yap:`<section class="card w2"><h3>Yapılacaklar</h3><p class="sub">Biten iş arşive iner.</p>
+  ${S.tasks.filter(x=>!x.done).length?`<ul class="list">${S.tasks.filter(x=>!x.done).map(x=>`<li><input type="checkbox" data-done="${esc(x.id)}"${dis} aria-label="Bitti"><span>${esc(x.t)}</span><span class="who">${esc(x.who)}</span></li>`).join('')}</ul>`:'<div class="empty">Açık iş yok.</div>'}
+  <form class="add" id="fT"><input id="tT" placeholder="Yeni iş" required${dis}><select id="tW"${dis}><option>Ayşenur</option><option>Kemal</option><option>Claude</option></select><button${dis}>Ekle</button></form>
+  ${S.tasks.some(x=>x.done)?`<details><summary>Arşiv (${S.tasks.filter(x=>x.done).length})</summary><ul class="list">${S.tasks.filter(x=>x.done).map(x=>`<li><span class="done">${esc(x.t)}</span><span class="who">${esc(x.who)}</span></li>`).join('')}</ul></details>`:''}
+ </section>`,
+ yakin:`<section class="card"><h3>Yaklaşanlar</h3><p class="sub">Önümüzdeki 30 gün.</p>${(()=>{const e30=new Date(w0);e30.setDate(e30.getDate()+30);const L=events().filter(e=>e.d2>=T&&dparse(e.d1)<=e30).sort((a,b)=>a.d1<b.d1?-1:1).slice(0,8);return L.length?`<ul class="list">${L.map(e=>`<li><span class="tag ${e.k==='c'?'am':e.k==='x'?'red':''}">${esc(fmt(e.d1))}</span><span>${esc(e.n)}</span></li>`).join('')}</ul>`:'<div class="empty">30 gün içinde bir şey yok.</div>'})()}</section>`,
+ notlar:`<section class="card w3"><h3>Notlar ve istekler</h3><p class="sub">Birbirinize ve Claude'a not bırakın; Claude her sabah okur.</p>
+  ${S.notes.length?`<ul class="list">${S.notes.slice().reverse().map(x=>`<li><span>${esc(x.t)}<br><span class="sub">${esc(x.who)} · ${esc(fmt(x.d))}</span></span></li>`).join('')}</ul>`:'<div class="empty">Henüz not yok.</div>'}
+  <form class="add" id="fN"><textarea id="nT" placeholder="Not ya da istek" required${dis}></textarea><select id="nW"${dis}><option>Ayşenur</option><option>Kemal</option><option>Claude</option></select><button${dis}>Bırak</button></form>
+ </section>`,
+ icerik:`<section class="card w2"><h3>İçerik planı</h3><p class="sub">Instagram ve TikTok gönderileri; paylaşınca performansı yazılır.</p>
+  ${S.posts.length?`<div class="scroll"><table><thead><tr><th>Tarih</th><th>Kanal</th><th>Konu</th><th class="n">Beğeni</th><th class="n">Erişim</th></tr></thead><tbody>${S.posts.slice().sort((a,b)=>a.d<b.d?-1:1).map(p=>`<tr><td>${esc(fmt(p.d))}</td><td>${esc(p.k)}</td><td>${esc(p.t)}</td><td class="n">${p.l===''||p.l==null?'—':tl(p.l)}</td><td class="n">${p.r===''||p.r==null?'—':tl(p.r)}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">Henüz gönderi planlanmadı. İlk gönderiyi aşağıdan ekle ya da Fikirler’den birini “Plana al”.</div>'}
+  <form class="add" id="fP"><input id="pD" type="date" required aria-label="Tarih"${dis}><select id="pK"${dis}><option>Instagram</option><option>TikTok</option><option>İkisi</option></select><input id="pT" placeholder="Konu" required${dis}><button${dis}>Gönderi ekle</button></form>
+  ${noPerf.length?`<form class="add" id="fR"><select id="rI" aria-label="Gönderi"${dis}>${noPerf.map(p=>`<option value="${esc(p.id)}">${esc(fmt(p.d))} · ${esc(p.k)} · ${esc(p.t)}</option>`).join('')}</select><input id="rL" type="number" min="0" placeholder="Beğeni" required${dis}><input id="rR" type="number" min="0" placeholder="Erişim"${dis}><button${dis}>Performansı yaz</button></form>`:''}
+ </section>`,
+ fikir:`<section class="card"><h3>Fikirler</h3><p class="sub">Aklına geleni yaz. “Plana al” fikri İçerik planı formuna taşır.</p>
+  ${S.ideas.length?`<ul class="list">${S.ideas.map((x,i)=>`<li><span>${esc(x.t)}</span><span class="who">${esc(x.who||'')}<br><button class="ghost sm" data-plan="${i}"${dis}>Plana al</button></span></li>`).join('')}</ul>`:'<div class="empty">Henüz fikir yok.</div>'}
+  <form class="add" id="fI"><input id="iT" placeholder="Gönderi fikri" required${dis}><button${dis}>Ekle</button></form>
+ </section>`,
+ takvim:`<section class="card w2"><h3>Takvim</h3><p class="sub">Kampanyalar (sarı), önemli tarihler (kırmızı), gönderiler (yeşil). “Google Takvim’e ekle” ile kendi takvimine al; hatırlatmayı orada kur.</p>${calHTML()}</section>`,
+ kamp:`<section class="card"><h3>Kampanyalar</h3><p class="sub">Planlanan ve süren; geçmişler aşağıda.</p>
+  <ul class="list">${S.campaigns.filter(c=>!c.d2||c.d2>=T).map(c=>`<li><span class="tag am">${c.d1?esc(fmt(c.d1))+' – '+esc(fmt(c.d2)):'sürekli'}</span><span><b>${esc(c.n)}</b><br><span class="sub">${esc(c.note)}</span></span></li>`).join('')}</ul>
+  <form class="add" id="fC"><input id="cN" placeholder="Kampanya adı" required${dis}><input id="c1" type="date" aria-label="Başlangıç"${dis}><input id="c2" type="date" aria-label="Bitiş"${dis}><input id="cO" placeholder="Kısa not"${dis}><button${dis}>Kampanya ekle</button></form>
+  ${S.campaigns.some(c=>c.d2&&c.d2<T)?`<details><summary>Geçmiş kampanyalar</summary><ul class="list">${S.campaigns.filter(c=>c.d2&&c.d2<T).map(c=>`<li><span class="tag">${esc(fmt(c.d1))} – ${esc(fmt(c.d2))}</span><span>${esc(c.n)}</span></li>`).join('')}</ul></details>`:''}
+ </section>`,
+ tarih:`<section class="card w2"><h3>Önemli tarihler</h3><p class="sub">Bayramlar, özel günler, indirim günleri ve kendi plan tarihlerimiz. Eklediğin tarih takvimde ve üst şeritte görünür.</p>
+  ${futD.length?`<ul class="list">${futD.map(d=>{const k=Math.round((dparse(d.d)-dparse(T))/864e5);return `<li><span class="tag red">${esc(fmt(d.d))} ${esc(d.d.slice(0,4))}</span><span>${esc(d.n)}<br><span class="sub">${k===0?'bugün':k+' gün sonra'}</span></span><a class="who" href="${esc(gcal({n:d.n,d1:d.d,d2:d.d,note:'Önemli tarih'}))}" target="_blank" rel="noopener">Google Takvim’e ekle</a></li>`}).join('')}</ul>`:'<div class="empty">Yaklaşan tarih yok.</div>'}
+  ${pastD.length?`<details><summary>Geçmiş tarihler (${pastD.length})</summary><ul class="list">${pastD.map(d=>`<li><span class="tag">${esc(fmt(d.d))} ${esc(d.d.slice(0,4))}</span><span>${esc(d.n)}</span></li>`).join('')}</ul></details>`:''}
+ </section>`,
+ tarihEkle:`<section class="card"><h3>Tarih ekle</h3><p class="sub">Tek günlük önemli tarih. Birkaç gün süren indirim için Takvim sekmesindeki Kampanyalar’ı kullan.</p>
+  <form class="add col" id="fD"><input id="dN" placeholder="Ne? (ör. Anneler Günü)" required${dis}><input id="dD" type="date" required aria-label="Tarih"${dis}><button${dis}>Tarihi ekle</button></form></section>`,
+ urun:`<section class="card w3"><h3>Ürünler ve stok</h3><p class="sub">Sitedeki fiyatlar, 5 Aralık. ${S.stock?'Stok: '+esc(S.stock.file)+', '+esc(fmt(S.stock.d))+'.':'Stok, ikas Excel’i yüklenince gelir.'}</p>
+  <div class="scroll"><table><thead><tr><th>Ürün</th><th class="n">Fiyat</th><th class="n">Eski</th><th class="n">Stok</th></tr></thead><tbody>${S.products.map(p=>{const s=stockFor(p);return `<tr><td>${esc(p.n)}</td><td class="n">₺${tl(p.p)}</td><td class="n"><s>₺${tl(p.o)}</s></td><td class="n${s!=null&&s<=S.cfg.low?' low':''}">${s==null?'—':tl(s)}</td></tr>`}).join('')}</tbody></table></div>
+  ${S.stock?`<details><summary>ikas listesinin tamamı (${sg.length} ürün${low.length?', '+low.length+' tanesi az stokta':''})</summary><div class="scroll"><table><thead><tr><th>ikas ürün adı</th><th class="n">Varyant</th><th class="n">Toplam stok</th></tr></thead><tbody>${sg.map(g=>`<tr><td>${esc(g.n)}</td><td class="n">${g.v}</td><td class="n${g.s<=S.cfg.low?' low':''}">${tl(g.s)}</td></tr>`).join('')}</tbody></table></div></details>`:''}
+  <div style="margin-top:12px">${upHTML(dis)}</div>
+ </section>`,
+ marka:`<section class="card"><h3>Marka kimliği</h3><p class="sub">Siteden ve Canva'daki Duck Istanbul kitinden.</p>
+  <div class="sw"><div style="background:#1C7E3C"><small>#1C7E3C</small></div><div style="background:#031C37"><small>#031C37</small></div><div class="lt" style="background:#F7AB25"><small>#F7AB25</small></div><div class="lt" style="background:#F5F5F5;border:1px solid var(--line)"><small>#F5F5F5</small></div></div>
+  <dl class="kv"><dt>Yazı tipi</dt><dd>Poppins</dd><dt>Ses</dt><dd>Samimi, sıcak</dd><dt>Söz</dt><dd>İstanbul’un ruhundan ilham alan özenli çanta tasarımları</dd><dt>Site</dt><dd><a href="https://duck.ist">duck.ist</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/duck.ist/">@duck.ist</a></dd><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@duck.ist">@duck.ist</a></dd><dt>Canva</dt><dd>Duck Istanbul marka kiti</dd></dl>
+ </section>`,
+ ilham:`<section class="card w2"><h3>İlham</h3><p class="sub">Örnek alınan markalar ve onlardan çıkan fikirler.</p>
+  <ul class="list">${S.insp.map(x=>`<li><span><b>${esc(x.n)}</b>${x.u&&/^https:\/\//.test(x.u)?` · <a href="${esc(x.u)}" target="_blank" rel="noopener">site</a>`:''}${x.d?`<br><span class="sub">${esc(x.d)}</span>`:''}${x.f&&x.f.length?`<ul class="fl">${x.f.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}</span></li>`).join('')}</ul>
+  <form class="add" id="fH"><input id="hN" placeholder="Marka adı" required${dis}><button${dis}>Ekle</button></form>
+ </section>`,
+ sorun:`<section class="card w3"><h3>Sorunlar ve düzeltmeler</h3><p class="sub">Sitede ve hesaplarda düzeltilecekler. Düzelince kutuyu işaretle.</p>
+  ${S.issues.filter(x=>!x.done).length?`<ul class="list">${S.issues.filter(x=>!x.done).map(x=>`<li><input type="checkbox" data-fix="${esc(x.id)}"${dis} aria-label="Düzeldi"><span>${esc(x.t)}${x.u&&/^https:\/\//.test(x.u)?` · <a href="${esc(x.u)}" target="_blank" rel="noopener">sayfa</a>`:''}</span>${x.p?`<span class="who"><span class="tag ${x.p==='yüksek'?'red':x.p==='orta'?'am':''}">${esc(x.p)}</span></span>`:''}</li>`).join('')}</ul>`:'<div class="empty">Açık sorun yok.</div>'}
+  <form class="add" id="fS"><input id="sT" placeholder="Yeni sorun" required${dis}><button${dis}>Ekle</button></form>
+  ${S.issues.some(x=>x.done)?`<details><summary>Düzelenler (${S.issues.filter(x=>x.done).length})</summary><ul class="list">${S.issues.filter(x=>x.done).map(x=>`<li><span class="done">${esc(x.t)}</span></li>`).join('')}</ul></details>`:''}
+ </section>`,
+ ayar:`<section class="card w2"><h3>Ayarlar</h3><p class="sub">Herkes için geçerli.</p>
+  <div class="cfg"><label for="sDay">Haftalık özet günü</label><select id="sDay"${dis}>${[1,2,3,4,5,6,0].map(i=>`<option value="${i}"${+S.cfg.sumDay===i?' selected':''}>${gunU[i]}</option>`).join('')}</select>
+  <label for="sLow">Az stok sınırı</label><input id="sLow" type="number" min="0" value="${esc(S.cfg.low)}"${dis}></div>
+  <p class="sub" style="margin-top:10px">Özet seçilen günün sabahı Genel sekmesindeki “Bu hafta” kartına yazılır. Claude panoyu her sabah 07:40’ta okur.</p>
+ </section>`
+ };
+ const TABS=[['genel','Genel',['buhafta','yap','yakin','notlar']],['icerik','İçerik',['icerik','fikir']],['takvim','Takvim',['takvim','kamp']],['tarihler','Tarihler',['tarih','tarihEkle']],['urunler','Ürünler',['urun']],['marka','Marka',['marka','ilham']],['sorunlar','Sorunlar',['sorun']],['ayarlar','Ayarlar',['ayar']]];
+ const cur=TABS.find(t=>t[0]===tab)||TABS[0];
+ const badge={sorunlar:S.issues.filter(x=>!x.done).length,genel:open};
  R.innerHTML=`
 <header class="top pad"><div class="wrap">
  <div class="hd"><h1>duck.ist panosu<small>Ayşenur ve Kemal için ortak masa · ${esc(fmt(T))}</small></h1></div>
@@ -190,60 +262,11 @@ function render(){
   <div class="kpi"><b>${wk}</b><span>bu hafta gönderi</span></div>
   <div class="kpi"><b>${days===null?'—':days}</b><span>${nx?esc(nx.n)+'’a gün':'yaklaşan tarih yok'}</span></div>
  </div>
- <div class="tl"><h2>Önümüzdeki 8 hafta</h2><div class="fig" id="fig"></div>
- <div class="legend"><span><i style="background:#F7AB25"></i>Kampanya</span><span><i style="background:#fff"></i>Gönderi</span><span><i style="background:#ff8a7a"></i>Önemli tarih</span></div></div>
+ ${cur[0]==='genel'?`<div class="tl"><h2>Önümüzdeki 8 hafta</h2><div class="fig" id="fig"></div>
+ <div class="legend"><span><i style="background:#F7AB25"></i>Kampanya</span><span><i style="background:#fff"></i>Gönderi</span><span><i style="background:#ff8a7a"></i>Önemli tarih</span></div></div>`:''}
 </div></header>
-<main class="pad"><div class="wrap grid">
- <section class="card w3 wk" id="bu-hafta"><h3>Bu hafta</h3>${weekHTML()}</section>
- <section class="card" id="yapilacaklar"><h3>Yapılacaklar</h3><p class="sub">Biten iş arşive iner.</p>
-  ${S.tasks.filter(x=>!x.done).length?`<ul class="list">${S.tasks.filter(x=>!x.done).map(x=>`<li><input type="checkbox" data-done="${esc(x.id)}"${dis} aria-label="Bitti"><span>${esc(x.t)}</span><span class="who">${esc(x.who)}</span></li>`).join('')}</ul>`:'<div class="empty">Açık iş yok.</div>'}
-  <form class="add" id="fT"><input id="tT" placeholder="Yeni iş" required${dis}><select id="tW"${dis}><option>Ayşenur</option><option>Kemal</option><option>Claude</option></select><button${dis}>Ekle</button></form>
-  ${S.tasks.some(x=>x.done)?`<details><summary>Arşiv (${S.tasks.filter(x=>x.done).length})</summary><ul class="list">${S.tasks.filter(x=>x.done).map(x=>`<li><span class="done">${esc(x.t)}</span><span class="who">${esc(x.who)}</span></li>`).join('')}</ul></details>`:''}
- </section>
- <section class="card w2" id="kampanyalar"><h3>Kampanya takvimi</h3><p class="sub">Planlanan ve süren kampanyalar; geçmiş olanlar aşağıda.</p>
-  <ul class="list">${S.campaigns.filter(c=>!c.d2||c.d2>=T).map(c=>`<li><span class="tag am">${c.d1?esc(fmt(c.d1))+' – '+esc(fmt(c.d2)):'sürekli'}</span><span><b>${esc(c.n)}</b><br><span class="sub">${esc(c.note)}</span></span></li>`).join('')}
-  ${S.dates.filter(d=>d.d>=T).sort((a,b)=>a.d<b.d?-1:1).map(d=>`<li><span class="tag red">${esc(fmt(d.d))}</span><span>${esc(d.n)}<br><span class="sub">Önemli tarih</span></span></li>`).join('')}</ul>
-  <form class="add" id="fC"><input id="cN" placeholder="Kampanya adı" required${dis}><input id="c1" type="date" aria-label="Başlangıç"${dis}><input id="c2" type="date" aria-label="Bitiş"${dis}><input id="cO" placeholder="Kısa not"${dis}><button${dis}>Kampanya ekle</button></form>
-  <form class="add" id="fD"><input id="dN" placeholder="Önemli tarih (ör. Anneler Günü)" required${dis}><input id="dD" type="date" required aria-label="Tarih"${dis}><button${dis}>Tarih ekle</button></form>
-  ${S.campaigns.some(c=>c.d2&&c.d2<T)?`<details><summary>Geçmiş kampanyalar</summary><ul class="list">${S.campaigns.filter(c=>c.d2&&c.d2<T).map(c=>`<li><span class="tag">${esc(fmt(c.d1))} – ${esc(fmt(c.d2))}</span><span>${esc(c.n)}</span></li>`).join('')}</ul></details>`:''}
- </section>
- <section class="card w2" id="takvim"><h3>Takvim</h3><p class="sub">Kampanyalar, önemli tarihler ve gönderiler. “Google Takvim’e ekle” ile kendi takvimine al; hatırlatmayı orada kur.</p>${calHTML()}</section>
- <section class="card" id="ayarlar"><h3>Ayarlar</h3><p class="sub">Herkes için geçerli.</p>
-  <div class="cfg"><label for="sDay">Haftalık özet günü</label><select id="sDay"${dis}>${[1,2,3,4,5,6,0].map(i=>`<option value="${i}"${+S.cfg.sumDay===i?' selected':''}>${gunU[i]}</option>`).join('')}</select>
-  <label for="sLow">Az stok sınırı</label><input id="sLow" type="number" min="0" value="${esc(S.cfg.low)}"${dis}></div>
-  <p class="sub" style="margin-top:10px">Özet seçilen günün sabahı “Bu hafta” kartına yazılır.</p>
- </section>
- <section class="card w2" id="icerik"><h3>İçerik planı</h3><p class="sub">Instagram ve TikTok gönderileri; paylaşınca performansı yazılır.</p>
-  ${S.posts.length?`<div class="scroll"><table><thead><tr><th>Tarih</th><th>Kanal</th><th>Konu</th><th class="n">Beğeni</th><th class="n">Erişim</th></tr></thead><tbody>${S.posts.slice().sort((a,b)=>a.d<b.d?-1:1).map(p=>`<tr><td>${esc(fmt(p.d))}</td><td>${esc(p.k)}</td><td>${esc(p.t)}</td><td class="n">${p.l===''||p.l==null?'—':tl(p.l)}</td><td class="n">${p.r===''||p.r==null?'—':tl(p.r)}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">Henüz gönderi planlanmadı. İlk gönderiyi aşağıdan ekle; beğeni ve erişimi paylaştıktan sonra yazabilirsin.</div>'}
-  <form class="add" id="fP"><input id="pD" type="date" required aria-label="Tarih"${dis}><select id="pK"${dis}><option>Instagram</option><option>TikTok</option><option>İkisi</option></select><input id="pT" placeholder="Konu" required${dis}><button${dis}>Gönderi ekle</button></form>
-  ${noPerf.length?`<form class="add" id="fR"><select id="rI" aria-label="Gönderi"${dis}>${noPerf.map(p=>`<option value="${esc(p.id)}">${esc(fmt(p.d))} · ${esc(p.k)} · ${esc(p.t)}</option>`).join('')}</select><input id="rL" type="number" min="0" placeholder="Beğeni" required${dis}><input id="rR" type="number" min="0" placeholder="Erişim"${dis}><button${dis}>Performansı yaz</button></form>`:''}
- </section>
- <section class="card" id="fikirler"><h3>Fikir listesi</h3><p class="sub">Aklına geleni yaz; sonra plana taşınır.</p>
-  ${S.ideas.length?`<ul class="list">${S.ideas.map(x=>`<li><span>${esc(x.t)}</span><span class="who">${esc(x.who||'')}</span></li>`).join('')}</ul>`:'<div class="empty">Henüz fikir yok.</div>'}
-  <form class="add" id="fI"><input id="iT" placeholder="Gönderi fikri" required${dis}><button${dis}>Ekle</button></form>
- </section>
- <section class="card w2" id="urunler"><h3>Ürünler ve stok</h3><p class="sub">Sitedeki fiyatlar, 5 Aralık. ${S.stock?'Stok: '+esc(S.stock.file)+', '+esc(fmt(S.stock.d))+'.':'Stok, ikas Excel’i yüklenince gelir.'}</p>
-  <div class="scroll"><table><thead><tr><th>Ürün</th><th class="n">Fiyat</th><th class="n">Eski</th><th class="n">Stok</th></tr></thead><tbody>${S.products.map(p=>{const s=stockFor(p);return `<tr><td>${esc(p.n)}</td><td class="n">₺${tl(p.p)}</td><td class="n"><s>₺${tl(p.o)}</s></td><td class="n${s!=null&&s<=S.cfg.low?' low':''}">${s==null?'—':tl(s)}</td></tr>`}).join('')}</tbody></table></div>
-  ${S.stock?`<details><summary>ikas listesinin tamamı (${sg.length} ürün${low.length?', '+low.length+' tanesi az stokta':''})</summary><div class="scroll"><table><thead><tr><th>ikas ürün adı</th><th class="n">Varyant</th><th class="n">Toplam stok</th></tr></thead><tbody>${sg.map(g=>`<tr><td>${esc(g.n)}</td><td class="n">${g.v}</td><td class="n${g.s<=S.cfg.low?' low':''}">${tl(g.s)}</td></tr>`).join('')}</tbody></table></div></details>`:''}
-  <div style="margin-top:12px">${upHTML(dis)}</div>
- </section>
- <section class="card" id="marka"><h3>Marka kimliği</h3><p class="sub">Siteden ve Canva'daki Duck Istanbul kitinden.</p>
-  <div class="sw"><div style="background:#1C7E3C"><small>#1C7E3C</small></div><div style="background:#031C37"><small>#031C37</small></div><div class="lt" style="background:#F7AB25"><small>#F7AB25</small></div><div class="lt" style="background:#F5F5F5;border:1px solid var(--line)"><small>#F5F5F5</small></div></div>
-  <dl class="kv"><dt>Yazı tipi</dt><dd>Poppins</dd><dt>Ses</dt><dd>Samimi, sıcak</dd><dt>Söz</dt><dd>İstanbul’un ruhundan ilham alan özenli çanta tasarımları</dd><dt>Site</dt><dd><a href="https://duck.ist">duck.ist</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/duck.ist/">@duck.ist</a></dd><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@duck.ist">@duck.ist</a></dd><dt>Canva</dt><dd>Duck Istanbul marka kiti</dd></dl>
- </section>
- <section class="card" id="ilham"><h3>İlham</h3><p class="sub">Örnek alınan markalar.</p>
-  <ul class="list">${S.insp.map(x=>`<li><span>${esc(x.n)}</span></li>`).join('')}</ul>
-  <form class="add" id="fH"><input id="hN" placeholder="Marka adı" required${dis}><button${dis}>Ekle</button></form>
- </section>
- <section class="card" id="sorunlar"><h3>Sorunlar ve düzeltmeler</h3><p class="sub">Sitede ve hesaplarda düzeltilecekler.</p>
-  ${S.issues.filter(x=>!x.done).length?`<ul class="list">${S.issues.filter(x=>!x.done).map(x=>`<li><input type="checkbox" data-fix="${esc(x.id)}"${dis} aria-label="Düzeldi"><span>${esc(x.t)}</span></li>`).join('')}</ul>`:'<div class="empty">Açık sorun yok.</div>'}
-  <form class="add" id="fS"><input id="sT" placeholder="Yeni sorun" required${dis}><button${dis}>Ekle</button></form>
- </section>
- <section class="card w2" id="notlar"><h3>Notlar ve istekler</h3><p class="sub">Birbirinize ve Claude'a not bırakın; Claude her sabah okur.</p>
-  ${S.notes.length?`<ul class="list">${S.notes.slice().reverse().map(x=>`<li><span>${esc(x.t)}<br><span class="sub">${esc(x.who)} · ${esc(fmt(x.d))}</span></span></li>`).join('')}</ul>`:'<div class="empty">Henüz not yok.</div>'}
-  <form class="add" id="fN"><textarea id="nT" placeholder="Not ya da istek" required${dis}></textarea><select id="nW"${dis}><option>Ayşenur</option><option>Kemal</option><option>Claude</option></select><button${dis}>Bırak</button></form>
- </section>
-</div>
+<nav class="tabs pad" aria-label="Sekmeler"><div class="wrap tabrow" role="tablist">${TABS.map(t=>`<a href="#${t[0]}" role="tab" aria-selected="${t[0]===cur[0]}" class="tab${t[0]===cur[0]?' on':''}">${t[1]}${badge[t[0]]?` <span class="bd">${badge[t[0]]}</span>`:''}</a>`).join('')}</div></nav>
+<main class="pad"><div class="wrap grid">${cur[2].map(k=>sec[k]).join('')}</div>
 <p class="foot wrap">Claude panoyu her sabah okur; haftalık özet ${esc(gunU[S.cfg.sumDay])} sabahı düşer. ${ro?'Bu görünüm salt okunur.':''}</p>
 </main>
 <div class="bar" id="bar" hidden></div>`;
@@ -260,19 +283,20 @@ function render(){
  on('fS',()=>{S.issues.push({id:uid(),t:v('sT'),done:false})});
  on('fN',()=>{S.notes.push({id:uid(),t:v('nT'),who:v('nW'),d:today()})});
  R.querySelectorAll('[data-done]').forEach(c=>c.addEventListener('change',()=>{const x=S.tasks.find(t=>t.id===c.dataset.done);if(x){x.done=true;x.dd=today();save()}}));
+ R.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',()=>{const x=S.ideas[+b.dataset.plan];if(!x)return;const i=document.getElementById('pT');if(i){i.value=x.t.replace(/^Öneri · /,'');i.focus();i.scrollIntoView({block:'center'})}}));
  R.querySelectorAll('[data-fix]').forEach(c=>c.addEventListener('change',()=>{const x=S.issues.find(t=>t.id===c.dataset.fix);if(x){x.done=true;save()}}));
  const ch=(id,fn)=>{const e=document.getElementById(id);if(e)e.addEventListener('change',fn)};
  ch('sDay',e=>{if(ro||busy)return;S.cfg.sumDay=+e.target.value;save()});
  ch('sLow',e=>{if(ro||busy)return;const n=+e.target.value;if(n>=0){S.cfg.low=n;save()}});
  const cl=(id,fn)=>{const e=document.getElementById(id);if(e)e.addEventListener('click',fn)};
- cl('cPrev',()=>{calM=calM[1]?[calM[0],calM[1]-1]:[calM[0]-1,11];render();location.hash='takvim'});
- cl('cNext',()=>{calM=calM[1]<11?[calM[0],calM[1]+1]:[calM[0]+1,0];render();location.hash='takvim'});
+ cl('cPrev',()=>{calM=calM[1]?[calM[0],calM[1]-1]:[calM[0]-1,11];render()});
+ cl('cNext',()=>{calM=calM[1]<11?[calM[0],calM[1]+1]:[calM[0]+1,0];render()});
  cl('cNow',()=>{calM=null;render()});
  /* upload */
  const xf=document.getElementById('xf'),dr=document.getElementById('drop');
  if(xf)xf.addEventListener('change',()=>{if(xf.files[0])readFile(xf.files[0])});
  if(dr&&!ro){dr.addEventListener('dragover',e=>{e.preventDefault();dr.classList.add('on')});dr.addEventListener('dragleave',()=>dr.classList.remove('on'));dr.addEventListener('drop',e=>{e.preventDefault();dr.classList.remove('on');const f=e.dataTransfer.files[0];if(f)readFile(f)})}
- ['xN','xV','xS'].forEach(id=>ch(id,e=>{up[{xN:'cN',xV:'cV',xS:'cS'}[id]]=+e.target.value;render();location.hash='urunler'}));
+ ['xN','xV','xS'].forEach(id=>ch(id,e=>{up[{xN:'cN',xV:'cV',xS:'cS'}[id]]=+e.target.value;render()}));
  cl('xCancel',()=>{up=null;render()});
  cl('xSave',()=>{if(ro||busy||!up)return;const rows=up.prev();S.stock={d:today(),file:up.file,rows};
   S.tasks.forEach(t=>{if(t.id==='t1'&&!t.done){t.done=true;t.dd=today()}});up=null;save()});
@@ -293,7 +317,7 @@ async function readFile(f){
   const cV=find(/varyant|variant|seçenek|secenek|renk|değer|deger/i);
   let cS=find(/stok|stock|adet|miktar|quantity/i,/kod|code|sku|barkod|takip/i);if(cS<0)cS=head.length-1;
   up={file:f.name,head,data,cN,cV,cS,prev(){let last='';return this.data.map(r=>{let n=String(r[this.cN]??'').trim();if(n)last=n;else n=last;const s=Number(String(r[this.cS]).replace(',','.'));return {n,v:this.cV>=0?String(r[this.cV]??'').trim():'',s:isFinite(s)?s:0}}).filter(r=>r.n)}};
-  msg('');render();location.hash='urunler';
+  msg('');render();
  }catch(e){up={err:'Dosya okunamadı. .xlsx ya da .csv olmalı; sorun sürerse dosyayı Notlar’a yaz, Claude baksın.'};msg('');render()}
 }
 let ro2=null;
