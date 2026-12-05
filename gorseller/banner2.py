@@ -51,11 +51,11 @@ F.append(page('01-banner-bilgisayar-v2', 2500, 1000, 'pixie_army', f"""
 {SPARK.format(s='left:96px;top:96px;width:120px;height:120px', w=3.2)}
 {SPARK.format(s='left:200px;top:70px;width:50px;height:50px', w=4)}
 {STAR.format(s='left:860px;top:250px;width:84px;height:84px', w=3.6, r=-12)}
-{STAR.format(s='left:700px;top:820px;width:96px;height:96px', w=3.4, r=14)}
+{STAR.format(s='left:820px;top:700px;width:90px;height:96px', w=3.4, r=14)}
 <div style="position:absolute;left:150px;top:190px;width:760px">
- <h1 style="font-size:200px">Şehirde<br>Aralık</h1>
- <p class="sub" style="font-size:62px;margin-top:54px">Sezonun favori hediye<br>seçenekleri</p>
- <span class="cta" style="font-size:34px;width:290px;height:96px;margin-top:56px">KEŞFET</span>
+ <h1 style="font-size:184px">Aralık’ı<br>yanına al</h1>
+ <p class="sub" style="font-size:62px;margin-top:50px">Canvie çantalarda<br>%18–27 indirim</p>
+ <div style="display:flex;align-items:center;gap:34px;margin-top:56px"><span class="cta" style="font-size:34px;width:290px;height:96px">KEŞFET</span><span style="font:400 34px Poppins,sans-serif;opacity:.85">31 Aralık’a kadar</span></div>
 </div>"""))
 
 # Telefon 1080×1512: fotoğraf üstte, yeşil panel altta, üst kenarı ok biçimli
@@ -67,12 +67,12 @@ F.append(page('02-banner-telefon-v2', 1080, 1512, 'pixie_army', f"""
 <div class="pn" style="inset:auto 0 0 0;height:640px;clip-path:polygon(0 100px,540px 0,1080px 100px,1080px 100%,0 100%)"></div>
 {SPARK.format(s='left:80px;top:900px;width:96px;height:96px', w=3.4)}
 {SPARK.format(s='left:166px;top:880px;width:40px;height:40px', w=4.4)}
-{STAR.format(s='left:900px;top:1290px;width:76px;height:76px', w=3.8, r=-12)}
-{STAR.format(s='left:660px;top:1400px;width:60px;height:70px', w=3.8, r=14)}
-<div style="position:absolute;left:96px;right:96px;top:1000px">
- <h1 style="font-size:150px">Şehirde Aralık</h1>
- <p class="sub" style="font-size:52px;margin-top:34px">Sezonun favori hediye seçenekleri</p>
- <span class="cta" style="font-size:30px;width:250px;height:84px;margin-top:46px">KEŞFET</span>
+{STAR.format(s='left:900px;top:1010px;width:76px;height:76px', w=3.8, r=-12)}
+{STAR.format(s='left:930px;top:1420px;width:56px;height:70px', w=3.8, r=14)}
+<div style="position:absolute;left:96px;right:96px;top:960px">
+ <h1 style="font-size:140px">Aralık’ı<br>yanına al</h1>
+ <p class="sub" style="font-size:50px;margin-top:30px">Canvie çantalarda %18–27 indirim</p>
+ <div style="display:flex;align-items:center;gap:28px;margin-top:40px"><span class="cta" style="font-size:30px;width:250px;height:84px">KEŞFET</span><span style="font:400 30px Poppins,sans-serif;opacity:.85">31 Aralık’a kadar</span></div>
 </div>"""))
 
 json.dump(F, open(os.path.join(HERE, 'html', 'liste2.json'), 'w'), indent=1)
