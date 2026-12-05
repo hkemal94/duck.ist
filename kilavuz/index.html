@@ -49,7 +49,7 @@ a{color:var(--g)}
   <div><b>Haftada bir</b><span>ikas’tan stok Excel’ini indir, panoya bırak.</span></div>
  </div>
 </div></header>
-<nav class="scroll pad" aria-label="Bölümler"><a href="#baslarken">Başlarken</a><a href="#her-gun">Genel</a><a href="#icerik">İçerik</a><a href="#takvim">Takvim ve Tarihler</a><a href="#stok">Ürünler</a><a href="#sorunlar">Sorunlar</a><a href="#marka">Marka ve Ayarlar</a><a href="#sorun">Bir sorun olursa</a></nav>
+<nav class="scroll pad" aria-label="Bölümler"><a href="#baslarken">Başlarken</a><a href="#her-gun">Genel</a><a href="#icerik">İçerik</a><a href="#takvim">Takvim ve Tarihler</a><a href="#stok">Ürünler</a><a href="#sorunlar">Sorunlar</a><a href="#sorular">Sorular</a><a href="#marka">İlham ve Marka</a><a href="#sorun">Bir sorun olursa</a></nav>
 <main class="pad"><div class="wrap">
 
 <section class="st" id="baslarken"><div>
@@ -79,11 +79,12 @@ a{color:var(--g)}
  <span class="n">3</span><h2>İçerik: gönderi planla, performansı yaz</h2><p class="when">Gönderi başına 1 dakika</p>
  <ol>
   <li><b>Fikirler</b>’de Claude’un önerileri ve sizin fikirleriniz durur. Beğendiğinde <b>Plana al</b>’a dokun: konu gönderi formuna geçer.</li>
+  <li>Claude’un önerilerinin altında <b>Metin</b> var: dokununca hazır açıklama ve etiketler açılır. <b>Kopyala</b> ile alıp Instagram ya da TikTok’a yapıştır; köşeli parantezli yerleri kendin doldur.</li>
   <li><b>İçerik planı</b>’nda tarihi ve kanalı seç, <b>Gönderi ekle</b>’ye bas. Gönderi takvimde ve üst şeritte de görünür.</li>
   <li>Paylaştıktan 2–3 gün sonra Instagram’da gönderinin <b>İstatistikleri gör</b> ekranına, TikTok’ta <b>Analizler</b>’e bak.</li>
   <li>Gönderiyi seç, beğeni ve erişimi yaz, <b>Performansı yaz</b>’a bas.</li>
  </ol>
-</div><div class="fig"><div class="shot"><img src="img/04b-fikirler.jpg" alt="Fikirler listesi ve Plana al düğmeleri" width="704" height="1100"></div><p class="cap">Fikirler ve “Plana al”</p>
+</div><div class="fig"><div class="shot"><img src="img/04b-fikirler.jpg" alt="Fikirler listesi ve Plana al düğmeleri" width="702" height="1240"></div><p class="cap">Fikirler, hazır metin ve “Plana al”</p>
 <div class="shot" style="margin-top:16px"><img src="img/04-icerik.jpg" alt="İçerik planı tablosu ve formlar" width="704" height="1056"></div><p class="cap">İçerik planı (örnek gönderilerle)</p></div></section>
 
 <section class="st" id="takvim"><div>
@@ -120,18 +121,35 @@ a{color:var(--g)}
 </div><div class="fig"><div class="shot"><img src="img/10-sorunlar.jpg" alt="Sorunlar listesi, önem etiketleri ve sayfa bağlantıları" width="702" height="934"></div></div></section>
 
 <section class="st" id="marka"><div>
- <span class="n">7</span><h2>Marka ve Ayarlar</h2><p class="when">Gerekirse</p>
+ <span class="n">7</span><h2>Sorular: Kemal’in ve Claude’un sorduklarını cevapla</h2><p class="when">Sekmede sayı görünce</p>
  <ul>
-  <li><b>Marka</b> sekmesinde renkler, yazı tipi, hesaplar ve ilham markaları (Strippe, Studio Diores) ile onlardan çıkan fikirler var. Yeni ilham markasını oraya ekle.</li>
+  <li><b>Sorular</b> sekmesindeki sayı, cevap bekleyen soru sayısıdır.</li>
+  <li>Cevabını kutuya yaz, <b>Cevapla</b>’ya dokun. Soru “Cevaplananlar”a iner.</li>
+  <li>Emin değilsen <b>Kemal’e sor</b>’a dokun: soru Kemal’in listesine geçer. Kutuya yazdığın not da onunla gider. Kemal cevaplar ya da notuyla sana geri gönderir.</li>
+  <li>Yanlış cevap verdiysen “Cevaplananlar”da <b>Geri aç</b>’a dokun; cevabın kutuya geri gelir.</li>
+  <li>Sen de soru sorabilirsin: en alttaki <b>Soru ekle</b>’den kime soracağını seç.</li>
+ </ul>
+ <p class="tip">Cevaplarını Kemal sohbet açınca Claude da okur; siteyle ilgili düzeltmeler buna göre hazırlanır.</p>
+</div><div class="fig"><div class="shot"><img src="img/11-sorular.jpg" alt="Ayşenur’a sorular: cevap kutusu, Cevapla ve Kemal’e sor düğmeleri" width="704" height="1300"></div><p class="cap">Cevapla ya da Kemal’e sor</p></div></section>
+
+<section class="st" id="marka"><div>
+ <span class="n">8</span><h2>İlham panosu, Marka ve Ayarlar</h2><p class="when">Beğendiğin bir şey gördükçe</p>
+ <ul>
+  <li><b>Marka</b> sekmesinin üstünde <b>İlham panosu</b> var. Her markanın kartında site ve Instagram linki, onlardan çıkan fikirler ve görseller durur.</li>
+  <li>Görsel eklemek için: beğendiğin paylaşımın ekran görüntüsünü al, markanın kartında <b>dosya seç</b>, “neyini beğendik” listesinden birini seç (Renk, Fotoğraf, Ürün adı…), kısa not yaz, <b>Görsel ekle</b>’ye dokun.</li>
+  <li><b>Konuya göre</b> ile yalnız bir konudaki görselleri görürsün; örneğin bütün markalardan “Renk”.</li>
+  <li>Yeni marka için en alttaki forma adını, site ve Instagram linkini yaz.</li>
   <li><b>Ayarlar</b>’da az stok sınırını seçersin: stoğu bu sayı ya da altında olan ürünler kırmızı görünür ve özette yer alır. Değiştirdiğin anda herkes için kaydolur.</li>
  </ul>
-</div><div class="fig"><div class="shot"><img src="img/06-ayarlar.jpg" alt="Ayarlar: haftalık özet günü ve az stok sınırı" width="704" height="384"></div></div></section>
+</div><div class="fig"><div class="shot"><img src="img/12-ilham.jpg" alt="İlham panosunda bir marka kartı: görseller, konu etiketi ve Görsel ekle formu" width="636" height="1324"></div><p class="cap">İlham kartı (görseller örnek)</p>
+<div class="shot" style="margin-top:16px"><img src="img/06-ayarlar.jpg" alt="Ayarlar: az stok sınırı" width="704" height="384"></div></div></section>
 
 <section class="st" id="sorun"><div>
  <span class="n">?</span><h2>Bir sorun olursa</h2>
  <ul>
   <li><b>“Başka biri aynı anda kaydetti”</b>: ikiniz aynı anda kaydettiniz. Sayfa kendini yeniler; son değişikliğini bir kez daha yap.</li>
   <li><b>“Düzenleme yetkin yok”</b> ya da kutular gri: Kemal’den seni düzenleyen olarak eklemesini iste.</li>
+  <li><b>Görsel yüklenmedi</b>: görsel 20 MB’tan küçük olmalı. Düğme görünmüyorsa düzenleme yetkin yoktur; Kemal’e söyle.</li>
   <li><b>Excel okunmadı</b>: dosyanın .xlsx ya da .csv olduğundan emin ol. Olmazsa Notlar’a yaz, Claude baksın.</li>
  </ul>
  <p class="tip">Instagram rakamlarının kendiliğinden gelmesi için bir bağlantı kuracağız; bunu Kemal’le birlikte bir kere yapacaksınız. O güne kadar rakamları elle yazmak yeterli.</p>
