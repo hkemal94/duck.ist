@@ -1,0 +1,320 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>duck.ist Panosu</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style id="st">
+/* VOICE work: a daily shared desk for a real bag brand
+   IDEA the shop's own green storefront turned into a team board
+   PICTURE an 8-week strip: campaigns, posts and key dates on one time scale
+   COLOUR duck green #1C7E3C ground band, cream paper, navy ink #031C37, amber #F7AB25 accent
+   TYPE Poppins for both
+   LAYOUT green band with title, today figures and timeline; below a card grid (2-3 cols laptop, 1 col phone) */
+:root{color-scheme:light dark;--g:#1C7E3C;--g2:light-dark(#E6F2EA,#14301f);--bg:light-dark(#FBF8F1,#0d1a14);--card:light-dark(#ffffff,#13241b);--ink:light-dark(#031C37,#EEF3EF);--mute:light-dark(#5b6670,#9fb0a6);--line:light-dark(#e6e1d6,#24392d);--am:#F7AB25;--red:#D9362B}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Poppins,system-ui,sans-serif;overflow-x:clip}
+.pad{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.top{background:var(--g);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);padding-bottom:26px}
+.wrap{max-width:1240px;margin:0 auto}
+.hd{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;justify-content:space-between}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:700}
+h1 small{display:block;font-size:15px;font-weight:400;letter-spacing:0;opacity:.85;margin-top:8px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px}
+.kpi{background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px}
+.kpi b{display:block;font-size:30px;line-height:1.1;font-weight:600;font-variant-numeric:tabular-nums}
+.kpi span{font-size:13px;opacity:.9}
+.tl{margin-top:18px;background:rgba(0,0,0,.14);border-radius:14px;padding:14px 14px 10px}
+.tl h2{font-size:15px;font-weight:600;margin:0 0 8px}
+.fig{position:relative;height:150px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin-top:6px;opacity:.95}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+main{padding-block:24px 48px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;scroll-margin-top:16px}
+.card.w2{grid-column:span 2}.card.w3{grid-column:1/-1}
+.card h3{font-size:18px;margin:0 0 2px;font-weight:600;letter-spacing:-.01em}
+.card .sub{color:var(--mute);font-size:13px;margin:0 0 10px}
+.card.wk{background:var(--g2);border-color:transparent}
+.wkg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 20px}
+.wkg h4{font-size:14px;margin:6px 0 2px;font-weight:600}
+.wkg ul{margin:0;padding-left:18px;font-size:14px}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list li{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+ul.list li:first-child{border-top:0}
+.who{margin-left:auto;font-size:12px;color:var(--mute);white-space:nowrap}
+.tag{font-size:12px;border-radius:99px;padding:1px 9px;background:var(--g2);color:var(--ink);white-space:nowrap}
+.tag.am{background:color-mix(in srgb,var(--am) 30%,transparent)}
+.tag.red{background:color-mix(in srgb,var(--red) 22%,transparent)}
+.done{text-decoration:line-through;color:var(--mute)}
+input[type=checkbox]{width:18px;height:18px;margin-top:3px;accent-color:var(--g);flex:none}
+form.add{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+form.add input,form.add select,form.add textarea,.cfg select,.cfg input{font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);flex:1 1 140px}
+form.add textarea{flex-basis:100%;min-height:64px}
+button,.btn{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:10px;padding:9px 14px;background:var(--g);color:#fff;cursor:pointer;min-height:40px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button.ghost,.btn.ghost{background:transparent;color:var(--g);border:1px solid var(--line)}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--am);outline-offset:2px}
+.empty{color:var(--mute);font-size:14px;padding:10px 12px;border:1px dashed var(--line);border-radius:10px}
+.sw{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.sw div{border-radius:10px;height:54px;position:relative}
+.sw small{position:absolute;left:6px;bottom:4px;font-size:11px;color:#fff}
+.sw .lt small{color:#031C37}
+.kv{display:grid;grid-template-columns:max-content 1fr;gap:4px 14px;font-size:14px}
+.kv dt{color:var(--mute)}.kv dd{margin:0}
+a{color:var(--g)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:7px 6px;border-top:1px solid var(--line)}
+th{font-weight:500;color:var(--mute);font-size:13px;border-top:0}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.low{color:var(--red);font-weight:600}
+s{color:var(--mute)}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal .h{font-size:12px;color:var(--mute);text-align:center}
+.cal .d{min-height:72px;border:1px solid var(--line);border-radius:8px;padding:3px 4px;font-size:12px;overflow:hidden}
+.cal .d.o{opacity:.35}.cal .d.t{border-color:var(--g);box-shadow:inset 0 0 0 1px var(--g)}
+.cal .d b{font-weight:600;font-size:12px}
+.ev{display:block;border-radius:4px;padding:0 4px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px;line-height:16px}
+.ev.c{background:color-mix(in srgb,var(--am) 40%,transparent)}.ev.p{background:var(--g2)}.ev.x{background:color-mix(in srgb,var(--red) 25%,transparent)}
+.calnav{display:flex;align-items:center;gap:8px;margin-bottom:8px}.calnav b{flex:1;font-size:16px}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:16px;text-align:center;color:var(--mute)}
+.drop.on{border-color:var(--g);color:var(--g)}
+.cfg{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 12px;align-items:center;font-size:14px}
+.bar{position:sticky;bottom:0;background:var(--ink);color:var(--bg);font-size:14px;padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:center}
+details summary{cursor:pointer;color:var(--mute);font-size:13px;margin-top:8px}
+.foot{color:var(--mute);font-size:13px;margin-top:22px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr)}.card.w2{grid-column:auto}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi b{font-size:26px}.cal .d{min-height:46px}.ev{font-size:0;height:6px;line-height:6px;padding:0}}
+@media(prefers-reduced-motion:no-preference){.card{transition:box-shadow .2s}.card:target{box-shadow:0 0 0 3px var(--am)}}
+</style>
+<div id="root"></div>
+<script type="application/json" id="state">{"rev":1,"cfg":{"sumDay":1,"low":3},"week":null,"weekArch":[],"stock":null,"tasks":[{"id":"t1","t":"ikas'tan stok Excel'ini indirip panoya yükle","who":"Ayşenur","done":false},{"id":"t2","t":"Instagram gönderi performansını haftada bir gir","who":"Ayşenur","done":false},{"id":"t3","t":"İlham listesine yeni markalar ekle","who":"Kemal","done":false}],"campaigns":[{"id":"c1","n":"Merhaba Aralık","d1":"2026-12-01","d2":"2026-12-31","note":"Sitede açık; Canvie çantalarda %18–27 indirim"},{"id":"c2","n":"Yeni üyelere ilk siparişe %10","d1":"","d2":"","note":"Sitede sürekli duyuru"}],"dates":[{"n":"Yılbaşı","d":"2026-12-31"},{"n":"Sevgililer Günü","d":"2027-02-14"}],"posts":[],"ideas":[],"issues":[{"id":"i1","t":"Sitedeki Instagram bağlantısı genel instagram.com'a gidiyor; @duck.ist'e düzeltilmeli","done":false}],"notes":[],"insp":[{"n":"Strippe"},{"n":"Studio Diores"}],"products":[{"n":"Canvie Huge · mumlu kanvas","p":1799,"o":2200},{"n":"Canvie duck.ist · mumlu kanvas","p":1799,"o":2299},{"n":"Canvie Pixie · mumlu kanvas","p":1099,"o":1499},{"n":"Gabardin Midi","p":1299,"o":1699},{"n":"Freebag · su itici bel çantası","p":1199,"o":1499},{"n":"Sunkissed Ducky 2.0 · plaj çantası","p":1120,"o":1400},{"n":"Backpack · sırt çantası","p":750,"o":1199},{"n":"Shopper Bag · pembe","p":699,"o":1200},{"n":"Çanta askısı","p":399,"o":599},{"n":"Kems Company · İyot ve Kolpos serisi","p":400,"o":500}]}</script>
+<script id="app">
+{
+const S=JSON.parse(document.getElementById('state').textContent);
+S.cfg=S.cfg||{sumDay:1,low:3};S.weekArch=S.weekArch||[];if(S.week===undefined)S.week=null;if(S.stock===undefined)S.stock=null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>iso(new Date());
+const dparse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const ay=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+const ayU=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const gunU=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
+const fmt=s=>{if(!s)return'';const d=dparse(s);return d.getDate()+' '+ay[d.getMonth()]};
+const tl=n=>(+n).toLocaleString('tr-TR');
+const uid=()=>Math.random().toString(36).slice(2,9);
+const norm=s=>String(s??'').toLocaleLowerCase('tr-TR').replace(/[·\-_.,/()]/g,' ').replace(/\s+/g,' ').trim();
+let api=null,busy=false,calM=null,up=null;
+const msg=t=>{const b=document.getElementById('bar');if(b){b.textContent=t;b.hidden=!t}};
+async function save(){
+ if(!api){msg('Bu görünümde kaydedilemiyor; değişiklik yalnız sende görünür.');render();return}
+ busy=true;render();msg('Kaydediliyor…');
+ S.rev=(S.rev||0)+1;
+ const json=JSON.stringify(S).replace(/</g,'\\u003c');
+ const st=document.getElementById('st').textContent;
+ const app=document.getElementById('app').textContent;
+ const head='<title>duck.ist Panosu</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<link rel="preconnect" href="https://fonts.googleapis.com">\n<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">\n';
+ const html='<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body>'+head+'<style id="st">'+st+'</style>\n<div id="root"></div>\n<script type="application/json" id="state">'+json+'<\/script>\n<script id="app">'+app+'<\/script></body></html>';
+ try{await api.publish(html);busy=false;msg('Kaydedildi.');render();setTimeout(()=>msg(''),2500)}catch(e){busy=false;const c=e&&e.code;msg(c==='conflict'?'Başka biri aynı anda kaydetti; sayfa yenileniyor, değişikliğini tekrar yap.':(c==='not_granted'||c==='not_writer')?'Düzenleme yetkin yok; yalnız görüntüleyebilirsin. Kemal’den düzenleme izni iste.':'Kaydedilemedi, tekrar dene.');render()}
+}
+/* stock matching: panel product name (before ·) inside ikas product name */
+function stockFor(p){
+ if(!S.stock)return null;const k=norm(p.n.split('·')[0]);if(!k)return null;
+ const rows=S.stock.rows.filter(r=>norm(r.n).includes(k));
+ return rows.length?rows.reduce((a,r)=>a+(+r.s||0),0):null;
+}
+function stockGroups(){
+ const m=new Map();(S.stock?S.stock.rows:[]).forEach(r=>{const g=m.get(r.n)||{n:r.n,s:0,v:0};g.s+=(+r.s||0);g.v++;m.set(r.n,g)});
+ return [...m.values()].sort((a,b)=>a.s-b.s);
+}
+/* calendar events */
+function events(){
+ const ev=[];
+ S.campaigns.forEach(c=>{if(c.d1)ev.push({k:'c',n:c.n,d1:c.d1,d2:c.d2||c.d1,note:c.note||''})});
+ S.dates.forEach(d=>ev.push({k:'x',n:d.n,d1:d.d,d2:d.d,note:'Önemli tarih'}));
+ S.posts.forEach(p=>{if(p.d)ev.push({k:'p',n:p.k+': '+p.t,d1:p.d,d2:p.d,note:'Gönderi'})});
+ return ev;
+}
+function gcal(e){
+ const a=e.d1.replace(/-/g,''),b=dparse(e.d2);b.setDate(b.getDate()+1);
+ return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('duck.ist · '+e.n)+'&dates='+a+'/'+iso(b).replace(/-/g,'')+'&details='+encodeURIComponent(e.note+'\nPano: https://claude.ai/artifact/YYbGBNHx96xzC5qQkQLMEs');
+}
+function calHTML(){
+ const T=today();if(!calM){const t=dparse(T);calM=[t.getFullYear(),t.getMonth()]}
+ const [y,m]=calM,first=new Date(y,m,1),start=new Date(first);start.setDate(1-((first.getDay()+6)%7));
+ const ev=events();let cells='';
+ for(let i=0;i<42;i++){const d=new Date(start);d.setDate(start.getDate()+i);const s=iso(d);
+  if(i===35&&d.getMonth()!==m)break;
+  const here=ev.filter(e=>e.d1<=s&&e.d2>=s);
+  cells+=`<div class="d${d.getMonth()!==m?' o':''}${s===T?' t':''}"><b>${d.getDate()}</b>${here.slice(0,3).map(e=>`<span class="ev ${e.k}" title="${esc(e.n)}">${esc(e.n)}</span>`).join('')}${here.length>3?`<span class="ev">+${here.length-3}</span>`:''}</div>`}
+ const mS=iso(first),mE=iso(new Date(y,m+1,0));
+ const list=ev.filter(e=>e.d1<=mE&&e.d2>=mS).sort((a,b)=>a.d1<b.d1?-1:1);
+ return `<div class="calnav"><button class="ghost" id="cPrev" aria-label="Önceki ay">‹</button><b>${ayU[m]} ${y}</b><button class="ghost" id="cNow">Bugün</button><button class="ghost" id="cNext" aria-label="Sonraki ay">›</button></div>
+ <div class="cal">${['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'].map(h=>`<div class="h">${h}</div>`).join('')}${cells}</div>
+ ${list.length?`<ul class="list" style="margin-top:10px">${list.map(e=>`<li><span class="tag ${e.k==='c'?'am':e.k==='x'?'red':''}">${esc(fmt(e.d1))}${e.d2!==e.d1?' – '+esc(fmt(e.d2)):''}</span><span>${esc(e.n)}</span><a class="who" href="${esc(gcal(e))}" target="_blank" rel="noopener">Google Takvim’e ekle</a></li>`).join('')}</ul>`:'<div class="empty" style="margin-top:10px">Bu ay takvimde bir şey yok.</div>'}`;
+}
+function weekHTML(){
+ const w=S.week,nd=gunU[S.cfg.sumDay];
+ if(!w)return `<div class="empty">İlk haftalık özet ${esc(nd)} sabahı buraya gelecek. Günü aşağıdaki Ayarlar kartından değiştirebilirsin.</div>`;
+ return `<p class="sub">${esc(fmt(w.d))} · Claude hazırladı. Veri olmayan yerde “veri yok” yazar.</p><div class="wkg">${(w.items||[]).map(b=>`<div><h4>${esc(b.h)}</h4><ul>${(b.t||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div>
+ ${S.weekArch.length?`<details><summary>Önceki özetler (${S.weekArch.length})</summary>${S.weekArch.slice().reverse().map(a=>`<div style="margin-top:8px"><b>${esc(fmt(a.d))}</b><div class="wkg">${(a.items||[]).map(b=>`<div><h4>${esc(b.h)}</h4><ul>${(b.t||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></div>`).join('')}</div></div>`).join('')}</details>`:''}`;
+}
+function upHTML(dis){
+ if(!up)return `<label class="drop" id="drop"><input type="file" id="xf" accept=".xlsx,.xls,.csv" hidden${dis}>ikas’tan indirdiğin Excel’i buraya bırak ya da <u>dosya seç</u></label>`;
+ if(up.err)return `<div class="empty">${esc(up.err)}</div><button class="ghost" id="xCancel" style="margin-top:8px">Vazgeç</button>`;
+ const H=up.head,opt=(sel)=>H.map((h,i)=>`<option value="${i}"${i===sel?' selected':''}>${esc(h||('Sütun '+(i+1)))}</option>`).join('');
+ const rows=up.prev();
+ return `<p class="sub">${esc(up.file)} · ${up.data.length} satır. Sütunları kontrol et, sonra kaydet.</p>
+ <div class="cfg"><span>Ürün adı</span><select id="xN">${opt(up.cN)}</select><span>Varyant (renk)</span><select id="xV"><option value="-1">Yok</option>${opt(up.cV)}</select><span>Stok adedi</span><select id="xS">${opt(up.cS)}</select></div>
+ <div class="scroll" style="margin-top:8px"><table><thead><tr><th>Ürün</th><th>Varyant</th><th class="n">Stok</th></tr></thead><tbody>${rows.slice(0,6).map(r=>`<tr><td>${esc(r.n)}</td><td>${esc(r.v)}</td><td class="n">${esc(r.s)}</td></tr>`).join('')}</tbody></table></div>
+ <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap"><button id="xSave"${dis}>Stoğu kaydet (${rows.length} satır)</button><button class="ghost" id="xCancel">Vazgeç</button></div>`;
+}
+function render(){
+ const T=today();const w0=dparse(T),w1=new Date(w0);w1.setDate(w1.getDate()+7);
+ const open=S.tasks.filter(x=>!x.done).length;
+ const active=S.campaigns.filter(c=>(!c.d1||c.d1<=T)&&(!c.d2||c.d2>=T)).length;
+ const wk=S.posts.filter(p=>p.d&&dparse(p.d)>=w0&&dparse(p.d)<w1).length;
+ const nx=S.dates.filter(d=>d.d>=T).sort((a,b)=>a.d<b.d?-1:1)[0];
+ const days=nx?Math.round((dparse(nx.d)-dparse(T))/864e5):null;
+ const ro=!api;const dis=ro||busy?' disabled':'';
+ const sg=stockGroups(),low=sg.filter(g=>g.s<=S.cfg.low);
+ const noPerf=S.posts.filter(p=>p.d&&p.d<=T&&(p.l===''||p.l==null));
+ const R=document.getElementById('root');
+ R.innerHTML=`
+<header class="top pad"><div class="wrap">
+ <div class="hd"><h1>duck.ist panosu<small>Ayşenur ve Kemal için ortak masa · ${esc(fmt(T))}</small></h1></div>
+ <div class="kpis">
+  <div class="kpi"><b>${open}</b><span>açık iş</span></div>
+  <div class="kpi"><b>${active}</b><span>süren kampanya</span></div>
+  <div class="kpi"><b>${wk}</b><span>bu hafta gönderi</span></div>
+  <div class="kpi"><b>${days===null?'—':days}</b><span>${nx?esc(nx.n)+'’a gün':'yaklaşan tarih yok'}</span></div>
+ </div>
+ <div class="tl"><h2>Önümüzdeki 8 hafta</h2><div class="fig" id="fig"></div>
+ <div class="legend"><span><i style="background:#F7AB25"></i>Kampanya</span><span><i style="background:#fff"></i>Gönderi</span><span><i style="background:#ff8a7a"></i>Önemli tarih</span></div></div>
+</div></header>
+<main class="pad"><div class="wrap grid">
+ <section class="card w3 wk" id="bu-hafta"><h3>Bu hafta</h3>${weekHTML()}</section>
+ <section class="card" id="yapilacaklar"><h3>Yapılacaklar</h3><p class="sub">Biten iş arşive iner.</p>
+  ${S.tasks.filter(x=>!x.done).length?`<ul class="list">${S.tasks.filter(x=>!x.done).map(x=>`<li><input type="checkbox" data-done="${esc(x.id)}"${dis} aria-label="Bitti"><span>${esc(x.t)}</span><span class="who">${esc(x.who)}</span></li>`).join('')}</ul>`:'<div class="empty">Açık iş yok.</div>'}
+  <form class="add" id="fT"><input id="tT" placeholder="Yeni iş" required${dis}><select id="tW"${dis}><option>Ayşenur</option><option>Kemal</option><option>Claude</option></select><button${dis}>Ekle</button></form>
+  ${S.tasks.some(x=>x.done)?`<details><summary>Arşiv (${S.tasks.filter(x=>x.done).length})</summary><ul class="list">${S.tasks.filter(x=>x.done).map(x=>`<li><span class="done">${esc(x.t)}</span><span class="who">${esc(x.who)}</span></li>`).join('')}</ul></details>`:''}
+ </section>
+ <section class="card w2" id="kampanyalar"><h3>Kampanya takvimi</h3><p class="sub">Planlanan ve süren kampanyalar; geçmiş olanlar aşağıda.</p>
+  <ul class="list">${S.campaigns.filter(c=>!c.d2||c.d2>=T).map(c=>`<li><span class="tag am">${c.d1?esc(fmt(c.d1))+' – '+esc(fmt(c.d2)):'sürekli'}</span><span><b>${esc(c.n)}</b><br><span class="sub">${esc(c.note)}</span></span></li>`).join('')}
+  ${S.dates.filter(d=>d.d>=T).sort((a,b)=>a.d<b.d?-1:1).map(d=>`<li><span class="tag red">${esc(fmt(d.d))}</span><span>${esc(d.n)}<br><span class="sub">Önemli tarih</span></span></li>`).join('')}</ul>
+  <form class="add" id="fC"><input id="cN" placeholder="Kampanya adı" required${dis}><input id="c1" type="date" aria-label="Başlangıç"${dis}><input id="c2" type="date" aria-label="Bitiş"${dis}><input id="cO" placeholder="Kısa not"${dis}><button${dis}>Kampanya ekle</button></form>
+  <form class="add" id="fD"><input id="dN" placeholder="Önemli tarih (ör. Anneler Günü)" required${dis}><input id="dD" type="date" required aria-label="Tarih"${dis}><button${dis}>Tarih ekle</button></form>
+  ${S.campaigns.some(c=>c.d2&&c.d2<T)?`<details><summary>Geçmiş kampanyalar</summary><ul class="list">${S.campaigns.filter(c=>c.d2&&c.d2<T).map(c=>`<li><span class="tag">${esc(fmt(c.d1))} – ${esc(fmt(c.d2))}</span><span>${esc(c.n)}</span></li>`).join('')}</ul></details>`:''}
+ </section>
+ <section class="card w2" id="takvim"><h3>Takvim</h3><p class="sub">Kampanyalar, önemli tarihler ve gönderiler. “Google Takvim’e ekle” ile kendi takvimine al; hatırlatmayı orada kur.</p>${calHTML()}</section>
+ <section class="card" id="ayarlar"><h3>Ayarlar</h3><p class="sub">Herkes için geçerli.</p>
+  <div class="cfg"><label for="sDay">Haftalık özet günü</label><select id="sDay"${dis}>${[1,2,3,4,5,6,0].map(i=>`<option value="${i}"${+S.cfg.sumDay===i?' selected':''}>${gunU[i]}</option>`).join('')}</select>
+  <label for="sLow">Az stok sınırı</label><input id="sLow" type="number" min="0" value="${esc(S.cfg.low)}"${dis}></div>
+  <p class="sub" style="margin-top:10px">Özet seçilen günün sabahı “Bu hafta” kartına yazılır.</p>
+ </section>
+ <section class="card w2" id="icerik"><h3>İçerik planı</h3><p class="sub">Instagram ve TikTok gönderileri; paylaşınca performansı yazılır.</p>
+  ${S.posts.length?`<div class="scroll"><table><thead><tr><th>Tarih</th><th>Kanal</th><th>Konu</th><th class="n">Beğeni</th><th class="n">Erişim</th></tr></thead><tbody>${S.posts.slice().sort((a,b)=>a.d<b.d?-1:1).map(p=>`<tr><td>${esc(fmt(p.d))}</td><td>${esc(p.k)}</td><td>${esc(p.t)}</td><td class="n">${p.l===''||p.l==null?'—':tl(p.l)}</td><td class="n">${p.r===''||p.r==null?'—':tl(p.r)}</td></tr>`).join('')}</tbody></table></div>`:'<div class="empty">Henüz gönderi planlanmadı. İlk gönderiyi aşağıdan ekle; beğeni ve erişimi paylaştıktan sonra yazabilirsin.</div>'}
+  <form class="add" id="fP"><input id="pD" type="date" required aria-label="Tarih"${dis}><select id="pK"${dis}><option>Instagram</option><option>TikTok</option><option>İkisi</option></select><input id="pT" placeholder="Konu" required${dis}><button${dis}>Gönderi ekle</button></form>
+  ${noPerf.length?`<form class="add" id="fR"><select id="rI" aria-label="Gönderi"${dis}>${noPerf.map(p=>`<option value="${esc(p.id)}">${esc(fmt(p.d))} · ${esc(p.k)} · ${esc(p.t)}</option>`).join('')}</select><input id="rL" type="number" min="0" placeholder="Beğeni" required${dis}><input id="rR" type="number" min="0" placeholder="Erişim"${dis}><button${dis}>Performansı yaz</button></form>`:''}
+ </section>
+ <section class="card" id="fikirler"><h3>Fikir listesi</h3><p class="sub">Aklına geleni yaz; sonra plana taşınır.</p>
+  ${S.ideas.length?`<ul class="list">${S.ideas.map(x=>`<li><span>${esc(x.t)}</span><span class="who">${esc(x.who||'')}</span></li>`).join('')}</ul>`:'<div class="empty">Henüz fikir yok.</div>'}
+  <form class="add" id="fI"><input id="iT" placeholder="Gönderi fikri" required${dis}><button${dis}>Ekle</button></form>
+ </section>
+ <section class="card w2" id="urunler"><h3>Ürünler ve stok</h3><p class="sub">Sitedeki fiyatlar, 5 Aralık. ${S.stock?'Stok: '+esc(S.stock.file)+', '+esc(fmt(S.stock.d))+'.':'Stok, ikas Excel’i yüklenince gelir.'}</p>
+  <div class="scroll"><table><thead><tr><th>Ürün</th><th class="n">Fiyat</th><th class="n">Eski</th><th class="n">Stok</th></tr></thead><tbody>${S.products.map(p=>{const s=stockFor(p);return `<tr><td>${esc(p.n)}</td><td class="n">₺${tl(p.p)}</td><td class="n"><s>₺${tl(p.o)}</s></td><td class="n${s!=null&&s<=S.cfg.low?' low':''}">${s==null?'—':tl(s)}</td></tr>`}).join('')}</tbody></table></div>
+  ${S.stock?`<details><summary>ikas listesinin tamamı (${sg.length} ürün${low.length?', '+low.length+' tanesi az stokta':''})</summary><div class="scroll"><table><thead><tr><th>ikas ürün adı</th><th class="n">Varyant</th><th class="n">Toplam stok</th></tr></thead><tbody>${sg.map(g=>`<tr><td>${esc(g.n)}</td><td class="n">${g.v}</td><td class="n${g.s<=S.cfg.low?' low':''}">${tl(g.s)}</td></tr>`).join('')}</tbody></table></div></details>`:''}
+  <div style="margin-top:12px">${upHTML(dis)}</div>
+ </section>
+ <section class="card" id="marka"><h3>Marka kimliği</h3><p class="sub">Siteden ve Canva'daki Duck Istanbul kitinden.</p>
+  <div class="sw"><div style="background:#1C7E3C"><small>#1C7E3C</small></div><div style="background:#031C37"><small>#031C37</small></div><div class="lt" style="background:#F7AB25"><small>#F7AB25</small></div><div class="lt" style="background:#F5F5F5;border:1px solid var(--line)"><small>#F5F5F5</small></div></div>
+  <dl class="kv"><dt>Yazı tipi</dt><dd>Poppins</dd><dt>Ses</dt><dd>Samimi, sıcak</dd><dt>Söz</dt><dd>İstanbul’un ruhundan ilham alan özenli çanta tasarımları</dd><dt>Site</dt><dd><a href="https://duck.ist">duck.ist</a></dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/duck.ist/">@duck.ist</a></dd><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@duck.ist">@duck.ist</a></dd><dt>Canva</dt><dd>Duck Istanbul marka kiti</dd></dl>
+ </section>
+ <section class="card" id="ilham"><h3>İlham</h3><p class="sub">Örnek alınan markalar.</p>
+  <ul class="list">${S.insp.map(x=>`<li><span>${esc(x.n)}</span></li>`).join('')}</ul>
+  <form class="add" id="fH"><input id="hN" placeholder="Marka adı" required${dis}><button${dis}>Ekle</button></form>
+ </section>
+ <section class="card" id="sorunlar"><h3>Sorunlar ve düzeltmeler</h3><p class="sub">Sitede ve hesaplarda düzeltilecekler.</p>
+  ${S.issues.filter(x=>!x.done).length?`<ul class="list">${S.issues.filter(x=>!x.done).map(x=>`<li><input type="checkbox" data-fix="${esc(x.id)}"${dis} aria-label="Düzeldi"><span>${esc(x.t)}</span></li>`).join('')}</ul>`:'<div class="empty">Açık sorun yok.</div>'}
+  <form class="add" id="fS"><input id="sT" placeholder="Yeni sorun" required${dis}><button${dis}>Ekle</button></form>
+ </section>
+ <section class="card w2" id="notlar"><h3>Notlar ve istekler</h3><p class="sub">Birbirinize ve Claude'a not bırakın; Claude her sabah okur.</p>
+  ${S.notes.length?`<ul class="list">${S.notes.slice().reverse().map(x=>`<li><span>${esc(x.t)}<br><span class="sub">${esc(x.who)} · ${esc(fmt(x.d))}</span></span></li>`).join('')}</ul>`:'<div class="empty">Henüz not yok.</div>'}
+  <form class="add" id="fN"><textarea id="nT" placeholder="Not ya da istek" required${dis}></textarea><select id="nW"${dis}><option>Ayşenur</option><option>Kemal</option><option>Claude</option></select><button${dis}>Bırak</button></form>
+ </section>
+</div>
+<p class="foot wrap">Claude panoyu her sabah okur; haftalık özet ${esc(gunU[S.cfg.sumDay])} sabahı düşer. ${ro?'Bu görünüm salt okunur.':''}</p>
+</main>
+<div class="bar" id="bar" hidden></div>`;
+ draw();
+ const on=(id,fn)=>{const f=document.getElementById(id);if(f)f.addEventListener('submit',e=>{e.preventDefault();if(ro||busy)return;if(fn()!==false)save()})};
+ const v=id=>document.getElementById(id).value.trim();
+ on('fT',()=>{S.tasks.push({id:uid(),t:v('tT'),who:v('tW'),done:false})});
+ on('fC',()=>{S.campaigns.push({id:uid(),n:v('cN'),d1:v('c1'),d2:v('c2'),note:v('cO')})});
+ on('fD',()=>{S.dates.push({n:v('dN'),d:v('dD')})});
+ on('fP',()=>{S.posts.push({id:uid(),d:v('pD'),k:v('pK'),t:v('pT'),l:'',r:''})});
+ on('fR',()=>{const p=S.posts.find(x=>x.id===v('rI'));if(!p)return false;p.l=v('rL');p.r=v('rR')});
+ on('fI',()=>{S.ideas.push({id:uid(),t:v('iT')})});
+ on('fH',()=>{S.insp.push({n:v('hN')})});
+ on('fS',()=>{S.issues.push({id:uid(),t:v('sT'),done:false})});
+ on('fN',()=>{S.notes.push({id:uid(),t:v('nT'),who:v('nW'),d:today()})});
+ R.querySelectorAll('[data-done]').forEach(c=>c.addEventListener('change',()=>{const x=S.tasks.find(t=>t.id===c.dataset.done);if(x){x.done=true;x.dd=today();save()}}));
+ R.querySelectorAll('[data-fix]').forEach(c=>c.addEventListener('change',()=>{const x=S.issues.find(t=>t.id===c.dataset.fix);if(x){x.done=true;save()}}));
+ const ch=(id,fn)=>{const e=document.getElementById(id);if(e)e.addEventListener('change',fn)};
+ ch('sDay',e=>{if(ro||busy)return;S.cfg.sumDay=+e.target.value;save()});
+ ch('sLow',e=>{if(ro||busy)return;const n=+e.target.value;if(n>=0){S.cfg.low=n;save()}});
+ const cl=(id,fn)=>{const e=document.getElementById(id);if(e)e.addEventListener('click',fn)};
+ cl('cPrev',()=>{calM=calM[1]?[calM[0],calM[1]-1]:[calM[0]-1,11];render();location.hash='takvim'});
+ cl('cNext',()=>{calM=calM[1]<11?[calM[0],calM[1]+1]:[calM[0]+1,0];render();location.hash='takvim'});
+ cl('cNow',()=>{calM=null;render()});
+ /* upload */
+ const xf=document.getElementById('xf'),dr=document.getElementById('drop');
+ if(xf)xf.addEventListener('change',()=>{if(xf.files[0])readFile(xf.files[0])});
+ if(dr&&!ro){dr.addEventListener('dragover',e=>{e.preventDefault();dr.classList.add('on')});dr.addEventListener('dragleave',()=>dr.classList.remove('on'));dr.addEventListener('drop',e=>{e.preventDefault();dr.classList.remove('on');const f=e.dataTransfer.files[0];if(f)readFile(f)})}
+ ['xN','xV','xS'].forEach(id=>ch(id,e=>{up[{xN:'cN',xV:'cV',xS:'cS'}[id]]=+e.target.value;render();location.hash='urunler'}));
+ cl('xCancel',()=>{up=null;render()});
+ cl('xSave',()=>{if(ro||busy||!up)return;const rows=up.prev();S.stock={d:today(),file:up.file,rows};
+  S.tasks.forEach(t=>{if(t.id==='t1'&&!t.done){t.done=true;t.dd=today()}});up=null;save()});
+}
+let XL=null;
+function loadXL(){return XL||(XL=new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';s.onload=()=>ok(window.XLSX);s.onerror=()=>{XL=null;no()};document.head.appendChild(s)}))}
+async function readFile(f){
+ if(!api){msg('Stok yüklemek için düzenleme yetkisi gerekiyor.');return}
+ msg('Dosya okunuyor…');
+ try{
+  const X=await loadXL();const wb=X.read(await f.arrayBuffer(),{type:'array'});
+  const ws=wb.Sheets[wb.SheetNames[0]];const all=X.utils.sheet_to_json(ws,{header:1,defval:'',raw:true});
+  let hi=all.findIndex(r=>r.some(c=>/stok|stock|adet|miktar/i.test(String(c))));if(hi<0)hi=0;
+  const head=(all[hi]||[]).map(c=>String(c).trim());const data=all.slice(hi+1).filter(r=>r.some(c=>String(c).trim()!==''));
+  if(!head.length||!data.length){up={err:'Dosyada okunacak satır bulamadım. ikas’tan ürün listesini Excel olarak indirip tekrar dene.'};msg('');render();return}
+  const find=(re,not)=>head.findIndex(h=>re.test(h)&&!(not&&not.test(h)));
+  let cN=find(/ürün ad|urun ad|^ad$|isim|name|başlık|baslik|ürün$/i);if(cN<0)cN=0;
+  const cV=find(/varyant|variant|seçenek|secenek|renk|değer|deger/i);
+  let cS=find(/stok|stock|adet|miktar|quantity/i,/kod|code|sku|barkod|takip/i);if(cS<0)cS=head.length-1;
+  up={file:f.name,head,data,cN,cV,cS,prev(){let last='';return this.data.map(r=>{let n=String(r[this.cN]??'').trim();if(n)last=n;else n=last;const s=Number(String(r[this.cS]).replace(',','.'));return {n,v:this.cV>=0?String(r[this.cV]??'').trim():'',s:isFinite(s)?s:0}}).filter(r=>r.n)}};
+  msg('');render();location.hash='urunler';
+ }catch(e){up={err:'Dosya okunamadı. .xlsx ya da .csv olmalı; sorun sürerse dosyayı Notlar’a yaz, Claude baksın.'};msg('');render()}
+}
+let ro2=null;
+function draw(){
+ const s=document.getElementById('fig');if(!s)return;
+ const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+ const t0=dparse(today());t0.setDate(t0.getDate()-((t0.getDay()+6)%7));
+ const span=56*864e5,L=4,Rm=4,top=22,bot=20;const x=d=>L+(W-L-Rm)*Math.max(0,Math.min(1,(d-t0)/span));
+ let g='';
+ for(let i=0;i<=8;i++){const xx=x(new Date(+t0+i*7*864e5));g+=`<line x1="${xx}" x2="${xx}" y1="${top-6}" y2="${H-bot}" stroke="rgba(255,255,255,.18)"/>`;if(i<8&&(W>520||i%2===0)){const d=new Date(+t0+i*7*864e5);g+=`<text x="${xx+4}" y="${H-5}" fill="#fff" font-size="12">${d.getDate()} ${ay[d.getMonth()]}</text>`}}
+ const nowX=x(dparse(today()));g+=`<line x1="${nowX}" x2="${nowX}" y1="6" y2="${H-bot}" stroke="#fff" stroke-width="2"/><text x="${nowX+4}" y="14" fill="#fff" font-size="12" font-weight="600">bugün</text>`;
+ const end=new Date(+t0+span);
+ let row=0;
+ S.campaigns.forEach(c=>{const a=c.d1?dparse(c.d1):t0,b=c.d2?dparse(c.d2):end;if(b<t0||a>end||row>2)return;const y=top+row*24;row++;const x1=x(a),x2=Math.max(x(b),x1+6);g+=`<rect x="${x1}" y="${y}" width="${x2-x1}" height="18" rx="5" fill="#F7AB25"/><text x="${x1+6}" y="${y+13}" fill="#031C37" font-size="12" font-weight="600">${esc(c.n.length>34&&W<520?c.n.slice(0,30)+'…':c.n)}</text>`});
+ const py=top+Math.max(row,1)*24+8;
+ S.posts.forEach(p=>{if(!p.d)return;const d=dparse(p.d);if(d<t0||d>end)return;g+=`<circle cx="${x(d)}" cy="${py+6}" r="5" fill="#fff"/>`});
+ S.dates.forEach(dd=>{const d=dparse(dd.d);if(d<t0||d>end)return;const xx=x(d);g+=`<path d="M${xx} ${py-2} l6 8 -6 8 -6 -8z" fill="#ff8a7a"/><text x="${xx-8}" y="${py+30}" text-anchor="end" fill="#fff" font-size="12">${esc(dd.n)}</text>`});
+ s.innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Önümüzdeki 8 haftanın kampanya ve gönderi şeridi">${g}</svg>`;
+ if(!ro2){ro2=new ResizeObserver(()=>draw())}if(ro2.el!==s){ro2.disconnect();ro2.observe(s);ro2.el=s}
+}
+render();
+if(window.claude&&window.claude.use){window.claude.use('artifact').then(a=>{api=a;render()}).catch(()=>{})}
+}
+</script></body></html>
