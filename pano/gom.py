@@ -85,6 +85,10 @@ for n, u in A.items():
 gor = build('gorseller/index.html', 'doc-g', 'g-', g_map)
 gor = gor.replace('Değişiklik istersen panodaki Notlar’a yaz.', 'Değişiklik istersen Genel sekmesindeki Notlar’a yaz.')
 
+# Banner yapıcı kodu (pano/banner.js) #app içine
+BJS = rd('pano/banner.js').strip()
+assert BJS.startswith('/*BANNER*/') and BJS.endswith('/*BANNER-SON*/')
+
 tpl = f'<template id="docs"><div id="d-r">{reh}</div><div id="d-g">{gor}</div><div id="d-k">{kil}</div></template>'
 assert '</script' not in tpl.lower()
 
@@ -94,5 +98,11 @@ if '<template id="docs">' in s:
     s = re.sub(r'<template id="docs">.*?</template>', lambda m: tpl, s, count=1, flags=re.S)
 else:
     s = s.replace('<script id="app">', tpl + '\n<script id="app">', 1)
+if '/*BANNER*/' in s:
+    s = re.sub(r'/\*BANNER\*/.*?/\*BANNER-SON\*/', lambda m: BJS, s, count=1, flags=re.S)
+else:
+    i = s.index('\n', s.index('const DOC=id=>'))
+    s = s[:i + 1] + BJS + '\n' + s[i + 1:]
+assert s.count('/*BANNER*/') == 1
 open(p, 'w', encoding='utf8').write(s)
 print('gömüldü', len(tpl) // 1024, 'KB')
