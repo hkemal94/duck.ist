@@ -12,12 +12,11 @@ const BP=[
  ['duckist_1','Canvie duck.ist','723711d49c25c9f93da77269be80996d',[.169,.151,.822,.868],'c'],
  ['free_yesil','Freebag · yeşil','1b66ff9af0ba6b0c3378e681c49d93fb',[.083,.532,.904,.76],'f'],
  ['free_kahve','Freebag · kahve','b042120067bbb799096cd4263e0a62e6',[.083,.52,.932,.757],'f'],
- ['free_lacivert','Freebag · lacivert','33b4034773ab00d371f744abe617af92',[.065,.502,.932,.732],'f'],
- ['shopper','Shopper Bag','2a7aa4f9cf6cae485c57cde2460a49ab',[.14,.02,.86,.86],'s']];
-const BSUB={c:'Canvie çantalarda\n%18–27 indirim',f:'Freebag\nsu itici bel çantası',s:'Shopper Bag\ngünlük kanvas çanta'};
-const BSL=['Bu yıl hediye\nkanvastan','Her pakette\nbir ördek','Şehrin\nyağmurunda,\nsenin omzunda','Ördek\nyağmurdan\nkorkmaz','İstanbul’u\nomzunda taşı','Küçük çanta,\nbüyük hediye','Bu Aralık\nördekli geçsin','Şehirli\nördekler için'];
+ ['free_lacivert','Freebag · lacivert','33b4034773ab00d371f744abe617af92',[.065,.502,.932,.732],'f']];
+const BSUB={c:'Canvie çantalarda\n%18–27 indirim',f:'Freebag\nsu itici bel çantası'};
+const BSL=['Merhaba\nAralık!','Her gün\nyanında','İşe, okula,\nkahveye','Sevdiklerine\nküçük bir hediye','Hediyeni\nbuldun','Kışın da\nkanvas'];
 const BF=[['d','Site · bilgisayar (2500×1000)',2500,1000],['m','Site · telefon (1080×1512)',1080,1512],['p','Instagram gönderi (1080×1350)',1080,1350],['s','Instagram hikâye (1080×1920)',1080,1920]];
-const BM={p:'pixie_army',f:'d',h:'Aralık’ı\nyanına al',s:BSUB.c,c:'KEŞFET',y:'31 Aralık’a kadar'};
+const BM={p:'pixie_army',f:'d',h:'Merhaba\nAralık!',s:BSUB.c,c:'KEŞFET',y:'31 Aralık’a kadar'};
 try{const o=JSON.parse(localStorage.getItem('duckist-banner')||'null');if(o)Object.assign(BM,o)}catch(e){}
 const BIMG={};
 const bImg=id=>BIMG[id]||(BIMG[id]=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src='/_blob/'+id}));
@@ -120,7 +119,7 @@ function bmBind(){
  document.getElementById('bmL').addEventListener('input',e=>{const t=BSL[+e.target.value];if(e.target.value===''||!t)return;BM.h=t;document.getElementById('bmH').value=t;keep();bmDraw()});
  document.getElementById('bmH').addEventListener('input',()=>{const l=document.getElementById('bmL');l.value=BSL.includes(BM.h)?String(BSL.indexOf(BM.h)):''});
  f('bmP','p');f('bmF','f');f('bmH','h');f('bmS','s');f('bmC','c');f('bmY','y');
- document.getElementById('bmR').addEventListener('click',()=>{Object.assign(BM,{h:'Aralık’ı\nyanına al',s:BSUB[(BP.find(p=>p[0]===BM.p)||BP[0])[4]],c:'KEŞFET',y:'31 Aralık’a kadar'});keep();render()});
+ document.getElementById('bmR').addEventListener('click',()=>{Object.assign(BM,{h:'Merhaba\nAralık!',s:BSUB[(BP.find(p=>p[0]===BM.p)||BP[0])[4]],c:'KEŞFET',y:'31 Aralık’a kadar'});keep();render()});
  document.getElementById('bmD').addEventListener('click',async e=>{const b=e.currentTarget,c=document.getElementById('bmc');
   const blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.9));const fn=`duckist-banner-${BM.f}-${BM.p}.jpg`;
   if(dlx){try{await dlx.save({filename:fn,data:blob});b.textContent='İndirildi';setTimeout(()=>{if(b.isConnected)b.textContent='İndir'},2000);return}catch(_){}}
